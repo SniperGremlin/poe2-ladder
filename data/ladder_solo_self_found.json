@@ -1,6 +1,6 @@
 {
   "league": "Solo Self-Found",
-  "fetched_at": "2026-11-28T13:24:01.811109+00:00",
+  "fetched_at": "2026-11-28T21:09:28.387739+00:00",
   "count": 1000,
   "entries": [
     {
@@ -1779,7 +1779,7 @@
       "character": "HyphnD",
       "class": "Stormweaver",
       "level": 99,
-      "experience": 3959436453,
+      "experience": 3960712851,
       "dead": false,
       "retired": false
     },
@@ -3475,6 +3475,16 @@
     },
     {
       "rank": 348,
+      "account": "Graveless#5783",
+      "character": "AspectOfAnabolism",
+      "class": "Titan",
+      "level": 98,
+      "experience": 3694655198,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 349,
       "account": "woodz#1384",
       "character": "\u72ec\u72fc\u771f\u7684\u53ef\u4ee5\u51fa\u730e\u9996\u547d\u8fd0\u6297\u4e89\u5361\u5170\u5fb7\u7684\u9b54\u955c\u9ec4\u91d1\u62a4\u7b26",
       "class": "Titan",
@@ -3484,7 +3494,7 @@
       "retired": false
     },
     {
-      "rank": 349,
+      "rank": 350,
       "account": "\ub0ad\ub9cc\uc774#5327",
       "character": "\uc2a4\uc2a4\ud504\ub0ad\ub9cc\ud65c\uc7a1\uc774",
       "class": "Shaman",
@@ -3494,7 +3504,7 @@
       "retired": false
     },
     {
-      "rank": 350,
+      "rank": 351,
       "account": "siggy730#6439",
       "character": "Schuley",
       "class": "Infernalist",
@@ -3504,22 +3514,12 @@
       "retired": false
     },
     {
-      "rank": 351,
+      "rank": 352,
       "account": "Thunderarrow#3835",
       "character": "backtoedmeme",
       "class": "Blood Mage",
       "level": 98,
       "experience": 3693534137,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 352,
-      "account": "Graveless#5783",
-      "character": "AspectOfAnabolism",
-      "class": "Titan",
-      "level": 98,
-      "experience": 3692124579,
       "dead": false,
       "retired": false
     },
@@ -3595,16 +3595,6 @@
     },
     {
       "rank": 360,
-      "account": "Astarsan#4925",
-      "character": "ChaoticSpririt",
-      "class": "Lich",
-      "level": 98,
-      "experience": 3688028276,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 361,
       "account": "vancoder#9307",
       "character": "VancoderBloodmage",
       "class": "Blood Mage",
@@ -3614,7 +3604,7 @@
       "retired": false
     },
     {
-      "rank": 362,
+      "rank": 361,
       "account": "Ariharu#5004",
       "character": "Arihaaru",
       "class": "Oracle",
@@ -3624,7 +3614,7 @@
       "retired": false
     },
     {
-      "rank": 363,
+      "rank": 362,
       "account": "Exodka#9205",
       "character": "ExodkaSSF",
       "class": "Pathfinder",
@@ -3634,7 +3624,7 @@
       "retired": false
     },
     {
-      "rank": 364,
+      "rank": 363,
       "account": "Hexagon_Sun#4938",
       "character": "thisisunBEARableSSF",
       "class": "Witchhunter",
@@ -3644,7 +3634,7 @@
       "retired": false
     },
     {
-      "rank": 365,
+      "rank": 364,
       "account": "Mouflos#4057",
       "character": "TruePlinker",
       "class": "Oracle",
@@ -3654,7 +3644,7 @@
       "retired": false
     },
     {
-      "rank": 366,
+      "rank": 365,
       "account": "hokhpat#0482",
       "character": "Drowsyhawk",
       "class": "Deadeye",
@@ -3664,7 +3654,7 @@
       "retired": false
     },
     {
-      "rank": 367,
+      "rank": 366,
       "account": "nutszebra#1637",
       "character": "nutszebra_fov_go",
       "class": "Shaman",
@@ -3674,7 +3664,7 @@
       "retired": false
     },
     {
-      "rank": 368,
+      "rank": 367,
       "account": "O_andarilho#2629",
       "character": "LeeLambisame",
       "class": "Titan",
@@ -3684,7 +3674,7 @@
       "retired": false
     },
     {
-      "rank": 369,
+      "rank": 368,
       "account": "Entlol#0298",
       "character": "Bomberent",
       "class": "Witchhunter",
@@ -3694,7 +3684,7 @@
       "retired": false
     },
     {
-      "rank": 370,
+      "rank": 369,
       "account": "Friedo#9304",
       "character": "MoschtiBongo",
       "class": "Invoker",
@@ -3704,7 +3694,7 @@
       "retired": true
     },
     {
-      "rank": 371,
+      "rank": 370,
       "account": "thyttempest#0663",
       "character": "ArchitectRunner",
       "class": "Deadeye",
@@ -3714,7 +3704,7 @@
       "retired": false
     },
     {
-      "rank": 372,
+      "rank": 371,
       "account": "kokc_fanatik#9590",
       "character": "Moesko_SSF",
       "class": "Titan",
@@ -3724,12 +3714,22 @@
       "retired": true
     },
     {
-      "rank": 373,
+      "rank": 372,
       "account": "BornBrutal#6841",
       "character": "Gemnificent",
       "class": "Gemling Legionnaire",
       "level": 98,
       "experience": 3681240363,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 373,
+      "account": "Astarsan#4925",
+      "character": "ChaoticSpririt",
+      "class": "Lich",
+      "level": 98,
+      "experience": 3681197577,
       "dead": false,
       "retired": false
     },
@@ -3895,6 +3895,16 @@
     },
     {
       "rank": 390,
+      "account": "bugor70poe2#2829",
+      "character": "\u041c\u0438\u043b\u043b\u0438\u043e\u043d\u0435\u0440\u0448\u0430",
+      "class": "Pathfinder",
+      "level": 98,
+      "experience": 3667631374,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 391,
       "account": "yemao#3712",
       "character": "\u76ae\u76ae\u867e\u5c0f\u82b1\u732b",
       "class": "Infernalist",
@@ -3904,7 +3914,7 @@
       "retired": true
     },
     {
-      "rank": 391,
+      "rank": 392,
       "account": "Zhurdon#2015",
       "character": "GearedZhurdon",
       "class": "Blood Mage",
@@ -3914,7 +3924,7 @@
       "retired": false
     },
     {
-      "rank": 392,
+      "rank": 393,
       "account": "Skyater#9118",
       "character": "AtziriTlTS",
       "class": "Pathfinder",
@@ -3924,7 +3934,7 @@
       "retired": false
     },
     {
-      "rank": 393,
+      "rank": 394,
       "account": "Kostb85ua#8259",
       "character": "DadOfVarashta",
       "class": "Disciple of Varashta",
@@ -3934,7 +3944,7 @@
       "retired": false
     },
     {
-      "rank": 394,
+      "rank": 395,
       "account": "GRAFIT228#3655",
       "character": "RisaQ",
       "class": "Pathfinder",
@@ -3944,22 +3954,12 @@
       "retired": false
     },
     {
-      "rank": 395,
+      "rank": 396,
       "account": "krnprd#6612",
       "character": "krnprd",
       "class": "Infernalist",
       "level": 98,
       "experience": 3664300514,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 396,
-      "account": "bugor70poe2#2829",
-      "character": "\u041c\u0438\u043b\u043b\u0438\u043e\u043d\u0435\u0440\u0448\u0430",
-      "class": "Pathfinder",
-      "level": 98,
-      "experience": 3664298105,
       "dead": false,
       "retired": false
     },
@@ -4265,16 +4265,6 @@
     },
     {
       "rank": 427,
-      "account": "steampoe#4566",
-      "character": "Julask",
-      "class": "Titan",
-      "level": 98,
-      "experience": 3651721893,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 428,
       "account": "Krumlesmulen#7212",
       "character": "Krumlesmule",
       "class": "Pathfinder",
@@ -4284,7 +4274,7 @@
       "retired": false
     },
     {
-      "rank": 429,
+      "rank": 428,
       "account": "steissi#3112",
       "character": "RoryMcilroy",
       "class": "Infernalist",
@@ -4294,7 +4284,7 @@
       "retired": false
     },
     {
-      "rank": 430,
+      "rank": 429,
       "account": "ravenant#3690",
       "character": "ravenant_witch",
       "class": "Infernalist",
@@ -4302,6 +4292,16 @@
       "experience": 3651027229,
       "dead": false,
       "retired": true
+    },
+    {
+      "rank": 430,
+      "account": "steampoe#4566",
+      "character": "Julask",
+      "class": "Titan",
+      "level": 98,
+      "experience": 3651023941,
+      "dead": false,
+      "retired": false
     },
     {
       "rank": 431,
@@ -4335,6 +4335,16 @@
     },
     {
       "rank": 434,
+      "account": "petecreio#2445",
+      "character": "PeteSorceress",
+      "class": "Stormweaver",
+      "level": 98,
+      "experience": 3649824541,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 435,
       "account": "inner99#4246",
       "character": "Bajharja",
       "class": "Stormweaver",
@@ -4344,7 +4354,7 @@
       "retired": false
     },
     {
-      "rank": 435,
+      "rank": 436,
       "account": "black943#2598",
       "character": "rgergergergreg",
       "class": "Deadeye",
@@ -4354,7 +4364,7 @@
       "retired": false
     },
     {
-      "rank": 436,
+      "rank": 437,
       "account": "Clousinator#1002",
       "character": "FVWarriorVI",
       "class": "Titan",
@@ -4364,7 +4374,7 @@
       "retired": false
     },
     {
-      "rank": 437,
+      "rank": 438,
       "account": "..A_A#0225",
       "character": "VICHhunter",
       "class": "Witchhunter",
@@ -4374,22 +4384,12 @@
       "retired": false
     },
     {
-      "rank": 438,
+      "rank": 439,
       "account": "sacramouss#5808",
       "character": "SacraWantTowerBack",
       "class": "Deadeye",
       "level": 98,
       "experience": 3648478285,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 439,
-      "account": "petecreio#2445",
-      "character": "PeteSorceress",
-      "class": "Stormweaver",
-      "level": 98,
-      "experience": 3648325453,
       "dead": false,
       "retired": false
     },
@@ -5611,7 +5611,7 @@
       "level": 97,
       "experience": 3583991799,
       "dead": false,
-      "retired": false
+      "retired": true
     },
     {
       "rank": 562,
@@ -8535,6 +8535,16 @@
     },
     {
       "rank": 854,
+      "account": "4granom#5208",
+      "character": "McD_Ranger",
+      "class": "Pathfinder",
+      "level": 97,
+      "experience": 3412977318,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 855,
       "account": "Kittenpunchu#4379",
       "character": "OneShotLifePool",
       "class": "Titan",
@@ -8544,7 +8554,7 @@
       "retired": false
     },
     {
-      "rank": 855,
+      "rank": 856,
       "account": "path_of_czlowiek#2154",
       "character": "Asephina",
       "class": "Deadeye",
@@ -8554,7 +8564,7 @@
       "retired": false
     },
     {
-      "rank": 856,
+      "rank": 857,
       "account": "shazad_rafi#7647",
       "character": "CrazyShazadi",
       "class": "Lich",
@@ -8564,7 +8574,7 @@
       "retired": false
     },
     {
-      "rank": 857,
+      "rank": 858,
       "account": "Exfury#6995",
       "character": "Keliabao",
       "class": "Blood Mage",
@@ -8574,7 +8584,7 @@
       "retired": false
     },
     {
-      "rank": 858,
+      "rank": 859,
       "account": "KripsoPath#4090",
       "character": "KripsoGoAgain",
       "class": "Titan",
@@ -8584,7 +8594,7 @@
       "retired": false
     },
     {
-      "rank": 859,
+      "rank": 860,
       "account": "Radsy#1547",
       "character": "KharyrllSSF",
       "class": "Blood Mage",
@@ -8594,7 +8604,7 @@
       "retired": false
     },
     {
-      "rank": 860,
+      "rank": 861,
       "account": "barrelight#0105",
       "character": "selurina_hunt",
       "class": "Ritualist",
@@ -8604,7 +8614,7 @@
       "retired": false
     },
     {
-      "rank": 861,
+      "rank": 862,
       "account": "GenjurosRevenge#3782",
       "character": "Some_hobo",
       "class": "Gemling Legionnaire",
@@ -8614,22 +8624,12 @@
       "retired": false
     },
     {
-      "rank": 862,
+      "rank": 863,
       "account": "Cancos#0660",
       "character": "Cancos",
       "class": "Deadeye",
       "level": 97,
       "experience": 3410847734,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 863,
-      "account": "4granom#5208",
-      "character": "McD_Ranger",
-      "class": "Pathfinder",
-      "level": 97,
-      "experience": 3410692549,
       "dead": false,
       "retired": false
     },
@@ -8875,6 +8875,16 @@
     },
     {
       "rank": 888,
+      "account": "Harlock1969#4134",
+      "character": "Ramanah",
+      "class": "Infernalist",
+      "level": 97,
+      "experience": 3402891764,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 889,
       "account": "dude301#3144",
       "character": "BoronLeViril",
       "class": "Titan",
@@ -8884,7 +8894,7 @@
       "retired": false
     },
     {
-      "rank": 889,
+      "rank": 890,
       "account": "llexx#4621",
       "character": "BrutLeXSorc",
       "class": "Stormweaver",
@@ -8894,7 +8904,7 @@
       "retired": false
     },
     {
-      "rank": 890,
+      "rank": 891,
       "account": "KankerKneus#7339",
       "character": "HakkelMagicFan",
       "class": "Blood Mage",
@@ -8904,7 +8914,7 @@
       "retired": false
     },
     {
-      "rank": 891,
+      "rank": 892,
       "account": "Annoynamous72z#6072",
       "character": "AnnoynamousSSF",
       "class": "Invoker",
@@ -8914,7 +8924,7 @@
       "retired": false
     },
     {
-      "rank": 892,
+      "rank": 893,
       "account": "nifty2g#4746",
       "character": "Atziris_Gooner",
       "class": "Disciple of Varashta",
@@ -8922,16 +8932,6 @@
       "experience": 3401187886,
       "dead": false,
       "retired": true
-    },
-    {
-      "rank": 893,
-      "account": "Harlock1969#4134",
-      "character": "Ramanah",
-      "class": "Infernalist",
-      "level": 97,
-      "experience": 3401154930,
-      "dead": false,
-      "retired": false
     },
     {
       "rank": 894,
@@ -9149,7 +9149,7 @@
       "character": "CHILLGUYSSF",
       "class": "Amazon",
       "level": 97,
-      "experience": 3396023885,
+      "experience": 3396034811,
       "dead": false,
       "retired": false
     },
