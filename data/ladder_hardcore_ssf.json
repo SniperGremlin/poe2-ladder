@@ -1,6 +1,6 @@
 {
   "league": "Hardcore SSF",
-  "fetched_at": "2026-11-29T02:23:56.802785+00:00",
+  "fetched_at": "2026-11-29T10:45:11.383078+00:00",
   "count": 1000,
   "entries": [
     {
@@ -3015,6 +3015,16 @@
     },
     {
       "rank": 302,
+      "account": "Soarer#4610",
+      "character": "SoarerHCSSF",
+      "class": "Oracle",
+      "level": 97,
+      "experience": 3476871633,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 303,
       "account": "KadWidget#9722",
       "character": "PUTJ_Deux",
       "class": "Lich",
@@ -3024,22 +3034,12 @@
       "retired": false
     },
     {
-      "rank": 303,
+      "rank": 304,
       "account": "lolmalice#3623",
       "character": "lolmalicefireguyssf",
       "class": "Titan",
       "level": 97,
       "experience": 3476538746,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 304,
-      "account": "Soarer#4610",
-      "character": "SoarerHCSSF",
-      "class": "Oracle",
-      "level": 97,
-      "experience": 3476324907,
       "dead": false,
       "retired": false
     },
@@ -3119,7 +3119,7 @@
       "character": "Ghrbdthwk",
       "class": "Infernalist",
       "level": 97,
-      "experience": 3465303343,
+      "experience": 3466306790,
       "dead": false,
       "retired": false
     },
