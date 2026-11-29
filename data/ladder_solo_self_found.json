@@ -1,6 +1,6 @@
 {
   "league": "Solo Self-Found",
-  "fetched_at": "2026-11-28T21:09:28.387739+00:00",
+  "fetched_at": "2026-11-29T02:23:56.528608+00:00",
   "count": 1000,
   "entries": [
     {
@@ -1775,21 +1775,21 @@
     },
     {
       "rank": 178,
-      "account": "DrgHyphn#2974",
-      "character": "HyphnD",
-      "class": "Stormweaver",
-      "level": 99,
-      "experience": 3960712851,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 179,
       "account": "dankosauce#9397",
       "character": "GreenySenior",
       "class": "Pathfinder",
       "level": 99,
       "experience": 3958192718,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 179,
+      "account": "DrgHyphn#2974",
+      "character": "HyphnD",
+      "class": "Stormweaver",
+      "level": 99,
+      "experience": 3956566970,
       "dead": false,
       "retired": false
     },
@@ -3479,7 +3479,7 @@
       "character": "AspectOfAnabolism",
       "class": "Titan",
       "level": 98,
-      "experience": 3694655198,
+      "experience": 3694656472,
       "dead": false,
       "retired": false
     },
@@ -4285,6 +4285,16 @@
     },
     {
       "rank": 429,
+      "account": "petecreio#2445",
+      "character": "PeteSorceress",
+      "class": "Stormweaver",
+      "level": 98,
+      "experience": 3651301191,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 430,
       "account": "ravenant#3690",
       "character": "ravenant_witch",
       "class": "Infernalist",
@@ -4294,7 +4304,7 @@
       "retired": true
     },
     {
-      "rank": 430,
+      "rank": 431,
       "account": "steampoe#4566",
       "character": "Julask",
       "class": "Titan",
@@ -4304,7 +4314,7 @@
       "retired": false
     },
     {
-      "rank": 431,
+      "rank": 432,
       "account": "565858929#5003",
       "character": "\u7b2c\u4e09\u8cfd\u5b63",
       "class": "Deadeye",
@@ -4314,7 +4324,7 @@
       "retired": true
     },
     {
-      "rank": 432,
+      "rank": 433,
       "account": "yourun93#0543",
       "character": "rapidovych",
       "class": "Deadeye",
@@ -4324,22 +4334,12 @@
       "retired": false
     },
     {
-      "rank": 433,
+      "rank": 434,
       "account": "Kennymasters#0519",
       "character": "Kenny_Pillar",
       "class": "Gemling Legionnaire",
       "level": 98,
       "experience": 3650248785,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 434,
-      "account": "petecreio#2445",
-      "character": "PeteSorceress",
-      "class": "Stormweaver",
-      "level": 98,
-      "experience": 3649824541,
       "dead": false,
       "retired": false
     },
@@ -9149,7 +9149,7 @@
       "character": "CHILLGUYSSF",
       "class": "Amazon",
       "level": 97,
-      "experience": 3396034811,
+      "experience": 3396038548,
       "dead": false,
       "retired": false
     },
