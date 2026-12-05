@@ -1,6 +1,6 @@
 {
   "league": "HC Forbidden Rites",
-  "fetched_at": "2026-12-05T06:27:04.625951+00:00",
+  "fetched_at": "2026-12-05T15:51:35.980218+00:00",
   "count": 1000,
   "entries": [
     {
@@ -1095,22 +1095,22 @@
     },
     {
       "rank": 110,
+      "account": "MunQie#7151",
+      "character": "PotatoPickerI",
+      "class": "Spirit Walker",
+      "level": 99,
+      "experience": 4241459181,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 111,
       "account": "y01488#7457",
       "character": "\u8a31\u3055\u306a\u3044\u305e",
       "class": "Warbringer",
       "level": 99,
       "experience": 4239595733,
       "dead": true,
-      "retired": false
-    },
-    {
-      "rank": 111,
-      "account": "MunQie#7151",
-      "character": "PotatoPickerI",
-      "class": "Spirit Walker",
-      "level": 99,
-      "experience": 4237987449,
-      "dead": false,
       "retired": false
     },
     {
@@ -1205,6 +1205,16 @@
     },
     {
       "rank": 121,
+      "account": "yogofire#4719",
+      "character": "\u53c8\u767d\u53c8\u5927\u53c8\u8edf\u4e4b\u9580\u5f92\u7b2c\u5341\u4e09\u6b21\u51fa\u64ca",
+      "class": "Disciple of Varashta",
+      "level": 99,
+      "experience": 4189353319,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 122,
       "account": "tonon10#0957",
       "character": "\u0e42\u0e08\u0e2b\u0e19\u0e31\u0e07\u0e2b\u0e21\u0e32",
       "class": "Gemling Legionnaire",
@@ -1214,7 +1224,7 @@
       "retired": false
     },
     {
-      "rank": 122,
+      "rank": 123,
       "account": "Botyara2#6364",
       "character": "ETO_BOTYARA_TWO",
       "class": "Ritualist",
@@ -1224,7 +1234,7 @@
       "retired": false
     },
     {
-      "rank": 123,
+      "rank": 124,
       "account": "39130664#1578",
       "character": "\u5361\u53e4\u5170\u4f63\u5175\u516d\u4e16",
       "class": "Gemling Legionnaire",
@@ -1234,7 +1244,7 @@
       "retired": false
     },
     {
-      "rank": 124,
+      "rank": 125,
       "account": "200icqPlay#5282",
       "character": "akathizein",
       "class": "Deadeye",
@@ -1244,22 +1254,12 @@
       "retired": false
     },
     {
-      "rank": 125,
-      "account": "yogofire#4719",
-      "character": "\u53c8\u767d\u53c8\u5927\u53c8\u8edf\u4e4b\u9580\u5f92\u7b2c\u5341\u4e09\u6b21\u51fa\u64ca",
-      "class": "Disciple of Varashta",
-      "level": 99,
-      "experience": 4173335488,
-      "dead": false,
-      "retired": false
-    },
-    {
       "rank": 126,
       "account": "S5kumba#0302",
       "character": "Rupturethesoul",
       "class": "Lich",
       "level": 99,
-      "experience": 4171999429,
+      "experience": 4172195202,
       "dead": false,
       "retired": false
     },
@@ -2175,22 +2175,22 @@
     },
     {
       "rank": 218,
+      "account": "poerealukechan#9473",
+      "character": "SoplyaTimeMaster",
+      "class": "Chronomancer",
+      "level": 99,
+      "experience": 4018377775,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 219,
       "account": "SkyXneo#4093",
       "character": "SkyneoHC_",
       "class": "Oracle",
       "level": 99,
       "experience": 4018376834,
       "dead": true,
-      "retired": false
-    },
-    {
-      "rank": 219,
-      "account": "poerealukechan#9473",
-      "character": "SoplyaTimeMaster",
-      "class": "Chronomancer",
-      "level": 99,
-      "experience": 4017987619,
-      "dead": false,
       "retired": false
     },
     {
@@ -2545,6 +2545,16 @@
     },
     {
       "rank": 255,
+      "account": "\u9b54\u5728\u624b\u5fc3\u821e#3016",
+      "character": "\u5b59\u5272\u4e0d\u8214",
+      "class": "Spirit Walker",
+      "level": 99,
+      "experience": 3991656488,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 256,
       "account": "sdaww#4378",
       "character": "jojok_hc",
       "class": "Ritualist",
@@ -2554,23 +2564,13 @@
       "retired": false
     },
     {
-      "rank": 256,
+      "rank": 257,
       "account": "Mentor81#7336",
       "character": "HC_FR_Char_Three",
       "class": "Gemling Legionnaire",
       "level": 99,
       "experience": 3990117872,
       "dead": true,
-      "retired": false
-    },
-    {
-      "rank": 257,
-      "account": "\u9b54\u5728\u624b\u5fc3\u821e#3016",
-      "character": "\u5b59\u5272\u4e0d\u8214",
-      "class": "Spirit Walker",
-      "level": 99,
-      "experience": 3989593209,
-      "dead": false,
       "retired": false
     },
     {
@@ -2639,7 +2639,7 @@
       "character": "RituralistRites",
       "class": "Ritualist",
       "level": 99,
-      "experience": 3982799684,
+      "experience": 3983255890,
       "dead": false,
       "retired": false
     },
@@ -2749,7 +2749,7 @@
       "character": "LIMIT_LINE",
       "class": "Spirit Walker",
       "level": 99,
-      "experience": 3973219371,
+      "experience": 3973667798,
       "dead": false,
       "retired": false
     },
@@ -2885,6 +2885,16 @@
     },
     {
       "rank": 289,
+      "account": "tsomtsom#3565",
+      "character": "asdfssfa",
+      "class": "Disciple of Varashta",
+      "level": 99,
+      "experience": 3959519062,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 290,
       "account": "westlake1012#1171",
       "character": "\u897f\u6e56\u5c45\u58eb",
       "class": "Spirit Walker",
@@ -2894,7 +2904,7 @@
       "retired": false
     },
     {
-      "rank": 290,
+      "rank": 291,
       "account": "sor#8471",
       "character": "\u95e8\u5f92\u65e0\u654c\u4e0d\u662f\u6211\u65e0\u654c",
       "class": "Disciple of Varashta",
@@ -2904,7 +2914,7 @@
       "retired": false
     },
     {
-      "rank": 291,
+      "rank": 292,
       "account": "sulianyan9#2880",
       "character": "\u82cf\u601c\u70df\u5e26\u5b9d\u5b9d",
       "class": "Lich",
@@ -2914,7 +2924,7 @@
       "retired": false
     },
     {
-      "rank": 292,
+      "rank": 293,
       "account": "Climbjoe#2231",
       "character": "OrangeBloodyHell",
       "class": "Infernalist",
@@ -2924,22 +2934,12 @@
       "retired": false
     },
     {
-      "rank": 293,
+      "rank": 294,
       "account": "orakusake#0359",
       "character": "Djegabit",
       "class": "Disciple of Varashta",
       "level": 99,
       "experience": 3955795959,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 294,
-      "account": "tsomtsom#3565",
-      "character": "asdfssfa",
-      "class": "Disciple of Varashta",
-      "level": 99,
-      "experience": 3955584026,
       "dead": false,
       "retired": false
     },
@@ -3585,6 +3585,16 @@
     },
     {
       "rank": 359,
+      "account": "\u9b54\u5728\u624b\u5fc3\u821e#3016",
+      "character": "\u8214\u7530\u4e0d\u751c",
+      "class": "Lich",
+      "level": 98,
+      "experience": 3884821789,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 360,
       "account": "baiou#8297",
       "character": "\u8239\u5934\u9ed1\u50e7",
       "class": "Acolyte of Chayula",
@@ -3594,7 +3604,7 @@
       "retired": false
     },
     {
-      "rank": 360,
+      "rank": 361,
       "account": "Mati#8418",
       "character": "Matildeczx",
       "class": "Tactician",
@@ -3604,7 +3614,7 @@
       "retired": false
     },
     {
-      "rank": 361,
+      "rank": 362,
       "account": "CULLER#9382",
       "character": "\u5c0f\u602a\u6d4b\u8bd5",
       "class": "Deadeye",
@@ -3614,22 +3624,12 @@
       "retired": false
     },
     {
-      "rank": 362,
+      "rank": 363,
       "account": "gkzhdlsqhzj#3699",
       "character": "\ud558\ub4dc\ucf54\uc5b4\uc778\ubcf4\ucee4",
       "class": "Invoker",
       "level": 98,
       "experience": 3880707172,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 363,
-      "account": "\u9b54\u5728\u624b\u5fc3\u821e#3016",
-      "character": "\u8214\u7530\u4e0d\u751c",
-      "class": "Lich",
-      "level": 98,
-      "experience": 3880062808,
       "dead": false,
       "retired": false
     },
@@ -3719,7 +3719,7 @@
       "character": "ArcSft",
       "class": "Shaman",
       "level": 98,
-      "experience": 3866493453,
+      "experience": 3867298888,
       "dead": false,
       "retired": false
     },
@@ -4025,22 +4025,22 @@
     },
     {
       "rank": 403,
+      "account": "ssggreat#3377",
+      "character": "\u77f3\u982d\u54e5\u9583\u56de\u56db\u4e16",
+      "class": "Spirit Walker",
+      "level": 98,
+      "experience": 3830801966,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 404,
       "account": "\ud050\ud050\ud050#6888",
       "character": "\ud050\ud050\ud654\uc5fc\uc73c\ub85c\uac00\uc790",
       "class": "Gemling Legionnaire",
       "level": 98,
       "experience": 3830512340,
       "dead": true,
-      "retired": false
-    },
-    {
-      "rank": 404,
-      "account": "ssggreat#3377",
-      "character": "\u77f3\u982d\u54e5\u9583\u56de\u56db\u4e16",
-      "class": "Spirit Walker",
-      "level": 98,
-      "experience": 3829935223,
-      "dead": false,
       "retired": false
     },
     {
@@ -4105,6 +4105,16 @@
     },
     {
       "rank": 411,
+      "account": "skylife1224#3106",
+      "character": "\ub530\ucf69\uc73c\uc2a4\uc2a4",
+      "class": "Oracle",
+      "level": 98,
+      "experience": 3825366232,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 412,
       "account": "come_on#1182",
       "character": "ForbiddenDruidHC",
       "class": "Oracle",
@@ -4114,7 +4124,7 @@
       "retired": false
     },
     {
-      "rank": 412,
+      "rank": 413,
       "account": "tsura#3376",
       "character": "tsuracex",
       "class": "Blood Mage",
@@ -4124,7 +4134,7 @@
       "retired": false
     },
     {
-      "rank": 413,
+      "rank": 414,
       "account": "anxiaoyi1#1280",
       "character": "gosujxfreediv",
       "class": "Tactician",
@@ -4134,23 +4144,13 @@
       "retired": false
     },
     {
-      "rank": 414,
+      "rank": 415,
       "account": "Qin#9872",
       "character": "\u9694\u58c1\u738b\u54e5",
       "class": "Lich",
       "level": 98,
       "experience": 3820527107,
       "dead": true,
-      "retired": false
-    },
-    {
-      "rank": 415,
-      "account": "skylife1224#3106",
-      "character": "\ub530\ucf69\uc73c\uc2a4\uc2a4",
-      "class": "Oracle",
-      "level": 98,
-      "experience": 3819131466,
-      "dead": false,
       "retired": false
     },
     {
@@ -5159,7 +5159,7 @@
       "character": "\u0425\u043e\u043b\u0438\u041f\u043e\u043f\u043a\u0430",
       "class": "Spirit Walker",
       "level": 98,
-      "experience": 3761872561,
+      "experience": 3762251583,
       "dead": false,
       "retired": false
     },
@@ -5235,6 +5235,16 @@
     },
     {
       "rank": 524,
+      "account": "Lord_Igorius#0005",
+      "character": "\u041a\u043e\u043d\u043a\u0438\u0441\u0442\u0430_\u0422\u041d\u0421",
+      "class": "Martial Artist",
+      "level": 98,
+      "experience": 3756358339,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 525,
       "account": "anton_gara#5796",
       "character": "UniqueShotOverMeta",
       "class": "Martial Artist",
@@ -5244,7 +5254,7 @@
       "retired": false
     },
     {
-      "rank": 525,
+      "rank": 526,
       "account": "Beep_I_Beep#3068",
       "character": "Dark_Widow",
       "class": "Blood Mage",
@@ -5254,7 +5264,7 @@
       "retired": false
     },
     {
-      "rank": 526,
+      "rank": 527,
       "account": "MuHYcuK#0077",
       "character": "MuHYc_THC",
       "class": "Disciple of Varashta",
@@ -5264,7 +5274,7 @@
       "retired": false
     },
     {
-      "rank": 527,
+      "rank": 528,
       "account": "Engfinity#0654",
       "character": "\u0e1c\u0e39\u0e49\u0e2b\u0e0d\u0e34\u0e07\u0e17\u0e35\u0e48\u0e40\u0e25\u0e48\u0e19\u0e42\u0e07\u0e48\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14",
       "class": "Martial Artist",
@@ -5274,22 +5284,12 @@
       "retired": false
     },
     {
-      "rank": 528,
+      "rank": 529,
       "account": "yuyicc#5840",
       "character": "\u9c7c\u5fc6\u4e00\u4e16",
       "class": "Disciple of Varashta",
       "level": 98,
       "experience": 3752704953,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 529,
-      "account": "Lord_Igorius#0005",
-      "character": "\u041a\u043e\u043d\u043a\u0438\u0441\u0442\u0430_\u0422\u041d\u0421",
-      "class": "Martial Artist",
-      "level": 98,
-      "experience": 3751874802,
       "dead": false,
       "retired": false
     },
@@ -5355,6 +5355,16 @@
     },
     {
       "rank": 536,
+      "account": "patient-chine66#4313",
+      "character": "OXOTHUK_HA_EHOTOB",
+      "class": "Spirit Walker",
+      "level": 98,
+      "experience": 3748043140,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 537,
       "account": "donkatzu#7413",
       "character": "\ucc28\uc728\ub77c\uc0ac\uc6a9",
       "class": "Martial Artist",
@@ -5364,7 +5374,7 @@
       "retired": false
     },
     {
-      "rank": 537,
+      "rank": 538,
       "account": "11Floor#2607",
       "character": "\u0e21\u0e31\u0e19\u0e08\u0e1a\u0e41\u0e25\u0e49\u0e27\u0e2d\u0e19\u0e32\u0e04\u0e34\u0e19\u0e1c\u0e21\u0e41\u0e15\u0e01",
       "class": "Gemling Legionnaire",
@@ -5374,7 +5384,7 @@
       "retired": false
     },
     {
-      "rank": 538,
+      "rank": 539,
       "account": "Dzmx#9354",
       "character": "aaaaaGuOaaaaa",
       "class": "Chronomancer",
@@ -5384,7 +5394,7 @@
       "retired": false
     },
     {
-      "rank": 539,
+      "rank": 540,
       "account": "sai5983#5711",
       "character": "\u6253\u4e0d\u8fc7\u5c31\u52a0\u5165\u54a7",
       "class": "Disciple of Varashta",
@@ -5394,22 +5404,12 @@
       "retired": false
     },
     {
-      "rank": 540,
+      "rank": 541,
       "account": "jannik252#7516",
       "character": "sbhrtsrtgbhhsdbsdghrfhs",
       "class": "Disciple of Varashta",
       "level": 98,
       "experience": 3746636331,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 541,
-      "account": "patient-chine66#4313",
-      "character": "OXOTHUK_HA_EHOTOB",
-      "class": "Spirit Walker",
-      "level": 98,
-      "experience": 3745128967,
       "dead": false,
       "retired": false
     },
@@ -5755,6 +5755,16 @@
     },
     {
       "rank": 576,
+      "account": "\u51ac\u65e5\u6696\u9633#5194",
+      "character": "\u5c0f\u7389\u7389\u554a",
+      "class": "Spirit Walker",
+      "level": 98,
+      "experience": 3728353774,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 577,
       "account": "jjobbo1#7849",
       "character": "\uad74\uc808\uc77c\ud638\uae30",
       "class": "Gemling Legionnaire",
@@ -5764,7 +5774,7 @@
       "retired": false
     },
     {
-      "rank": 577,
+      "rank": 578,
       "account": "joker#1460",
       "character": "NWHDZSA",
       "class": "Lich",
@@ -5774,7 +5784,7 @@
       "retired": false
     },
     {
-      "rank": 578,
+      "rank": 579,
       "account": "wesleygc33#1871",
       "character": "HCScrubbins",
       "class": "Deadeye",
@@ -5784,7 +5794,7 @@
       "retired": false
     },
     {
-      "rank": 579,
+      "rank": 580,
       "account": "\uce7c\uc2a4\uacbd#7345",
       "character": "\uc2dd\uc2a4_\uc800\uc2a4\ud2b8",
       "class": "Martial Artist",
@@ -5794,7 +5804,7 @@
       "retired": false
     },
     {
-      "rank": 580,
+      "rank": 581,
       "account": "INx2M6#0348",
       "character": "zima_asjhdakjslf",
       "class": "Gemling Legionnaire",
@@ -5804,7 +5814,7 @@
       "retired": false
     },
     {
-      "rank": 581,
+      "rank": 582,
       "account": "\u94a9\u5fc3\u8c46\u89d2#0951",
       "character": "darlongOvO",
       "class": "Disciple of Varashta",
@@ -5814,7 +5824,7 @@
       "retired": false
     },
     {
-      "rank": 582,
+      "rank": 583,
       "account": "DaLiAbba#9352",
       "character": "DaLi_BB",
       "class": "Disciple of Varashta",
@@ -5824,7 +5834,7 @@
       "retired": false
     },
     {
-      "rank": 583,
+      "rank": 584,
       "account": "Botiaraaaa#0415",
       "character": "WISPKILLER",
       "class": "Gemling Legionnaire",
@@ -5834,7 +5844,7 @@
       "retired": false
     },
     {
-      "rank": 584,
+      "rank": 585,
       "account": "I_hate_this_map#4595",
       "character": "ShalltearBloodfallenHC",
       "class": "Infernalist",
@@ -5844,7 +5854,7 @@
       "retired": false
     },
     {
-      "rank": 585,
+      "rank": 586,
       "account": "qianyuGG#0397",
       "character": "\u674e\u4e58\u98ce\u821f\u884c",
       "class": "Disciple of Varashta",
@@ -5854,7 +5864,7 @@
       "retired": false
     },
     {
-      "rank": 586,
+      "rank": 587,
       "account": "Mongnang#5046",
       "character": "\uc653\uc12d\ud558\uc2dc\uc9c0\uc694",
       "class": "Oracle",
@@ -5864,7 +5874,7 @@
       "retired": false
     },
     {
-      "rank": 587,
+      "rank": 588,
       "account": "\u9192\u7740\u9189#6175",
       "character": "\u63a5\u7740\u594f\u4e50\u63a5\u8457\u6b66",
       "class": "Disciple of Varashta",
@@ -5874,7 +5884,7 @@
       "retired": false
     },
     {
-      "rank": 588,
+      "rank": 589,
       "account": "Elchai#1975",
       "character": "DadTalk",
       "class": "Spirit Walker",
@@ -5884,7 +5894,7 @@
       "retired": false
     },
     {
-      "rank": 589,
+      "rank": 590,
       "account": "Kegusto#5796",
       "character": "KegusForbiddenRites",
       "class": "Martial Artist",
@@ -5894,7 +5904,7 @@
       "retired": false
     },
     {
-      "rank": 590,
+      "rank": 591,
       "account": "kote_kun#3228",
       "character": "kotekunFRFR",
       "class": "Blood Mage",
@@ -5904,23 +5914,13 @@
       "retired": false
     },
     {
-      "rank": 591,
+      "rank": 592,
       "account": "force626#9525",
       "character": "\ud558\ub4dc\ucf54\uc5b4\ub85c\ub85c_\ub3cc\uc544\uc628\uc7bc\ub9c1\ud50c\ub9ac\ucee4",
       "class": "Gemling Legionnaire",
       "level": 98,
       "experience": 3720442901,
       "dead": true,
-      "retired": false
-    },
-    {
-      "rank": 592,
-      "account": "\u51ac\u65e5\u6696\u9633#5194",
-      "character": "\u5c0f\u7389\u7389\u554a",
-      "class": "Spirit Walker",
-      "level": 98,
-      "experience": 3719790226,
-      "dead": false,
       "retired": false
     },
     {
@@ -6645,6 +6645,16 @@
     },
     {
       "rank": 665,
+      "account": "Sutinai#2116",
+      "character": "NaiTheBody",
+      "class": "Infernalist",
+      "level": 98,
+      "experience": 3680468597,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 666,
       "account": "bytemyst#5770",
       "character": "Mogveil",
       "class": "Martial Artist",
@@ -6654,7 +6664,7 @@
       "retired": false
     },
     {
-      "rank": 666,
+      "rank": 667,
       "account": "Grenpa#6686",
       "character": "\u041a\u0440\u0438\u0432\u0430\u044f\u041b\u0430\u043f\u043a\u0430",
       "class": "Martial Artist",
@@ -6664,7 +6674,7 @@
       "retired": false
     },
     {
-      "rank": 667,
+      "rank": 668,
       "account": "\u5927\u5927\u602a#1367",
       "character": "\u5317\u65b9\u6811\u6839",
       "class": "Lich",
@@ -6674,7 +6684,7 @@
       "retired": false
     },
     {
-      "rank": 668,
+      "rank": 669,
       "account": "popopo#8994",
       "character": "\u7f8e\u5566\u7f8e\u5566",
       "class": "Gemling Legionnaire",
@@ -6684,7 +6694,7 @@
       "retired": false
     },
     {
-      "rank": 669,
+      "rank": 670,
       "account": "kober#1734",
       "character": "rhrtsuuuuu",
       "class": "Disciple of Varashta",
@@ -6694,7 +6704,7 @@
       "retired": false
     },
     {
-      "rank": 670,
+      "rank": 671,
       "account": "milu19880422#7704",
       "character": "\u6843\u5b50\u8ff7\u8def",
       "class": "Martial Artist",
@@ -6704,7 +6714,7 @@
       "retired": false
     },
     {
-      "rank": 671,
+      "rank": 672,
       "account": "AC30#4805",
       "character": "\uc774\ud638\uae30_\uc9c0\ucf1c",
       "class": "Gemling Legionnaire",
@@ -6714,7 +6724,7 @@
       "retired": false
     },
     {
-      "rank": 672,
+      "rank": 673,
       "account": "cbj512#1452",
       "character": "Dosa_WuW",
       "class": "Disciple of Varashta",
@@ -6724,22 +6734,12 @@
       "retired": false
     },
     {
-      "rank": 673,
+      "rank": 674,
       "account": "Infashinol#5802",
       "character": "PeanutClown",
       "class": "Disciple of Varashta",
       "level": 98,
       "experience": 3678108708,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 674,
-      "account": "Sutinai#2116",
-      "character": "NaiTheBody",
-      "class": "Infernalist",
-      "level": 98,
-      "experience": 3677839756,
       "dead": false,
       "retired": false
     },
@@ -8675,6 +8675,16 @@
     },
     {
       "rank": 868,
+      "account": "biennial_ration7#9687",
+      "character": "Reflectidze",
+      "class": "Witchhunter",
+      "level": 97,
+      "experience": 3594983693,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 869,
       "account": "sundere#9689",
       "character": "\ub124\ubc84\ub2e4\uc774\ubabd\ud06c",
       "class": "Martial Artist",
@@ -8684,7 +8694,7 @@
       "retired": false
     },
     {
-      "rank": 869,
+      "rank": 870,
       "account": "NoRoseNoSky#3012",
       "character": "SprinklesTheCat",
       "class": "Oracle",
@@ -8694,7 +8704,7 @@
       "retired": false
     },
     {
-      "rank": 870,
+      "rank": 871,
       "account": "pirering#2473",
       "character": "\ub7ec\uc26c\ub9e8",
       "class": "Martial Artist",
@@ -8704,7 +8714,7 @@
       "retired": false
     },
     {
-      "rank": 871,
+      "rank": 872,
       "account": "tgbsdy#0329",
       "character": "\u5c0f\u80e1\u5b50\u6b66\u529f\u5c3d\u5931\u5316\u8eab\u5c0f\u841d\u535c",
       "class": "Gemling Legionnaire",
@@ -8714,7 +8724,7 @@
       "retired": false
     },
     {
-      "rank": 872,
+      "rank": 873,
       "account": "akenaizi#6647",
       "character": "zishencaigou",
       "class": "Gemling Legionnaire",
@@ -8724,7 +8734,7 @@
       "retired": false
     },
     {
-      "rank": 873,
+      "rank": 874,
       "account": "TemplateOfAMan#9179",
       "character": "EasyPeasy_HC",
       "class": "Disciple of Varashta",
@@ -8734,7 +8744,7 @@
       "retired": false
     },
     {
-      "rank": 874,
+      "rank": 875,
       "account": "\u958b\u5c40\u4e00\u96bb\u9d28#4615",
       "character": "\u6cb3\u5cb8\u91d8\u5b50\u6236",
       "class": "Gemling Legionnaire",
@@ -8744,7 +8754,7 @@
       "retired": false
     },
     {
-      "rank": 875,
+      "rank": 876,
       "account": "gonggenk#9524",
       "character": "HC_Rite_\u0e2b\u0e32\u0e2b\u0e21\u0e33",
       "class": "Spirit Walker",
@@ -8754,7 +8764,7 @@
       "retired": false
     },
     {
-      "rank": 876,
+      "rank": 877,
       "account": "yanling#5226",
       "character": "\u9b47\u7075\u52ab",
       "class": "Spirit Walker",
@@ -8764,7 +8774,7 @@
       "retired": false
     },
     {
-      "rank": 877,
+      "rank": 878,
       "account": "Brego515#8753",
       "character": "Brego_Spirytus_Walker",
       "class": "Spirit Walker",
@@ -8774,7 +8784,7 @@
       "retired": false
     },
     {
-      "rank": 878,
+      "rank": 879,
       "account": "cuvitcuvit#0074",
       "character": "cuvitcuvet",
       "class": "Martial Artist",
@@ -8784,7 +8794,7 @@
       "retired": false
     },
     {
-      "rank": 879,
+      "rank": 880,
       "account": "Legioner#7596",
       "character": "TampaStar",
       "class": "Gemling Legionnaire",
@@ -8794,7 +8804,7 @@
       "retired": false
     },
     {
-      "rank": 880,
+      "rank": 881,
       "account": "yucimeilixiang#3549",
       "character": "\u5929\u6853\u4e13\u5bb6\u7b2c\u4e8c\u4e16",
       "class": "Infernalist",
@@ -8804,7 +8814,7 @@
       "retired": false
     },
     {
-      "rank": 881,
+      "rank": 882,
       "account": "Mati#8418",
       "character": "MatildeFav",
       "class": "Tactician",
@@ -8814,7 +8824,7 @@
       "retired": false
     },
     {
-      "rank": 882,
+      "rank": 883,
       "account": "xff13213#8443",
       "character": "\u9580\u5929\u5e1d\u5927\u6230\u54e5\u65af\u62c9",
       "class": "Disciple of Varashta",
@@ -8824,7 +8834,7 @@
       "retired": false
     },
     {
-      "rank": 883,
+      "rank": 884,
       "account": "QXtSy7dn#8502",
       "character": "cghddfg",
       "class": "Ritualist",
@@ -8834,7 +8844,7 @@
       "retired": false
     },
     {
-      "rank": 884,
+      "rank": 885,
       "account": "vious#2124",
       "character": "NanayaSajida",
       "class": "Disciple of Varashta",
@@ -8844,7 +8854,7 @@
       "retired": false
     },
     {
-      "rank": 885,
+      "rank": 886,
       "account": "pkpk#3440",
       "character": "\ud654\uc5fc\ud30c\ud654\uc5fc\ud30c",
       "class": "Gemling Legionnaire",
@@ -8854,7 +8864,7 @@
       "retired": false
     },
     {
-      "rank": 886,
+      "rank": 887,
       "account": "zuoei1i#9512",
       "character": "zzuueeiii",
       "class": "Gemling Legionnaire",
@@ -8864,7 +8874,7 @@
       "retired": false
     },
     {
-      "rank": 887,
+      "rank": 888,
       "account": "mukalhl#7642",
       "character": "\u72c2\u66b4\u95e8\u5f92",
       "class": "Disciple of Varashta",
@@ -8874,7 +8884,7 @@
       "retired": false
     },
     {
-      "rank": 888,
+      "rank": 889,
       "account": "Stepanovkelevra#9893",
       "character": "Neuro__Buddha",
       "class": "Martial Artist",
@@ -8884,7 +8894,7 @@
       "retired": false
     },
     {
-      "rank": 889,
+      "rank": 890,
       "account": "Spoodits#0809",
       "character": "Gausscannon",
       "class": "Gemling Legionnaire",
@@ -8894,7 +8904,7 @@
       "retired": false
     },
     {
-      "rank": 890,
+      "rank": 891,
       "account": "burynerds#4463",
       "character": "IamAFKing",
       "class": "Gemling Legionnaire",
@@ -8904,7 +8914,7 @@
       "retired": false
     },
     {
-      "rank": 891,
+      "rank": 892,
       "account": "BrokenCadaver#0733",
       "character": "Co_ckCore",
       "class": "Infernalist",
@@ -8914,7 +8924,7 @@
       "retired": false
     },
     {
-      "rank": 892,
+      "rank": 893,
       "account": "HardlineTM#7472",
       "character": "Hardline_WideSpread",
       "class": "Gemling Legionnaire",
@@ -8924,7 +8934,7 @@
       "retired": false
     },
     {
-      "rank": 893,
+      "rank": 894,
       "account": "Micurasi#4080",
       "character": "\u041a\u0435\u043a\u0440\u044b\u0447\u0430\u043c\u0430\u043c\u0435\u043f\u0443\u0437\u043e\u0440\u0435\u0437\u0430\u043b",
       "class": "Disciple of Varashta",
@@ -8934,7 +8944,7 @@
       "retired": false
     },
     {
-      "rank": 894,
+      "rank": 895,
       "account": "\uc57d\ud574\uc591#2260",
       "character": "\uace0\uc591\uc774\uc0ac\ud638\uae30",
       "class": "Gemling Legionnaire",
@@ -8944,7 +8954,7 @@
       "retired": false
     },
     {
-      "rank": 895,
+      "rank": 896,
       "account": "paomo#9601",
       "character": "\u54d4\u54e9\u65e9\u82d7",
       "class": "Infernalist",
@@ -8954,7 +8964,7 @@
       "retired": false
     },
     {
-      "rank": 896,
+      "rank": 897,
       "account": "Rew_#5980",
       "character": "Rouz_",
       "class": "Disciple of Varashta",
@@ -8964,7 +8974,7 @@
       "retired": false
     },
     {
-      "rank": 897,
+      "rank": 898,
       "account": "lao564171620#8297",
       "character": "\u4f5c\u6b7b\u4ef2",
       "class": "Disciple of Varashta",
@@ -8974,7 +8984,17 @@
       "retired": false
     },
     {
-      "rank": 898,
+      "rank": 899,
+      "account": "next-annual6#2309",
+      "character": "Diedtomanytimes",
+      "class": "Lich",
+      "level": 97,
+      "experience": 3577110641,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 900,
       "account": "Todo99#4674",
       "character": "Urmumshole",
       "class": "Titan",
@@ -8984,7 +9004,7 @@
       "retired": false
     },
     {
-      "rank": 899,
+      "rank": 901,
       "account": "Bloodwinz#4030",
       "character": "wscgr",
       "class": "Acolyte of Chayula",
@@ -8994,7 +9014,7 @@
       "retired": false
     },
     {
-      "rank": 900,
+      "rank": 902,
       "account": "MethMobil23#0142",
       "character": "HcMethMana",
       "class": "Shaman",
@@ -9004,7 +9024,7 @@
       "retired": false
     },
     {
-      "rank": 901,
+      "rank": 903,
       "account": "Guvna_Keki#8592",
       "character": "Mooochi",
       "class": "Disciple of Varashta",
@@ -9014,7 +9034,7 @@
       "retired": false
     },
     {
-      "rank": 902,
+      "rank": 904,
       "account": "\u9192\u7740\u9189#6175",
       "character": "zelsx",
       "class": "Infernalist",
@@ -9024,7 +9044,7 @@
       "retired": false
     },
     {
-      "rank": 903,
+      "rank": 905,
       "account": "\ucc2c\ud601#5293",
       "character": "\ucc28\uad11\ubbfc_\u3160",
       "class": "Martial Artist",
@@ -9034,7 +9054,7 @@
       "retired": false
     },
     {
-      "rank": 904,
+      "rank": 906,
       "account": "GwentEnjoyer#7517",
       "character": "CuckoldGameplay",
       "class": "Spirit Walker",
@@ -9044,7 +9064,7 @@
       "retired": false
     },
     {
-      "rank": 905,
+      "rank": 907,
       "account": "FuRIOuS19rus#6904",
       "character": "\u041c\u0435\u043c\u043f\u043b\u0435\u043a\u0441",
       "class": "Oracle",
@@ -9054,7 +9074,7 @@
       "retired": false
     },
     {
-      "rank": 906,
+      "rank": 908,
       "account": "GentleMilos#6307",
       "character": "\u4e1c\u65b9\u591c\u672a\u592e",
       "class": "Disciple of Varashta",
@@ -9064,7 +9084,7 @@
       "retired": false
     },
     {
-      "rank": 907,
+      "rank": 909,
       "account": "\ud558\ucf54\uc194\ud50c#2242",
       "character": "\uac1c\uac19\uc740\ub118\uc5b4\uc9d0",
       "class": "Disciple of Varashta",
@@ -9074,7 +9094,7 @@
       "retired": false
     },
     {
-      "rank": 908,
+      "rank": 910,
       "account": "yinbing1314gubai#1694",
       "character": "\u5175\u54e5\u4e36\u4e07\u84dd\u56fe\u817e",
       "class": "Shaman",
@@ -9084,7 +9104,7 @@
       "retired": false
     },
     {
-      "rank": 909,
+      "rank": 911,
       "account": "manakodoko#4807",
       "character": "\u5e7d\u5e7d\u5b50\u9f20",
       "class": "Spirit Walker",
@@ -9094,7 +9114,7 @@
       "retired": false
     },
     {
-      "rank": 910,
+      "rank": 912,
       "account": "whdmsgh123#9486",
       "character": "\uae08\uac15\ubd88\uad34_",
       "class": "Martial Artist",
@@ -9104,7 +9124,7 @@
       "retired": false
     },
     {
-      "rank": 911,
+      "rank": 913,
       "account": "myronath#1943",
       "character": "Doomed_To_Failure",
       "class": "Invoker",
@@ -9114,7 +9134,7 @@
       "retired": false
     },
     {
-      "rank": 912,
+      "rank": 914,
       "account": "Jabolvadelec#1005",
       "character": "Bespilotnica",
       "class": "Spirit Walker",
@@ -9124,7 +9144,7 @@
       "retired": false
     },
     {
-      "rank": 913,
+      "rank": 915,
       "account": "30727851#3227",
       "character": "\u53d1\u8fab\u62fe\u8352\u8005",
       "class": "Chronomancer",
@@ -9134,7 +9154,7 @@
       "retired": false
     },
     {
-      "rank": 914,
+      "rank": 916,
       "account": "RusinExile#4351",
       "character": "RusinMonk",
       "class": "Martial Artist",
@@ -9144,7 +9164,7 @@
       "retired": false
     },
     {
-      "rank": 915,
+      "rank": 917,
       "account": "zhaofan492455697#2419",
       "character": "\u4e24\u811a\u5012\u7acb\u88ab\u62bd\u9640\u87ba",
       "class": "Spirit Walker",
@@ -9154,7 +9174,7 @@
       "retired": false
     },
     {
-      "rank": 916,
+      "rank": 918,
       "account": "melly_o#7565",
       "character": "\u5b89\u5168\u304a\u3062",
       "class": "Oracle",
@@ -9164,17 +9184,7 @@
       "retired": false
     },
     {
-      "rank": 917,
-      "account": "next-annual6#2309",
-      "character": "Diedtomanytimes",
-      "class": "Lich",
-      "level": 97,
-      "experience": 3567404571,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 918,
+      "rank": 919,
       "account": "KiraTub#2794",
       "character": "_Zaos_",
       "class": "Disciple of Varashta",
@@ -9184,7 +9194,7 @@
       "retired": false
     },
     {
-      "rank": 919,
+      "rank": 920,
       "account": "wowlolkekasik#4021",
       "character": "Wendettka",
       "class": "Disciple of Varashta",
@@ -9194,7 +9204,7 @@
       "retired": false
     },
     {
-      "rank": 920,
+      "rank": 921,
       "account": "afgsaghfs#6738",
       "character": "aasdadaw",
       "class": "Disciple of Varashta",
@@ -9204,7 +9214,7 @@
       "retired": false
     },
     {
-      "rank": 921,
+      "rank": 922,
       "account": "INx2M6#0348",
       "character": "zima_sahudihaf",
       "class": "Gemling Legionnaire",
@@ -9214,7 +9224,7 @@
       "retired": false
     },
     {
-      "rank": 922,
+      "rank": 923,
       "account": "DNEL#7382",
       "character": "\ub514\ub12c\uc0e4\uba3c",
       "class": "Shaman",
@@ -9224,7 +9234,7 @@
       "retired": false
     },
     {
-      "rank": 923,
+      "rank": 924,
       "account": "Youhe2#3946",
       "character": "HC_Forbidden_Youhe",
       "class": "Gemling Legionnaire",
@@ -9234,7 +9244,7 @@
       "retired": false
     },
     {
-      "rank": 924,
+      "rank": 925,
       "account": "\uae4c\ub300\uae30\uc778\uc0dd#4242",
       "character": "\ubc14\ub77c\uc0ac\ube44\uc77c\ud638\uae30",
       "class": "Disciple of Varashta",
@@ -9244,7 +9254,7 @@
       "retired": false
     },
     {
-      "rank": 925,
+      "rank": 926,
       "account": "\ucca0\ubd80\uc9c0#5120",
       "character": "\uc57c\uad6c\ub974\uc9c0",
       "class": "Disciple of Varashta",
@@ -9254,7 +9264,7 @@
       "retired": false
     },
     {
-      "rank": 926,
+      "rank": 927,
       "account": "adahai00110#9401",
       "character": "\u5e2d\u5fb7\u4f1a\u4e36\u9e21\u9e3d",
       "class": "Lich",
@@ -9264,7 +9274,7 @@
       "retired": false
     },
     {
-      "rank": 927,
+      "rank": 928,
       "account": "zuimoshi#1713",
       "character": "\u9189\u964c\u4e16",
       "class": "Lich",
@@ -9274,7 +9284,7 @@
       "retired": false
     },
     {
-      "rank": 928,
+      "rank": 929,
       "account": "RogersEmeril68#6967",
       "character": "\uc6b0\ub0b4\ubbc0",
       "class": "Infernalist",
@@ -9284,7 +9294,7 @@
       "retired": false
     },
     {
-      "rank": 929,
+      "rank": 930,
       "account": "SleepyBena#6508",
       "character": "\ubca0\ub098\uc758\ud558\ucf54\ub3c4\uc804\uc774\ud638\uae30",
       "class": "Martial Artist",
@@ -9294,7 +9304,7 @@
       "retired": false
     },
     {
-      "rank": 930,
+      "rank": 931,
       "account": "921331399#0586",
       "character": "chaqirendd",
       "class": "Tactician",
@@ -9304,7 +9314,7 @@
       "retired": false
     },
     {
-      "rank": 931,
+      "rank": 932,
       "account": "fobos32#6501",
       "character": "\u0420\u0430\u0431_\u0425\u0430\u043e\u0441\u0430",
       "class": "Smith of Kitava",
@@ -9314,7 +9324,7 @@
       "retired": false
     },
     {
-      "rank": 932,
+      "rank": 933,
       "account": "KookKook#9286",
       "character": "\u0e2b\u0e21\u0e31\u0e14\u0e1b\u0e48\u0e32\u0e27\u0e46",
       "class": "Martial Artist",
@@ -9324,7 +9334,7 @@
       "retired": false
     },
     {
-      "rank": 933,
+      "rank": 934,
       "account": "Qnly_Chap#3686",
       "character": "JustChapi",
       "class": "Martial Artist",
@@ -9334,7 +9344,7 @@
       "retired": false
     },
     {
-      "rank": 934,
+      "rank": 935,
       "account": "Thirany#6235",
       "character": "ThiranyHCZoo",
       "class": "Spirit Walker",
@@ -9344,7 +9354,7 @@
       "retired": false
     },
     {
-      "rank": 935,
+      "rank": 936,
       "account": "Evilslayer1337#6240",
       "character": "SMTL",
       "class": "Ritualist",
@@ -9354,7 +9364,7 @@
       "retired": false
     },
     {
-      "rank": 936,
+      "rank": 937,
       "account": "burynerds#4463",
       "character": "ChaosReaving",
       "class": "Acolyte of Chayula",
@@ -9364,7 +9374,7 @@
       "retired": false
     },
     {
-      "rank": 937,
+      "rank": 938,
       "account": "beastzzek#6064",
       "character": "Lordball_Monster",
       "class": "Martial Artist",
@@ -9374,7 +9384,7 @@
       "retired": false
     },
     {
-      "rank": 938,
+      "rank": 939,
       "account": "PONE#8748",
       "character": "PPQZA",
       "class": "Gemling Legionnaire",
@@ -9384,7 +9394,7 @@
       "retired": false
     },
     {
-      "rank": 939,
+      "rank": 940,
       "account": "bxmmuwu#5349",
       "character": "ssasageyoo",
       "class": "Stormweaver",
@@ -9394,7 +9404,7 @@
       "retired": false
     },
     {
-      "rank": 940,
+      "rank": 941,
       "account": "squoppisq#5729",
       "character": "\u0414\u043e\u0448\u043a\u043e\u043b\u044c\u043d\u0438\u043a\u0421\u043d\u043e\u0432\u0430\u041c\u0430\u043d\u043a\u0438",
       "class": "Spirit Walker",
@@ -9404,7 +9414,7 @@
       "retired": false
     },
     {
-      "rank": 941,
+      "rank": 942,
       "account": "shairblue#0279",
       "character": "\u0422\u0430\u0435\u0446\u041c\u043e\u0439\u041c\u0438\u0448\u043a\u0430",
       "class": "Titan",
@@ -9414,7 +9424,7 @@
       "retired": false
     },
     {
-      "rank": 942,
+      "rank": 943,
       "account": "MegaLox#8757",
       "character": "\u0e15\u0e38\u0e48\u0e19\u0e1b\u0e32\u0e01\u0e40\u0e1b\u0e47\u0e14\u0e14",
       "class": "Martial Artist",
@@ -9424,7 +9434,7 @@
       "retired": false
     },
     {
-      "rank": 943,
+      "rank": 944,
       "account": "_Talyc_#5913",
       "character": "_Talyc_",
       "class": "Gemling Legionnaire",
@@ -9434,7 +9444,7 @@
       "retired": false
     },
     {
-      "rank": 944,
+      "rank": 945,
       "account": "WaitingMiracle#5400",
       "character": "podjigai",
       "class": "Gemling Legionnaire",
@@ -9444,7 +9454,7 @@
       "retired": false
     },
     {
-      "rank": 945,
+      "rank": 946,
       "account": "Nicklode#0612",
       "character": "FearlessNine",
       "class": "Oracle",
@@ -9454,7 +9464,7 @@
       "retired": false
     },
     {
-      "rank": 946,
+      "rank": 947,
       "account": "giaogiao#4908",
       "character": "\u5510\u535a\u5229\u6ce2",
       "class": "Oracle",
@@ -9464,7 +9474,7 @@
       "retired": false
     },
     {
-      "rank": 947,
+      "rank": 948,
       "account": "Reikasama#3970",
       "character": "Reika\u0e2f",
       "class": "Stormweaver",
@@ -9474,7 +9484,7 @@
       "retired": false
     },
     {
-      "rank": 948,
+      "rank": 949,
       "account": "force626#9525",
       "character": "\ud558\ub4dc\ucf54\uc5b4\ub85c\ub85c_\uc7bc\ub9c1\ud50c\ub9ac\ucee4",
       "class": "Gemling Legionnaire",
@@ -9484,7 +9494,7 @@
       "retired": false
     },
     {
-      "rank": 949,
+      "rank": 950,
       "account": "hkzaishyy2005#4634",
       "character": "\u733f\u5b9a\u4e09\u751f\u60c5\u7cfb\u91ce\u7378",
       "class": "Spirit Walker",
@@ -9494,7 +9504,7 @@
       "retired": false
     },
     {
-      "rank": 950,
+      "rank": 951,
       "account": "dasu4585#1172",
       "character": "\uc870\ub4dc\ub2e4\uc218_\uc7bc\ub610\ub9c1",
       "class": "Gemling Legionnaire",
@@ -9504,7 +9514,7 @@
       "retired": false
     },
     {
-      "rank": 951,
+      "rank": 952,
       "account": "TouchOfEvil#4089",
       "character": "LetsGetThisDone",
       "class": "Disciple of Varashta",
@@ -9514,7 +9524,7 @@
       "retired": false
     },
     {
-      "rank": 952,
+      "rank": 953,
       "account": "Nickkh#3845",
       "character": "GPLDiscipleofMiller",
       "class": "Disciple of Varashta",
@@ -9524,7 +9534,7 @@
       "retired": false
     },
     {
-      "rank": 953,
+      "rank": 954,
       "account": "kamiorb#6952",
       "character": "\u30c8\u30ea\u30a2",
       "class": "Disciple of Varashta",
@@ -9534,7 +9544,7 @@
       "retired": false
     },
     {
-      "rank": 954,
+      "rank": 955,
       "account": "Xarald#0955",
       "character": "FunHC",
       "class": "Disciple of Varashta",
@@ -9544,7 +9554,7 @@
       "retired": false
     },
     {
-      "rank": 955,
+      "rank": 956,
       "account": "adiooooo#4811",
       "character": "SkyraySertmn",
       "class": "Martial Artist",
@@ -9554,7 +9564,7 @@
       "retired": false
     },
     {
-      "rank": 956,
+      "rank": 957,
       "account": "\uc998\uc9c0\ud2b8\ub808\uae30#2454",
       "character": "jxljxljxljxl",
       "class": "Pathfinder",
@@ -9564,7 +9574,7 @@
       "retired": false
     },
     {
-      "rank": 957,
+      "rank": 958,
       "account": "COLORSAFTERDARK#4345",
       "character": "HC_ROBOTMORTY",
       "class": "Spirit Walker",
@@ -9574,7 +9584,7 @@
       "retired": false
     },
     {
-      "rank": 958,
+      "rank": 959,
       "account": "MikaJ481#5234",
       "character": "HardcoreMongo",
       "class": "Martial Artist",
@@ -9584,22 +9594,12 @@
       "retired": false
     },
     {
-      "rank": 959,
+      "rank": 960,
       "account": "Kainlx2#0637",
       "character": "VatryxMapper",
       "class": "Disciple of Varashta",
       "level": 97,
       "experience": 3544637210,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 960,
-      "account": "biennial_ration7#9687",
-      "character": "Reflectidze",
-      "class": "Witchhunter",
-      "level": 97,
-      "experience": 3543862698,
       "dead": false,
       "retired": false
     },
