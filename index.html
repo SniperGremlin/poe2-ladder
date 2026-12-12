@@ -239,12 +239,12 @@
     </div>
 
     <div style="margin-left:8px;">
-      <button id="scrapeBtn" onclick="refreshLeague()" title=" " style="
+      <button id="scrapeBtn" onclick="refreshLeague()" title="Reload latest saved ladder. Official data updates approximately every 30 minutes, plus deployment time." style="
         padding: 6px 10px; border-radius: 4px; cursor: pointer; font-size: 13px;
         background: transparent; border: 1px solid transparent; color: var(--text-dim);
         transition: all 0.15s; font-family: inherit;
       " onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--text-dim)'">
-        S
+        Refresh
       </button>
     </div>
 
@@ -482,19 +482,16 @@ let leagueList = [];
 async function refreshLeague() {
   if (!currentLeague) return;
   const btn = document.getElementById('scrapeBtn');
-  btn.textContent = '…';
+  btn.textContent = 'Refreshing…';
   btn.disabled = true;
   try {
-    await fetch(`/api/refresh/${currentLeague}`, { method: 'POST' });
-    btn.textContent = '⟳';
-    setTimeout(async () => {
-      await selectLeague(currentLeague);
-      btn.textContent = 'S';
-      btn.disabled = false;
-    }, 15000);
+    await selectLeague(currentLeague, true);
+    btn.textContent = 'Refreshed';
   } catch (e) {
-    btn.textContent = 'S';
+    btn.textContent = 'Retry refresh';
+  } finally {
     btn.disabled = false;
+    setTimeout(() => { if (!btn.disabled) btn.textContent = 'Refresh'; }, 2000);
   }
 }
 
@@ -526,10 +523,10 @@ function renderTabs() {
   ).join('');
 }
 
-async function selectLeague(id) {
+async function selectLeague(id, preserveFilters = false) {
   currentLeague = id;
   renderTabs();
-  activeClasses.clear();
+  if (!preserveFilters) activeClasses.clear();
   document.getElementById('fetchedAt').textContent = 'Loading…';
 
   const res = await fetch(`data/ladder_${id}.json?t=` + Date.now());
