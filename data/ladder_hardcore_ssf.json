@@ -1,10 +1,20 @@
 {
   "league": "Hardcore SSF",
-  "fetched_at": "2026-12-12T11:18:10.956751+00:00",
-  "count": 535,
+  "fetched_at": "2026-12-12T16:16:59.634273+00:00",
+  "count": 759,
   "entries": [
     {
       "rank": 1,
+      "account": "Tsumamiso#0185",
+      "character": "\u3064\u307e\u307f\u305d",
+      "class": "Spirit Walker",
+      "level": 39,
+      "experience": 16275264,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 2,
       "account": "Moemura_chan#4176",
       "character": "ESCALYS",
       "class": "Martial Artist",
@@ -14,17 +24,57 @@
       "retired": false
     },
     {
-      "rank": 2,
-      "account": "Tsumamiso#0185",
-      "character": "\u3064\u307e\u307f\u305d",
-      "class": "Spirit Walker",
-      "level": 32,
-      "experience": 6592689,
+      "rank": 3,
+      "account": "bootythiccc123#1509",
+      "character": "baldcpfc",
+      "class": "Master at Arms",
+      "level": 29,
+      "experience": 4498598,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 4,
+      "account": "thenoms#0018",
+      "character": "LeeSparker",
+      "class": "Sorceress",
+      "level": 27,
+      "experience": 3057307,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "account": "jotaaa#6541",
+      "character": "jotaaa",
+      "class": "Stormweaver",
+      "level": 26,
+      "experience": 2690989,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 6,
+      "account": "chixwifdix#7774",
+      "character": "EXCALIBAAAAAAAAAAAAAAAA",
+      "class": "Duelist",
+      "level": 24,
+      "experience": 1843140,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 7,
+      "account": "RagnarKenpachi#7010",
+      "character": "Esqueletuda",
+      "class": "Infernalist",
+      "level": 24,
+      "experience": 1802038,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 8,
       "account": "CuiJing#1149",
       "character": "CuiJing",
       "class": "Shadow",
@@ -34,27 +84,7 @@
       "retired": false
     },
     {
-      "rank": 4,
-      "account": "RagnarKenpachi#7010",
-      "character": "Esqueletuda",
-      "class": "Witch",
-      "level": 22,
-      "experience": 1378296,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 5,
-      "account": "bootythiccc123#1509",
-      "character": "baldcpfc",
-      "class": "Duelist",
-      "level": 22,
-      "experience": 1259197,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 6,
+      "rank": 9,
       "account": "Paha0891#0278",
       "character": "PahaWolf",
       "class": "Sorceress",
@@ -64,7 +94,7 @@
       "retired": false
     },
     {
-      "rank": 7,
+      "rank": 10,
       "account": "softly-water090#7057",
       "character": "\u30d2\u30c8\u30ea\u30e1",
       "class": "Duelist",
@@ -74,7 +104,17 @@
       "retired": false
     },
     {
-      "rank": 8,
+      "rank": 11,
+      "account": "Doro#2281",
+      "character": "Doroxol",
+      "class": "Sorceress",
+      "level": 18,
+      "experience": 641984,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 12,
       "account": "Loli#4337",
       "character": "Merc_Solo",
       "class": "Witch",
@@ -84,7 +124,27 @@
       "retired": false
     },
     {
-      "rank": 9,
+      "rank": 13,
+      "account": "ReinRaus#5886",
+      "character": "Brystera",
+      "class": "Huntress",
+      "level": 18,
+      "experience": 583485,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 14,
+      "account": "\u041d\u0438\u043d\u0437\u044c\u044f#9646",
+      "character": "\u041a\u0443\u0437\u043d\u0435\u0446\u044a",
+      "class": "Warrior",
+      "level": 18,
+      "experience": 553524,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 15,
       "account": "Strike#4024",
       "character": "zWWWitchWWWz",
       "class": "Witch",
@@ -94,7 +154,7 @@
       "retired": false
     },
     {
-      "rank": 10,
+      "rank": 16,
       "account": "Gubon#0984",
       "character": "Lava_Lava_Lava",
       "class": "Sorceress",
@@ -104,17 +164,17 @@
       "retired": false
     },
     {
-      "rank": 11,
-      "account": "thenoms#0018",
-      "character": "LeeSparker",
-      "class": "Sorceress",
+      "rank": 17,
+      "account": "konoeyue#6471",
+      "character": "konoeyue",
+      "class": "Mercenary",
       "level": 17,
-      "experience": 455652,
+      "experience": 460326,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 12,
+      "rank": 18,
       "account": "BeeTeeGee123#5203",
       "character": "Sereniditie",
       "class": "Witch",
@@ -124,7 +184,7 @@
       "retired": false
     },
     {
-      "rank": 13,
+      "rank": 19,
       "account": "UmmBabeImGay#6032",
       "character": "SpitonSquire",
       "class": "Duelist",
@@ -134,7 +194,7 @@
       "retired": false
     },
     {
-      "rank": 14,
+      "rank": 20,
       "account": "dopasen#1695",
       "character": "Dopasen_sarge_eleven",
       "class": "Monk",
@@ -144,7 +204,7 @@
       "retired": false
     },
     {
-      "rank": 15,
+      "rank": 21,
       "account": "Cristmas4291#5819",
       "character": "Francent",
       "class": "Druid",
@@ -154,7 +214,17 @@
       "retired": false
     },
     {
-      "rank": 16,
+      "rank": 22,
+      "account": "harisonn#2379",
+      "character": "PrzeDodik",
+      "class": "Duelist",
+      "level": 15,
+      "experience": 321211,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 23,
       "account": "Verinia#6274",
       "character": "SoloSelfFondlerr",
       "class": "Witch",
@@ -164,7 +234,27 @@
       "retired": false
     },
     {
-      "rank": 17,
+      "rank": 24,
+      "account": "ninewisp#9957",
+      "character": "hangerman",
+      "class": "Shadow",
+      "level": 15,
+      "experience": 285165,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 25,
+      "account": "DKleff#5780",
+      "character": "Bearcelot",
+      "class": "Druid",
+      "level": 14,
+      "experience": 259845,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 26,
       "account": "sumakirian#2299",
       "character": "DuelssF",
       "class": "Duelist",
@@ -174,7 +264,17 @@
       "retired": false
     },
     {
-      "rank": 18,
+      "rank": 27,
+      "account": "DoYouRingo#0110",
+      "character": "RingoExsanguinator",
+      "class": "Witch",
+      "level": 14,
+      "experience": 235148,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 28,
       "account": "Klutch#0336",
       "character": "Hanglowlow",
       "class": "Shadow",
@@ -184,37 +284,27 @@
       "retired": false
     },
     {
-      "rank": 19,
-      "account": "\u041d\u0438\u043d\u0437\u044c\u044f#9646",
-      "character": "\u041a\u0443\u0437\u043d\u0435\u0446\u044a",
-      "class": "Warrior",
-      "level": 14,
-      "experience": 224399,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 20,
-      "account": "ninewisp#9957",
-      "character": "hangerman",
-      "class": "Shadow",
-      "level": 13,
-      "experience": 206862,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 21,
+      "rank": 29,
       "account": "Gorillaphin-Gray#9115",
       "character": "Neat_Solidor",
       "class": "Mercenary",
-      "level": 13,
-      "experience": 193017,
+      "level": 14,
+      "experience": 218663,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 22,
+      "rank": 30,
+      "account": "saviczky#7647",
+      "character": "SASA_LE_Fay",
+      "class": "Witch",
+      "level": 14,
+      "experience": 217148,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 31,
       "account": "nixon400#9383",
       "character": "Razmotttiiii",
       "class": "Witch",
@@ -224,7 +314,7 @@
       "retired": false
     },
     {
-      "rank": 23,
+      "rank": 32,
       "account": "NimaVitan#6159",
       "character": "Elyawel",
       "class": "Witch",
@@ -234,7 +324,17 @@
       "retired": false
     },
     {
-      "rank": 24,
+      "rank": 33,
+      "account": "Yojiiqw#7385",
+      "character": "Yoqii",
+      "class": "Witch",
+      "level": 13,
+      "experience": 169581,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 34,
       "account": "Crust#8924",
       "character": "tiencha",
       "class": "Monk",
@@ -244,7 +344,7 @@
       "retired": false
     },
     {
-      "rank": 25,
+      "rank": 35,
       "account": "Nommos#2268",
       "character": "NOMMOS",
       "class": "Witch",
@@ -254,17 +354,37 @@
       "retired": false
     },
     {
-      "rank": 26,
+      "rank": 36,
       "account": "Corse66#6710",
       "character": "Carlyne",
       "class": "Sorceress",
       "level": 13,
-      "experience": 161790,
-      "dead": false,
+      "experience": 162538,
+      "dead": true,
       "retired": false
     },
     {
-      "rank": 27,
+      "rank": 37,
+      "account": "S_C_Pyriel#1856",
+      "character": "FeralFrenziedFeind",
+      "class": "Duelist",
+      "level": 13,
+      "experience": 160532,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 38,
+      "account": "FreshAsG#1877",
+      "character": "akiradaddy",
+      "class": "Duelist",
+      "level": 12,
+      "experience": 152546,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 39,
       "account": "bluegreen1#6729",
       "character": "LordBoogieBlue",
       "class": "Warrior",
@@ -274,17 +394,17 @@
       "retired": false
     },
     {
-      "rank": 28,
-      "account": "FreshAsG#1877",
-      "character": "akiradaddy",
+      "rank": 40,
+      "account": "VoidSaul#0923",
+      "character": "VoidSharpstone",
       "class": "Duelist",
       "level": 12,
-      "experience": 126305,
+      "experience": 127559,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 29,
+      "rank": 41,
       "account": "6apbl4#7886",
       "character": "Mr_HazarD_",
       "class": "Shadow",
@@ -294,7 +414,17 @@
       "retired": false
     },
     {
-      "rank": 30,
+      "rank": 42,
+      "account": "MEGABLOCTHREE#6927",
+      "character": "Madolf",
+      "class": "Mercenary",
+      "level": 11,
+      "experience": 112392,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 43,
       "account": "Wattyyy#4120",
       "character": "greenbeltsdon",
       "class": "Shadow",
@@ -304,27 +434,17 @@
       "retired": false
     },
     {
-      "rank": 31,
-      "account": "harisonn#2379",
-      "character": "PrzeDodik",
-      "class": "Duelist",
+      "rank": 44,
+      "account": "p0xxxy#6549",
+      "character": "toofasttoopoxy",
+      "class": "Ranger",
       "level": 11,
-      "experience": 107523,
+      "experience": 107554,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 32,
-      "account": "VoidSaul#0923",
-      "character": "VoidSharpstone",
-      "class": "Duelist",
-      "level": 11,
-      "experience": 105988,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 33,
+      "rank": 45,
       "account": "Arasol#2659",
       "character": "Rostocker",
       "class": "Warrior",
@@ -334,17 +454,17 @@
       "retired": false
     },
     {
-      "rank": 34,
-      "account": "Doro#2281",
-      "character": "Doroxol",
-      "class": "Sorceress",
+      "rank": 46,
+      "account": "5kyEye#2832",
+      "character": "StraightOutOfHormuz",
+      "class": "Duelist",
       "level": 11,
-      "experience": 103340,
+      "experience": 95457,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 35,
+      "rank": 47,
       "account": "Ssebaopi#6546",
       "character": "Naaisu",
       "class": "Warrior",
@@ -354,17 +474,7 @@
       "retired": false
     },
     {
-      "rank": 36,
-      "account": "Yojiiqw#7385",
-      "character": "Yoqii",
-      "class": "Witch",
-      "level": 11,
-      "experience": 86294,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 37,
+      "rank": 48,
       "account": "Cristmas4291#5819",
       "character": "WindStrike",
       "class": "Monk",
@@ -374,7 +484,7 @@
       "retired": false
     },
     {
-      "rank": 38,
+      "rank": 49,
       "account": "Zerfax#1091",
       "character": "Zerphax",
       "class": "Duelist",
@@ -384,17 +494,27 @@
       "retired": false
     },
     {
-      "rank": 39,
-      "account": "ReinRaus#5886",
-      "character": "Brystera",
-      "class": "Huntress",
+      "rank": 50,
+      "account": "Equious Evolved#8753",
+      "character": "Equious",
+      "class": "Witch",
       "level": 10,
-      "experience": 79008,
+      "experience": 80911,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 40,
+      "rank": 51,
+      "account": "Stronke#0302",
+      "character": "Gorishimo",
+      "class": "Monk",
+      "level": 10,
+      "experience": 76653,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 52,
       "account": "Azmodaeius#6535",
       "character": "Eternal_Panda_Monium",
       "class": "Druid",
@@ -404,7 +524,7 @@
       "retired": false
     },
     {
-      "rank": 41,
+      "rank": 53,
       "account": "Squats#8682",
       "character": "HCSSFGIGACHAD",
       "class": "Duelist",
@@ -414,7 +534,7 @@
       "retired": false
     },
     {
-      "rank": 42,
+      "rank": 54,
       "account": "Starick#5993",
       "character": "MRapinoe",
       "class": "Ranger",
@@ -424,7 +544,27 @@
       "retired": false
     },
     {
-      "rank": 43,
+      "rank": 55,
+      "account": "wnsdus7978#6077",
+      "character": "\uc131\uc7a5\ubcf4\uc790",
+      "class": "Witch",
+      "level": 10,
+      "experience": 73307,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 56,
+      "account": "danipapa01#4264",
+      "character": "daniasd",
+      "class": "Witch",
+      "level": 10,
+      "experience": 73161,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 57,
       "account": "AdventureGuide#6019",
       "character": "SacredDemon",
       "class": "Duelist",
@@ -434,7 +574,17 @@
       "retired": false
     },
     {
-      "rank": 44,
+      "rank": 58,
+      "account": "focus2894#5239",
+      "character": "\uc548\ub155\ud558\uc138\uc694\ub9ac\uc13c\ub290\uc785\ub2c8\ub2e4\uac10\uc0ac\ud569\ub2c8\ub2e4",
+      "class": "Sorceress",
+      "level": 10,
+      "experience": 72109,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 59,
       "account": "RougeyDougey#3181",
       "character": "Monkael_II_Of_DunShire",
       "class": "Monk",
@@ -444,27 +594,37 @@
       "retired": false
     },
     {
-      "rank": 45,
-      "account": "wnsdus7978#6077",
-      "character": "\uc131\uc7a5\ubcf4\uc790",
+      "rank": 60,
+      "account": "hahaha#8588",
+      "character": "nachiiiiiii",
       "class": "Witch",
       "level": 10,
-      "experience": 70479,
+      "experience": 69651,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 61,
+      "account": "FurrySnow#1888",
+      "character": "GezH",
+      "class": "Witch",
+      "level": 10,
+      "experience": 69582,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 62,
+      "account": "Berijah015#6766",
+      "character": "Aleriah",
+      "class": "Huntress",
+      "level": 10,
+      "experience": 64541,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 46,
-      "account": "DoYouRingo#0110",
-      "character": "RingoExsanguinator",
-      "class": "Witch",
-      "level": 10,
-      "experience": 65298,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 47,
+      "rank": 63,
       "account": "BasedSolzar#2041",
       "character": "OneBadPeriod",
       "class": "Witch",
@@ -474,7 +634,7 @@
       "retired": false
     },
     {
-      "rank": 48,
+      "rank": 64,
       "account": "DjKakashi#0859",
       "character": "KiresHC",
       "class": "Shadow",
@@ -484,7 +644,7 @@
       "retired": false
     },
     {
-      "rank": 49,
+      "rank": 65,
       "account": "Nagaraji#0190",
       "character": "Gowry",
       "class": "Sorceress",
@@ -494,7 +654,7 @@
       "retired": false
     },
     {
-      "rank": 50,
+      "rank": 66,
       "account": "SuperNoubMan#6756",
       "character": "SuperNoubMan",
       "class": "Druid",
@@ -504,7 +664,27 @@
       "retired": false
     },
     {
-      "rank": 51,
+      "rank": 67,
+      "account": "JAGA#2171",
+      "character": "ALLJYAGARIKO",
+      "class": "Witch",
+      "level": 9,
+      "experience": 59919,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 68,
+      "account": "tanking20#3162",
+      "character": "leegone",
+      "class": "Druid",
+      "level": 9,
+      "experience": 59196,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 69,
       "account": "Chelly#3304",
       "character": "maeleece",
       "class": "Witch",
@@ -514,17 +694,27 @@
       "retired": false
     },
     {
-      "rank": 52,
-      "account": "p0xxxy#6549",
-      "character": "toofasttoopoxy",
-      "class": "Ranger",
+      "rank": 70,
+      "account": "Befucho#3256",
+      "character": "Ahgot",
+      "class": "Witch",
       "level": 9,
-      "experience": 57776,
+      "experience": 56415,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 53,
+      "rank": 71,
+      "account": "robinson040404#8979",
+      "character": "\uba40\uc3bc\ub370\uc2a4",
+      "class": "Ranger",
+      "level": 9,
+      "experience": 54558,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 72,
       "account": "focus2894#5239",
       "character": "\ud654\uc774\ud2b8\uce7c\ub77c",
       "class": "Shadow",
@@ -534,7 +724,7 @@
       "retired": false
     },
     {
-      "rank": 54,
+      "rank": 73,
       "account": "bananenhose#7619",
       "character": "Upav",
       "class": "Duelist",
@@ -544,7 +734,7 @@
       "retired": false
     },
     {
-      "rank": 55,
+      "rank": 74,
       "account": "DKleff#5780",
       "character": "Beobark",
       "class": "Duelist",
@@ -554,7 +744,17 @@
       "retired": false
     },
     {
-      "rank": 56,
+      "rank": 75,
+      "account": "derkekskuchen#7733",
+      "character": "Derkekskuchen",
+      "class": "Duelist",
+      "level": 9,
+      "experience": 47858,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 76,
       "account": "Daganoto#3249",
       "character": "Tenedma",
       "class": "Witch",
@@ -564,7 +764,7 @@
       "retired": false
     },
     {
-      "rank": 57,
+      "rank": 77,
       "account": "bsharpe1995#6045",
       "character": "Hetraxia",
       "class": "Witch",
@@ -574,17 +774,7 @@
       "retired": false
     },
     {
-      "rank": 58,
-      "account": "S_C_Pyriel#1856",
-      "character": "FeralFrenziedFeind",
-      "class": "Duelist",
-      "level": 8,
-      "experience": 42586,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 59,
+      "rank": 78,
       "account": "Yubilin#6729",
       "character": "SLYZR",
       "class": "Sorceress",
@@ -594,7 +784,7 @@
       "retired": false
     },
     {
-      "rank": 60,
+      "rank": 79,
       "account": "sakrzks#2186",
       "character": "Krzychu_Kitava",
       "class": "Warrior",
@@ -604,7 +794,7 @@
       "retired": false
     },
     {
-      "rank": 61,
+      "rank": 80,
       "account": "MostlyOptional#4025",
       "character": "Khesah",
       "class": "Sorceress",
@@ -614,17 +804,7 @@
       "retired": false
     },
     {
-      "rank": 62,
-      "account": "Berijah015#6766",
-      "character": "Aleriah",
-      "class": "Huntress",
-      "level": 8,
-      "experience": 41319,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 63,
+      "rank": 81,
       "account": "Sishkabab#7681",
       "character": "Sooraud",
       "class": "Witch",
@@ -634,7 +814,7 @@
       "retired": false
     },
     {
-      "rank": 64,
+      "rank": 82,
       "account": "envoyOfKhepri#9112",
       "character": "PleiadesCorrector",
       "class": "Duelist",
@@ -644,7 +824,7 @@
       "retired": false
     },
     {
-      "rank": 65,
+      "rank": 83,
       "account": "ZecaPagodinha#4285",
       "character": "VolGuerreiro",
       "class": "Warrior",
@@ -654,17 +834,27 @@
       "retired": false
     },
     {
-      "rank": 66,
-      "account": "jotaaa#6541",
-      "character": "jotaaa",
-      "class": "Sorceress",
+      "rank": 84,
+      "account": "sad_Clown#7610",
+      "character": "Wormtick",
+      "class": "Shadow",
       "level": 8,
-      "experience": 36374,
+      "experience": 36213,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 67,
+      "rank": 85,
+      "account": "FumiPOE#1677",
+      "character": "Vanharg",
+      "class": "Ranger",
+      "level": 8,
+      "experience": 35534,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 86,
       "account": "Zonetoxic#7316",
       "character": "Zonetoxic",
       "class": "Ranger",
@@ -674,7 +864,7 @@
       "retired": false
     },
     {
-      "rank": 68,
+      "rank": 87,
       "account": "DirtyDan69er#7364",
       "character": "Racnor",
       "class": "Shadow",
@@ -684,7 +874,17 @@
       "retired": false
     },
     {
-      "rank": 69,
+      "rank": 88,
+      "account": "1001Fx1001#5125",
+      "character": "Duliesterus",
+      "class": "Duelist",
+      "level": 8,
+      "experience": 33070,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 89,
       "account": "Eraheart#5449",
       "character": "EionnMacLaren",
       "class": "Druid",
@@ -694,17 +894,17 @@
       "retired": false
     },
     {
-      "rank": 70,
-      "account": "Befucho#3256",
-      "character": "Ahgot",
-      "class": "Witch",
+      "rank": 90,
+      "account": "Mefistohilis#2378",
+      "character": "Conanek_PL",
+      "class": "Duelist",
       "level": 8,
-      "experience": 30854,
+      "experience": 29918,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 71,
+      "rank": 91,
       "account": "CrestFallen#7520",
       "character": "CRESTFL",
       "class": "Duelist",
@@ -714,7 +914,7 @@
       "retired": false
     },
     {
-      "rank": 72,
+      "rank": 92,
       "account": "Janus#9439",
       "character": "Jan_us",
       "class": "Ranger",
@@ -724,7 +924,7 @@
       "retired": false
     },
     {
-      "rank": 73,
+      "rank": 93,
       "account": "Wizbanshee#4459",
       "character": "Corsivus",
       "class": "Mercenary",
@@ -734,7 +934,27 @@
       "retired": false
     },
     {
-      "rank": 74,
+      "rank": 94,
+      "account": "Beaston#0192",
+      "character": "Legathor",
+      "class": "Ranger",
+      "level": 7,
+      "experience": 27838,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 95,
+      "account": "BrotheJ#9660",
+      "character": "Two_way_from_hell",
+      "class": "Shadow",
+      "level": 7,
+      "experience": 27772,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 96,
       "account": "Magovago#7614",
       "character": "Viinyard",
       "class": "Shadow",
@@ -744,17 +964,27 @@
       "retired": false
     },
     {
-      "rank": 75,
-      "account": "danipapa01#4264",
-      "character": "daniasd",
-      "class": "Witch",
+      "rank": 97,
+      "account": "sangleka#4358",
+      "character": "sangekon",
+      "class": "Duelist",
       "level": 7,
-      "experience": 26886,
+      "experience": 26743,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 76,
+      "rank": 98,
+      "account": "PAMELAzxc#0398",
+      "character": "vdvaxue",
+      "class": "Mercenary",
+      "level": 7,
+      "experience": 26261,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 99,
       "account": "Stargig_mike#5398",
       "character": "SSFPutty",
       "class": "Shadow",
@@ -764,7 +994,7 @@
       "retired": false
     },
     {
-      "rank": 77,
+      "rank": 100,
       "account": "SaLa#2060",
       "character": "ooSaLaoo",
       "class": "Sorceress",
@@ -774,17 +1004,27 @@
       "retired": false
     },
     {
-      "rank": 78,
-      "account": "Stronke#0302",
-      "character": "Gorishimo",
-      "class": "Monk",
+      "rank": 101,
+      "account": "DoggyHound#1680",
+      "character": "DoggyWarrior",
+      "class": "Warrior",
       "level": 7,
-      "experience": 25496,
+      "experience": 25563,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 79,
+      "rank": 102,
+      "account": "Vikings#5861",
+      "character": "\u72ec\u5b64\u65e5\u6210",
+      "class": "Duelist",
+      "level": 7,
+      "experience": 25248,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 103,
       "account": "Chelly#3304",
       "character": "Hecares",
       "class": "Witch",
@@ -794,7 +1034,7 @@
       "retired": false
     },
     {
-      "rank": 80,
+      "rank": 104,
       "account": "Lucastx13#0158",
       "character": "KIlerrall",
       "class": "Mercenary",
@@ -804,7 +1044,7 @@
       "retired": false
     },
     {
-      "rank": 81,
+      "rank": 105,
       "account": "Artemka#1246",
       "character": "esadew",
       "class": "Witch",
@@ -814,7 +1054,7 @@
       "retired": false
     },
     {
-      "rank": 82,
+      "rank": 106,
       "account": "\uc18c\ub9dd\ud76c\ub9dd\ud589\ubcf5#3030",
       "character": "\uc6cc\uce58\ud560\uac8c",
       "class": "Witch",
@@ -824,7 +1064,17 @@
       "retired": false
     },
     {
-      "rank": 83,
+      "rank": 107,
+      "account": "tehmilkster#1286",
+      "character": "Manthatisbald",
+      "class": "Witch",
+      "level": 7,
+      "experience": 24413,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 108,
       "account": "Delt0395#6822",
       "character": "Gemminus",
       "class": "Witch",
@@ -834,7 +1084,27 @@
       "retired": false
     },
     {
-      "rank": 84,
+      "rank": 109,
+      "account": "miffmef#9534",
+      "character": "mifmef",
+      "class": "Witch",
+      "level": 7,
+      "experience": 23454,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 110,
+      "account": "Derp4731#9653",
+      "character": "Gnimbo",
+      "class": "Shadow",
+      "level": 7,
+      "experience": 22957,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 111,
       "account": "darkdu#1310",
       "character": "ibedoingnoffin",
       "class": "Sorceress",
@@ -844,7 +1114,7 @@
       "retired": false
     },
     {
-      "rank": 85,
+      "rank": 112,
       "account": "pseto13#9614",
       "character": "speluwagg",
       "class": "Witch",
@@ -854,27 +1124,7 @@
       "retired": false
     },
     {
-      "rank": 86,
-      "account": "chixwifdix#7774",
-      "character": "EXCALIBAAAAAAAAAAAAAAAA",
-      "class": "Duelist",
-      "level": 7,
-      "experience": 22256,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 87,
-      "account": "Mefistohilis#2378",
-      "character": "Conanek_PL",
-      "class": "Duelist",
-      "level": 7,
-      "experience": 22251,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 88,
+      "rank": 113,
       "account": "IlFedecito#4953",
       "character": "BLssf",
       "class": "Duelist",
@@ -884,7 +1134,7 @@
       "retired": false
     },
     {
-      "rank": 89,
+      "rank": 114,
       "account": "DreegShowEboshit#1609",
       "character": "DreegShow",
       "class": "Witch",
@@ -894,7 +1144,27 @@
       "retired": false
     },
     {
-      "rank": 90,
+      "rank": 115,
+      "account": "amenglixing#8765",
+      "character": "\u68a6\u91cc\u884c",
+      "class": "Shadow",
+      "level": 7,
+      "experience": 21207,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 116,
+      "account": "Iresea#0705",
+      "character": "Ireseal",
+      "class": "Duelist",
+      "level": 7,
+      "experience": 21042,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 117,
       "account": "FateKieuMeems#2279",
       "character": "SmooveCheeks",
       "class": "Warrior",
@@ -904,7 +1174,7 @@
       "retired": false
     },
     {
-      "rank": 91,
+      "rank": 118,
       "account": "Bogdan41#3869",
       "character": "Soul_first",
       "class": "Sorceress",
@@ -914,7 +1184,27 @@
       "retired": false
     },
     {
-      "rank": 92,
+      "rank": 119,
+      "account": "kitesoo#3736",
+      "character": "KiteDruid",
+      "class": "Druid",
+      "level": 7,
+      "experience": 20285,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 120,
+      "account": "StaAarZz#5444",
+      "character": "StaAarZz",
+      "class": "Huntress",
+      "level": 7,
+      "experience": 20193,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 121,
       "account": "Pavel_bln#6619",
       "character": "Its_Senico",
       "class": "Duelist",
@@ -924,27 +1214,17 @@
       "retired": false
     },
     {
-      "rank": 93,
-      "account": "Equious Evolved#8753",
-      "character": "Equious",
+      "rank": 122,
+      "account": "hatake#0645",
+      "character": "\u305f\u3060\u306e\u30cf\u30bf\u30b1",
       "class": "Witch",
       "level": 7,
-      "experience": 19973,
+      "experience": 19869,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 94,
-      "account": "DoggyHound#1680",
-      "character": "DoggyWarrior",
-      "class": "Warrior",
-      "level": 7,
-      "experience": 19928,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 95,
+      "rank": 123,
       "account": "Buddy_Gezus#5339",
       "character": "Ge_zus",
       "class": "Mercenary",
@@ -954,17 +1234,17 @@
       "retired": false
     },
     {
-      "rank": 96,
-      "account": "FumiPOE#1677",
-      "character": "Vanharg",
+      "rank": 124,
+      "account": "fairlight#6684",
+      "character": "weserty",
       "class": "Ranger",
       "level": 7,
-      "experience": 19813,
+      "experience": 19770,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 97,
+      "rank": 125,
       "account": "Layfon-Breackert#2195",
       "character": "AlexandraChezlac",
       "class": "Witch",
@@ -974,17 +1254,7 @@
       "retired": false
     },
     {
-      "rank": 98,
-      "account": "focus2894#5239",
-      "character": "\uc548\ub155\ud558\uc138\uc694\ub9ac\uc13c\ub290\uc785\ub2c8\ub2e4\uac10\uc0ac\ud569\ub2c8\ub2e4",
-      "class": "Sorceress",
-      "level": 7,
-      "experience": 19394,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 99,
+      "rank": 126,
       "account": "NKT#4571",
       "character": "\u3082\u307f\u3082\u307f\u7537",
       "class": "Duelist",
@@ -994,17 +1264,17 @@
       "retired": false
     },
     {
-      "rank": 100,
-      "account": "sangleka#4358",
-      "character": "sangekon",
-      "class": "Duelist",
+      "rank": 127,
+      "account": "DevouringFire#2474",
+      "character": "MonkiDzon",
+      "class": "Monk",
       "level": 6,
-      "experience": 19011,
+      "experience": 19314,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 101,
+      "rank": 128,
       "account": "Lushvex#2778",
       "character": "Verhen",
       "class": "Duelist",
@@ -1014,7 +1284,17 @@
       "retired": false
     },
     {
-      "rank": 102,
+      "rank": 129,
+      "account": "EXIT#4256",
+      "character": "XSERVER",
+      "class": "Duelist",
+      "level": 6,
+      "experience": 18863,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 130,
       "account": "Sylas#7943",
       "character": "Ssylasss",
       "class": "Duelist",
@@ -1024,7 +1304,17 @@
       "retired": false
     },
     {
-      "rank": 103,
+      "rank": 131,
+      "account": "Visnyov#4559",
+      "character": "Visnyoov",
+      "class": "Sorceress",
+      "level": 6,
+      "experience": 18661,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 132,
       "account": "KeyboardMancerSlayz#2091",
       "character": "DysNin",
       "class": "Shadow",
@@ -1034,7 +1324,7 @@
       "retired": false
     },
     {
-      "rank": 104,
+      "rank": 133,
       "account": "ErinMabel#0929",
       "character": "ArachneaGrevillea",
       "class": "Witch",
@@ -1044,7 +1334,7 @@
       "retired": false
     },
     {
-      "rank": 105,
+      "rank": 134,
       "account": "gcrownx#1869",
       "character": "Rammoosey",
       "class": "Shadow",
@@ -1054,7 +1344,7 @@
       "retired": false
     },
     {
-      "rank": 106,
+      "rank": 135,
       "account": "thuc2408#6715",
       "character": "phapsuz",
       "class": "Sorceress",
@@ -1064,17 +1354,7 @@
       "retired": false
     },
     {
-      "rank": 107,
-      "account": "tehmilkster#1286",
-      "character": "Manthatisbald",
-      "class": "Witch",
-      "level": 6,
-      "experience": 17312,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 108,
+      "rank": 136,
       "account": "Anatolia#3371",
       "character": "janebplumbing",
       "class": "Sorceress",
@@ -1084,7 +1364,7 @@
       "retired": false
     },
     {
-      "rank": 109,
+      "rank": 137,
       "account": "RatLordTomzy#7673",
       "character": "PoisonSarky",
       "class": "Ranger",
@@ -1094,17 +1374,7 @@
       "retired": false
     },
     {
-      "rank": 110,
-      "account": "konoeyue#6471",
-      "character": "konoeyue",
-      "class": "Mercenary",
-      "level": 6,
-      "experience": 16750,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 111,
+      "rank": 138,
       "account": "Najera1337#3067",
       "character": "najeraaa",
       "class": "Sorceress",
@@ -1114,17 +1384,7 @@
       "retired": false
     },
     {
-      "rank": 112,
-      "account": "Beaston#0192",
-      "character": "Legathor",
-      "class": "Ranger",
-      "level": 6,
-      "experience": 16640,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 113,
+      "rank": 139,
       "account": "CheesyAscot#7955",
       "character": "Imanotherwitchduh",
       "class": "Witch",
@@ -1134,7 +1394,7 @@
       "retired": false
     },
     {
-      "rank": 114,
+      "rank": 140,
       "account": "Chelly#3304",
       "character": "Aiiiiiiiish",
       "class": "Sorceress",
@@ -1144,7 +1404,7 @@
       "retired": false
     },
     {
-      "rank": 115,
+      "rank": 141,
       "account": "Stargig_mike#5398",
       "character": "SSFshadowputty",
       "class": "Shadow",
@@ -1154,7 +1414,37 @@
       "retired": false
     },
     {
-      "rank": 116,
+      "rank": 142,
+      "account": "TheGreatCeasar#3662",
+      "character": "DieQuittung",
+      "class": "Witch",
+      "level": 6,
+      "experience": 16460,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 143,
+      "account": "Malhirious#3673",
+      "character": "Malhirious",
+      "class": "Ranger",
+      "level": 6,
+      "experience": 16427,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 144,
+      "account": "OneEyedKing#0888",
+      "character": "Lilli_Hunger",
+      "class": "Ranger",
+      "level": 6,
+      "experience": 16414,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 145,
       "account": "oOpwnz#5669",
       "character": "oOpwnz",
       "class": "Shadow",
@@ -1164,17 +1454,17 @@
       "retired": false
     },
     {
-      "rank": 117,
-      "account": "BrotheJ#9660",
-      "character": "Two_way_from_hell",
-      "class": "Shadow",
+      "rank": 146,
+      "account": "EG0N#0277",
+      "character": "GraySaga",
+      "class": "Witch",
       "level": 6,
-      "experience": 16231,
+      "experience": 15846,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 118,
+      "rank": 147,
       "account": "TimottyTV#6565",
       "character": "TimottyTTV",
       "class": "Shadow",
@@ -1184,17 +1474,67 @@
       "retired": false
     },
     {
-      "rank": 119,
-      "account": "FurrySnow#1888",
-      "character": "GezH",
-      "class": "Witch",
+      "rank": 148,
+      "account": "Blaze5xD#7954",
+      "character": "whops",
+      "class": "Sorceress",
       "level": 6,
-      "experience": 14904,
+      "experience": 15147,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 120,
+      "rank": 149,
+      "account": "murat-cavus#3275",
+      "character": "_Travelersalesman_",
+      "class": "Mercenary",
+      "level": 6,
+      "experience": 14723,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 150,
+      "account": "broer#9687",
+      "character": "Broer_",
+      "class": "Shadow",
+      "level": 6,
+      "experience": 14625,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 151,
+      "account": "KeepSmeling#4919",
+      "character": "MakiPOW",
+      "class": "Warrior",
+      "level": 6,
+      "experience": 14622,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 152,
+      "account": "MarkSparrow#9943",
+      "character": "Annie_Ernaux",
+      "class": "Witch",
+      "level": 6,
+      "experience": 14611,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 153,
+      "account": "Lexi07#0725",
+      "character": "LexyOhera",
+      "class": "Witch",
+      "level": 6,
+      "experience": 14407,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 154,
       "account": "Dspec#3561",
       "character": "Dspec",
       "class": "Warrior",
@@ -1204,7 +1544,7 @@
       "retired": false
     },
     {
-      "rank": 121,
+      "rank": 155,
       "account": "APriestman#6377",
       "character": "KindlyShadow",
       "class": "Shadow",
@@ -1214,7 +1554,37 @@
       "retired": false
     },
     {
-      "rank": 122,
+      "rank": 156,
+      "account": "DevouringFire#2474",
+      "character": "zxellos",
+      "class": "Shadow",
+      "level": 6,
+      "experience": 13813,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 157,
+      "account": "MarkSparrow#9943",
+      "character": "Foster_Wallace",
+      "class": "Shadow",
+      "level": 6,
+      "experience": 13399,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 158,
+      "account": "GGFry#7466",
+      "character": "KusocKala",
+      "class": "Shadow",
+      "level": 6,
+      "experience": 13060,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 159,
       "account": "Ehri#2685",
       "character": "K_O_Jezebell",
       "class": "Witch",
@@ -1224,7 +1594,7 @@
       "retired": false
     },
     {
-      "rank": 123,
+      "rank": 160,
       "account": "matheuscogumelo#0070",
       "character": "Norondelist",
       "class": "Mercenary",
@@ -1234,7 +1604,7 @@
       "retired": false
     },
     {
-      "rank": 124,
+      "rank": 161,
       "account": "Robbin_Hoods#1365",
       "character": "S_U_P_R_E_M_A_C_I_S_T",
       "class": "Ranger",
@@ -1244,17 +1614,7 @@
       "retired": false
     },
     {
-      "rank": 125,
-      "account": "saviczky#7647",
-      "character": "SASA_LE_Fay",
-      "class": "Witch",
-      "level": 6,
-      "experience": 12441,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 126,
+      "rank": 162,
       "account": "Stargig_mike#5398",
       "character": "SSFPutty",
       "class": "Shadow",
@@ -1264,17 +1624,17 @@
       "retired": false
     },
     {
-      "rank": 127,
-      "account": "MEGABLOCTHREE#6927",
-      "character": "Madolf",
-      "class": "Mercenary",
+      "rank": 163,
+      "account": "Innerobsidian#5186",
+      "character": "voxNocturne",
+      "class": "Witch",
       "level": 6,
-      "experience": 12385,
+      "experience": 12406,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 128,
+      "rank": 164,
       "account": "jakeryanblood#3537",
       "character": "vvolfblood",
       "class": "Shadow",
@@ -1284,37 +1644,37 @@
       "retired": false
     },
     {
-      "rank": 129,
-      "account": "Torgal_#0556",
-      "character": "Torgal_Duelliste",
+      "rank": 165,
+      "account": "H83#2208",
+      "character": "Gaulard",
       "class": "Duelist",
       "level": 5,
-      "experience": 11449,
+      "experience": 11751,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 130,
-      "account": "tanking20#3162",
-      "character": "leegone",
-      "class": "Druid",
+      "rank": 166,
+      "account": "deManu#1593",
+      "character": "itsmeeManu",
+      "class": "Sorceress",
       "level": 5,
-      "experience": 11323,
+      "experience": 11572,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 131,
-      "account": "GGFry#7466",
-      "character": "KusocKala",
-      "class": "Shadow",
+      "rank": 167,
+      "account": "_\u6b27\u6587#7234",
+      "character": "Sosatel_",
+      "class": "Duelist",
       "level": 5,
-      "experience": 10882,
+      "experience": 11353,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 132,
+      "rank": 168,
       "account": "AURABOTTONY#5904",
       "character": "CoW_Tony",
       "class": "Shadow",
@@ -1324,7 +1684,7 @@
       "retired": false
     },
     {
-      "rank": 133,
+      "rank": 169,
       "account": "Faded Skid#8135",
       "character": "Faded_S",
       "class": "Warrior",
@@ -1334,17 +1694,47 @@
       "retired": false
     },
     {
-      "rank": 134,
-      "account": "MarkSparrow#9943",
-      "character": "Annie_Ernaux",
-      "class": "Witch",
+      "rank": 170,
+      "account": "DerpRussel#0408",
+      "character": "DerpRussell",
+      "class": "Warrior",
       "level": 5,
-      "experience": 9657,
+      "experience": 10405,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 135,
+      "rank": 171,
+      "account": "puyoyo0604#8166",
+      "character": "puyock_",
+      "class": "Ranger",
+      "level": 5,
+      "experience": 9771,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 172,
+      "account": "EverSint#1926",
+      "character": "Peroolz",
+      "class": "Duelist",
+      "level": 5,
+      "experience": 9719,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 173,
+      "account": "dmrune#8740",
+      "character": "LostBones",
+      "class": "Witch",
+      "level": 5,
+      "experience": 9699,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 174,
       "account": "murat-cavus#3275",
       "character": "_TRAVELERSALESMAN_",
       "class": "Duelist",
@@ -1354,17 +1744,37 @@
       "retired": false
     },
     {
-      "rank": 136,
-      "account": "amenglixing#8765",
-      "character": "\u68a6\u91cc\u884c",
-      "class": "Shadow",
+      "rank": 175,
+      "account": "Zanoza20#3536",
+      "character": "OdurkaO",
+      "class": "Witch",
       "level": 5,
-      "experience": 9431,
+      "experience": 9509,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 137,
+      "rank": 176,
+      "account": "hakkyra#2342",
+      "character": "Elfliana",
+      "class": "Witch",
+      "level": 5,
+      "experience": 9463,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 177,
+      "account": "hidaniels#1540",
+      "character": "Oppooi",
+      "class": "Duelist",
+      "level": 5,
+      "experience": 9403,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 178,
       "account": "DaRew0w#4404",
       "character": "Lucieieie",
       "class": "Shadow",
@@ -1374,27 +1784,37 @@
       "retired": false
     },
     {
-      "rank": 138,
-      "account": "robinson040404#8979",
-      "character": "\uba40\uc3bc\ub370\uc2a4",
-      "class": "Ranger",
+      "rank": 179,
+      "account": "HavisnooB#5702",
+      "character": "Atta_IV",
+      "class": "Shadow",
       "level": 5,
-      "experience": 8880,
+      "experience": 9059,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 139,
-      "account": "hucruck#7211",
-      "character": "Hucruck",
-      "class": "Warrior",
+      "rank": 180,
+      "account": "TheOneUnmasked#9282",
+      "character": "HazzerdousWolf",
+      "class": "Shadow",
       "level": 5,
-      "experience": 8671,
+      "experience": 8745,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 140,
+      "rank": 181,
+      "account": "HavisnooB#5702",
+      "character": "ATTA_II",
+      "class": "Shadow",
+      "level": 5,
+      "experience": 8712,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 182,
       "account": "orsus#3093",
       "character": "orseus",
       "class": "Witch",
@@ -1404,7 +1824,17 @@
       "retired": false
     },
     {
-      "rank": 141,
+      "rank": 183,
+      "account": "ArtiCold#3603",
+      "character": "ArtiColds",
+      "class": "Mercenary",
+      "level": 5,
+      "experience": 8508,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 184,
       "account": "Gunbjorn#6899",
       "character": "aHHHHSHUCKS",
       "class": "Warrior",
@@ -1414,7 +1844,27 @@
       "retired": false
     },
     {
-      "rank": 142,
+      "rank": 185,
+      "account": "SkuLLvuLtURe#4187",
+      "character": "Szchizo",
+      "class": "Shadow",
+      "level": 5,
+      "experience": 8363,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 186,
+      "account": "PolarWalrus#7732",
+      "character": "GoMusicZaya",
+      "class": "Duelist",
+      "level": 5,
+      "experience": 8288,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 187,
       "account": "WickedOniGod#7860",
       "character": "Tooshonka",
       "class": "Sorceress",
@@ -1424,17 +1874,17 @@
       "retired": false
     },
     {
-      "rank": 143,
-      "account": "worstaim#6838",
-      "character": "SveaGuldfisk",
-      "class": "Warrior",
+      "rank": 188,
+      "account": "banmeharder#5197",
+      "character": "FREE_BRENTON_TARRANT",
+      "class": "Witch",
       "level": 5,
-      "experience": 8183,
+      "experience": 8202,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 144,
+      "rank": 189,
       "account": "jonnyfever88#2633",
       "character": "DireOwl",
       "class": "Warrior",
@@ -1444,17 +1894,7 @@
       "retired": false
     },
     {
-      "rank": 145,
-      "account": "broer#9687",
-      "character": "Broer_",
-      "class": "Shadow",
-      "level": 5,
-      "experience": 8099,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 146,
+      "rank": 190,
       "account": "bloodlines#3420",
       "character": "Pangbaobao",
       "class": "Druid",
@@ -1464,27 +1904,7 @@
       "retired": false
     },
     {
-      "rank": 147,
-      "account": "Lexi07#0725",
-      "character": "LexyOhera",
-      "class": "Witch",
-      "level": 5,
-      "experience": 8001,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 148,
-      "account": "MarkSparrow#9943",
-      "character": "Foster_Wallace",
-      "class": "Shadow",
-      "level": 5,
-      "experience": 7779,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 149,
+      "rank": 191,
       "account": "\u5200\u67aa\u70ae#9656",
       "character": "\u4e8b\u4e8b\u4f11",
       "class": "Witch",
@@ -1494,7 +1914,7 @@
       "retired": false
     },
     {
-      "rank": 150,
+      "rank": 192,
       "account": "Blackhole101#6856",
       "character": "Celestia_divine_star",
       "class": "Sorceress",
@@ -1504,7 +1924,37 @@
       "retired": false
     },
     {
-      "rank": 151,
+      "rank": 193,
+      "account": "hucruck#7211",
+      "character": "Yaquisieras",
+      "class": "Warrior",
+      "level": 5,
+      "experience": 7386,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 194,
+      "account": "yura_cezar#1893",
+      "character": "YuraCL",
+      "class": "Monk",
+      "level": 5,
+      "experience": 7342,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 195,
+      "account": "Kushlegends#1624",
+      "character": "Lamarsh",
+      "class": "Druid",
+      "level": 5,
+      "experience": 7337,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 196,
       "account": "Dspec#3561",
       "character": "Dspec",
       "class": "Warrior",
@@ -1514,7 +1964,47 @@
       "retired": false
     },
     {
-      "rank": 152,
+      "rank": 197,
+      "account": "Jazze556#0136",
+      "character": "Morgana_Lynn",
+      "class": "Huntress",
+      "level": 5,
+      "experience": 7279,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 198,
+      "account": "Bussnes#7092",
+      "character": "hlsht",
+      "class": "Shadow",
+      "level": 5,
+      "experience": 7259,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 199,
+      "account": "Derp4731#9653",
+      "character": "DerpChipawah",
+      "class": "Shadow",
+      "level": 4,
+      "experience": 7060,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 200,
+      "account": "AshenStele#2302",
+      "character": "AshenStele",
+      "class": "Mercenary",
+      "level": 4,
+      "experience": 6883,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 201,
       "account": "luca#4512",
       "character": "lucadayo",
       "class": "Ranger",
@@ -1524,7 +2014,17 @@
       "retired": false
     },
     {
-      "rank": 153,
+      "rank": 202,
+      "account": "Vorpes#4518",
+      "character": "Plathera",
+      "class": "Witch",
+      "level": 4,
+      "experience": 6667,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 203,
       "account": "zxbrq#3865",
       "character": "xzrb",
       "class": "Warrior",
@@ -1534,7 +2034,7 @@
       "retired": false
     },
     {
-      "rank": 154,
+      "rank": 204,
       "account": "Igatzu#6989",
       "character": "Calamitytaint",
       "class": "Shadow",
@@ -1544,17 +2044,27 @@
       "retired": false
     },
     {
-      "rank": 155,
+      "rank": 205,
+      "account": "Mamongasensei#0038",
+      "character": "HardShield_three",
+      "class": "Warrior",
+      "level": 4,
+      "experience": 6348,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 206,
       "account": "SkuLLvuLtURe#4187",
       "character": "Szchizo",
       "class": "Shadow",
       "level": 4,
-      "experience": 6436,
+      "experience": 6318,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 156,
+      "rank": 207,
       "account": "Yash#4175",
       "character": "Ninjadekonoha",
       "class": "Shadow",
@@ -1564,7 +2074,17 @@
       "retired": false
     },
     {
-      "rank": 157,
+      "rank": 208,
+      "account": "ZEROKEEPER#6643",
+      "character": "ZEROKEEPERvoin",
+      "class": "Warrior",
+      "level": 4,
+      "experience": 6095,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 209,
       "account": "JonCheca_#1750",
       "character": "HildaStone",
       "class": "Huntress",
@@ -1574,7 +2094,7 @@
       "retired": false
     },
     {
-      "rank": 158,
+      "rank": 210,
       "account": "StraightSleep#4710",
       "character": "PoeShadows",
       "class": "Shadow",
@@ -1584,7 +2104,7 @@
       "retired": false
     },
     {
-      "rank": 159,
+      "rank": 211,
       "account": "Faded Skid#8135",
       "character": "Faded_skidd",
       "class": "Warrior",
@@ -1594,7 +2114,27 @@
       "retired": false
     },
     {
-      "rank": 160,
+      "rank": 212,
+      "account": "l0lIt4#6632",
+      "character": "DalaiPipOp",
+      "class": "Ranger",
+      "level": 4,
+      "experience": 6024,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 213,
+      "account": "gigles01#5344",
+      "character": "gwath_randir",
+      "class": "Shadow",
+      "level": 4,
+      "experience": 5939,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 214,
       "account": "Stronke#0302",
       "character": "Gorishimo",
       "class": "Monk",
@@ -1604,27 +2144,37 @@
       "retired": false
     },
     {
-      "rank": 161,
-      "account": "Vikings#5861",
-      "character": "\u72ec\u5b64\u65e5\u6210",
-      "class": "Duelist",
+      "rank": 215,
+      "account": "Pecuka94#9083",
+      "character": "Baptizedbydiddy",
+      "class": "Sorceress",
       "level": 4,
-      "experience": 5714,
+      "experience": 5749,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 162,
-      "account": "Iresea#0705",
-      "character": "Ireseal",
-      "class": "Duelist",
+      "rank": 216,
+      "account": "oOpwnz#5669",
+      "character": "oOpwnz",
+      "class": "Shadow",
       "level": 4,
-      "experience": 5650,
+      "experience": 5728,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 163,
+      "rank": 217,
+      "account": "Yoarn#7724",
+      "character": "fevust",
+      "class": "Sorceress",
+      "level": 4,
+      "experience": 5577,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 218,
       "account": "Zaxen#3170",
       "character": "ZambikTheFirst",
       "class": "Druid",
@@ -1634,7 +2184,7 @@
       "retired": false
     },
     {
-      "rank": 164,
+      "rank": 219,
       "account": "RhiNo-BiG#3939",
       "character": "AaBbCz",
       "class": "Duelist",
@@ -1644,7 +2194,17 @@
       "retired": false
     },
     {
-      "rank": 165,
+      "rank": 220,
+      "account": "sigma#3814",
+      "character": "syunseki",
+      "class": "Druid",
+      "level": 4,
+      "experience": 5549,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 221,
       "account": "banmeharder#5197",
       "character": "FREE_BRENTON_TARRANT",
       "class": "Ranger",
@@ -1654,7 +2214,7 @@
       "retired": false
     },
     {
-      "rank": 166,
+      "rank": 222,
       "account": "Mikbe#4188",
       "character": "mksu",
       "class": "Monk",
@@ -1664,7 +2224,7 @@
       "retired": false
     },
     {
-      "rank": 167,
+      "rank": 223,
       "account": "Katastropha#0792",
       "character": "Katastrophic",
       "class": "Druid",
@@ -1674,7 +2234,7 @@
       "retired": false
     },
     {
-      "rank": 168,
+      "rank": 224,
       "account": "Stargig_mike#5398",
       "character": "SSFPutty",
       "class": "Shadow",
@@ -1684,7 +2244,7 @@
       "retired": false
     },
     {
-      "rank": 169,
+      "rank": 225,
       "account": "Araxod#1216",
       "character": "Araxod",
       "class": "Duelist",
@@ -1694,17 +2254,47 @@
       "retired": false
     },
     {
-      "rank": 170,
+      "rank": 226,
+      "account": "Bussnes#7092",
+      "character": "asistol",
+      "class": "Witch",
+      "level": 4,
+      "experience": 5218,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 227,
       "account": "Bergen#6737",
       "character": "BergenL",
       "class": "Shadow",
       "level": 4,
       "experience": 5197,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 228,
+      "account": "kennu334super#4955",
+      "character": "idonthaveadie",
+      "class": "Monk",
+      "level": 4,
+      "experience": 5155,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 171,
+      "rank": 229,
+      "account": "Lord_Anthraxes#7977",
+      "character": "Aratakananus",
+      "class": "Druid",
+      "level": 4,
+      "experience": 5146,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 230,
       "account": "JAFAILEY#0457",
       "character": "MrSweatHands",
       "class": "Monk",
@@ -1714,17 +2304,27 @@
       "retired": false
     },
     {
-      "rank": 172,
-      "account": "TheGreatCeasar#3662",
-      "character": "DieQuittung",
-      "class": "Witch",
+      "rank": 231,
+      "account": "S_C_Pyriel#1856",
+      "character": "CyleinCrystal",
+      "class": "Sorceress",
       "level": 4,
-      "experience": 5023,
+      "experience": 5078,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 173,
+      "rank": 232,
+      "account": "Bussnes#7092",
+      "character": "hlysht",
+      "class": "Huntress",
+      "level": 4,
+      "experience": 4999,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 233,
       "account": "Tenderiser#5445",
       "character": "Rhadeen",
       "class": "Warrior",
@@ -1734,7 +2334,7 @@
       "retired": false
     },
     {
-      "rank": 174,
+      "rank": 234,
       "account": "Wizbanshee#4459",
       "character": "Corsivus",
       "class": "Mercenary",
@@ -1744,17 +2344,17 @@
       "retired": false
     },
     {
-      "rank": 175,
-      "account": "DerpRussel#0408",
-      "character": "DerpRussell",
-      "class": "Warrior",
+      "rank": 235,
+      "account": "Dkbro530#0477",
+      "character": "Khaneni",
+      "class": "Witch",
       "level": 4,
-      "experience": 4826,
+      "experience": 4791,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 176,
+      "rank": 236,
       "account": "joe_perge#8248",
       "character": "vjo_pehuy",
       "class": "Shadow",
@@ -1764,7 +2364,7 @@
       "retired": false
     },
     {
-      "rank": 177,
+      "rank": 237,
       "account": "Manowan#1934",
       "character": "KwissKhwoss",
       "class": "Duelist",
@@ -1774,7 +2374,7 @@
       "retired": false
     },
     {
-      "rank": 178,
+      "rank": 238,
       "account": "Retired_Wombat#2755",
       "character": "Wombatyy",
       "class": "Warrior",
@@ -1784,7 +2384,7 @@
       "retired": false
     },
     {
-      "rank": 179,
+      "rank": 239,
       "account": "Evandar2#0027",
       "character": "Tonnariel",
       "class": "Shadow",
@@ -1794,7 +2394,7 @@
       "retired": false
     },
     {
-      "rank": 180,
+      "rank": 240,
       "account": "S_C_Pyriel#1856",
       "character": "EggWind",
       "class": "Shadow",
@@ -1804,7 +2404,17 @@
       "retired": false
     },
     {
-      "rank": 181,
+      "rank": 241,
+      "account": "Mobyy#6986",
+      "character": "OCheiraChibiu",
+      "class": "Warrior",
+      "level": 4,
+      "experience": 4575,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 242,
       "account": "Ottowo#8561",
       "character": "Meirceir",
       "class": "Mercenary",
@@ -1814,7 +2424,7 @@
       "retired": false
     },
     {
-      "rank": 182,
+      "rank": 243,
       "account": "FateKieuMeems#2279",
       "character": "Smoove_LoC",
       "class": "Shadow",
@@ -1824,7 +2434,7 @@
       "retired": false
     },
     {
-      "rank": 183,
+      "rank": 244,
       "account": "Stargig_mike#5398",
       "character": "HCPutty",
       "class": "Duelist",
@@ -1834,7 +2444,7 @@
       "retired": false
     },
     {
-      "rank": 184,
+      "rank": 245,
       "account": "Sonickronic#6166",
       "character": "Shandti",
       "class": "Shadow",
@@ -1844,7 +2454,37 @@
       "retired": false
     },
     {
-      "rank": 185,
+      "rank": 246,
+      "account": "UnPidgeyTieso#5206",
+      "character": "unpidgeytieso",
+      "class": "Druid",
+      "level": 4,
+      "experience": 4487,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 247,
+      "account": "Deadric_666#0282",
+      "character": "Deadricc",
+      "class": "Duelist",
+      "level": 4,
+      "experience": 4482,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 248,
+      "account": "Gared31#5154",
+      "character": "Xardar\u00ed",
+      "class": "Witch",
+      "level": 4,
+      "experience": 4426,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 249,
       "account": "FrameMogger#4537",
       "character": "pajeetcallcenterscammer",
       "class": "Shadow",
@@ -1854,7 +2494,7 @@
       "retired": false
     },
     {
-      "rank": 186,
+      "rank": 250,
       "account": "ZETNARR#6584",
       "character": "Nahsri",
       "class": "Shadow",
@@ -1864,7 +2504,7 @@
       "retired": false
     },
     {
-      "rank": 187,
+      "rank": 251,
       "account": "S_C_Pyriel#1856",
       "character": "RiverRavenRipper",
       "class": "Shadow",
@@ -1874,7 +2514,7 @@
       "retired": false
     },
     {
-      "rank": 188,
+      "rank": 252,
       "account": "aduntoi#2239",
       "character": "MadeByGrok",
       "class": "Shadow",
@@ -1884,7 +2524,7 @@
       "retired": false
     },
     {
-      "rank": 189,
+      "rank": 253,
       "account": "ChinoArgentina#7930",
       "character": "MADBATKATS",
       "class": "Duelist",
@@ -1894,7 +2534,7 @@
       "retired": false
     },
     {
-      "rank": 190,
+      "rank": 254,
       "account": "Klutch#0336",
       "character": "Mortiphile",
       "class": "Shadow",
@@ -1904,7 +2544,27 @@
       "retired": false
     },
     {
-      "rank": 191,
+      "rank": 255,
+      "account": "Bussnes#7092",
+      "character": "hassks",
+      "class": "Ranger",
+      "level": 4,
+      "experience": 4189,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 256,
+      "account": "DDnote#5991",
+      "character": "\u6728\u67af\u3057\u4e38",
+      "class": "Shadow",
+      "level": 4,
+      "experience": 4154,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 257,
       "account": "slimyfrog12#6563",
       "character": "FreakyFootFondler",
       "class": "Shadow",
@@ -1914,7 +2574,7 @@
       "retired": false
     },
     {
-      "rank": 192,
+      "rank": 258,
       "account": "FinallyForthz#2480",
       "character": "Forthz",
       "class": "Witch",
@@ -1924,7 +2584,17 @@
       "retired": false
     },
     {
-      "rank": 193,
+      "rank": 259,
+      "account": "mraecl#3805",
+      "character": "Kharassanji",
+      "class": "Sorceress",
+      "level": 4,
+      "experience": 4042,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 260,
       "account": "yos#0970",
       "character": "bureburenezumi",
       "class": "Duelist",
@@ -1934,7 +2604,7 @@
       "retired": false
     },
     {
-      "rank": 194,
+      "rank": 261,
       "account": "somnolienta#1453",
       "character": "Somnoleinta",
       "class": "Mercenary",
@@ -1944,7 +2614,7 @@
       "retired": false
     },
     {
-      "rank": 195,
+      "rank": 262,
       "account": "Chelly#3304",
       "character": "WQERTEWQ",
       "class": "Witch",
@@ -1954,7 +2624,17 @@
       "retired": false
     },
     {
-      "rank": 196,
+      "rank": 263,
+      "account": "MaskedSinz#2564",
+      "character": "Verkarri",
+      "class": "Duelist",
+      "level": 4,
+      "experience": 3931,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 264,
       "account": "Gunbjorn#6899",
       "character": "MYLIGMA",
       "class": "Warrior",
@@ -1964,7 +2644,7 @@
       "retired": false
     },
     {
-      "rank": 197,
+      "rank": 265,
       "account": "passion_kjs#9526",
       "character": "passion__th",
       "class": "Witch",
@@ -1974,7 +2654,17 @@
       "retired": false
     },
     {
-      "rank": 198,
+      "rank": 266,
+      "account": "hidaniels#1540",
+      "character": "uinine",
+      "class": "Ranger",
+      "level": 4,
+      "experience": 3809,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 267,
       "account": "TheBashan#7336",
       "character": "sorceressadsfasdfasdf",
       "class": "Sorceress",
@@ -1984,7 +2674,7 @@
       "retired": false
     },
     {
-      "rank": 199,
+      "rank": 268,
       "account": "Stargig_mike#5398",
       "character": "SSFPutty",
       "class": "Shadow",
@@ -1994,7 +2684,7 @@
       "retired": false
     },
     {
-      "rank": 200,
+      "rank": 269,
       "account": "jonnyfever88#2633",
       "character": "DireOwl",
       "class": "Monk",
@@ -2004,17 +2694,17 @@
       "retired": false
     },
     {
-      "rank": 201,
-      "account": "gigles01#5344",
-      "character": "gwath_randir",
-      "class": "Shadow",
+      "rank": 270,
+      "account": "MsHammerhead#1581",
+      "character": "ItsChewsday",
+      "class": "Sorceress",
       "level": 3,
-      "experience": 3646,
-      "dead": false,
+      "experience": 3643,
+      "dead": true,
       "retired": false
     },
     {
-      "rank": 202,
+      "rank": 271,
       "account": "Ablich99#1160",
       "character": "\u0410\u0431\u043b\u0438\u0447",
       "class": "Warrior",
@@ -2024,7 +2714,7 @@
       "retired": false
     },
     {
-      "rank": 203,
+      "rank": 272,
       "account": "ArakATK#5074",
       "character": "Einarsson",
       "class": "Warrior",
@@ -2034,7 +2724,7 @@
       "retired": false
     },
     {
-      "rank": 204,
+      "rank": 273,
       "account": "Mikbe#4188",
       "character": "mksu",
       "class": "Sorceress",
@@ -2044,7 +2734,7 @@
       "retired": false
     },
     {
-      "rank": 205,
+      "rank": 274,
       "account": "ligro7#3720",
       "character": "Dafias",
       "class": "Duelist",
@@ -2054,7 +2744,7 @@
       "retired": false
     },
     {
-      "rank": 206,
+      "rank": 275,
       "account": "FrameMogger#4537",
       "character": "Corporategoyslave",
       "class": "Shadow",
@@ -2064,7 +2754,7 @@
       "retired": false
     },
     {
-      "rank": 207,
+      "rank": 276,
       "account": "Kapibara11#3499",
       "character": "kabanchik_i",
       "class": "Duelist",
@@ -2074,7 +2764,7 @@
       "retired": false
     },
     {
-      "rank": 208,
+      "rank": 277,
       "account": "Minicoolz#3344",
       "character": "ThatManz",
       "class": "Duelist",
@@ -2084,7 +2774,7 @@
       "retired": false
     },
     {
-      "rank": 209,
+      "rank": 278,
       "account": "Sk33tmo#5503",
       "character": "Carni_tossems",
       "class": "Huntress",
@@ -2094,7 +2784,27 @@
       "retired": false
     },
     {
-      "rank": 210,
+      "rank": 279,
+      "account": "Mister#8522",
+      "character": "Feritis",
+      "class": "Witch",
+      "level": 3,
+      "experience": 3317,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 280,
+      "account": "bodynhoo#2147",
+      "character": "Bodynho",
+      "class": "Sorceress",
+      "level": 3,
+      "experience": 3300,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 281,
       "account": "hidaniels#1540",
       "character": "Typeeria",
       "class": "Witch",
@@ -2104,7 +2814,7 @@
       "retired": false
     },
     {
-      "rank": 211,
+      "rank": 282,
       "account": "JAFAILEY#0457",
       "character": "MrSweatHands",
       "class": "Monk",
@@ -2114,7 +2824,27 @@
       "retired": false
     },
     {
-      "rank": 212,
+      "rank": 283,
+      "account": "\ucf54\ub09c#8250",
+      "character": "\uacf5\uaca9\ud0b7",
+      "class": "Duelist",
+      "level": 3,
+      "experience": 3227,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 284,
+      "account": "Zillathor#3963",
+      "character": "Zillathor",
+      "class": "Druid",
+      "level": 3,
+      "experience": 3195,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 285,
       "account": "SSNando#1879",
       "character": "Nando_Ndr_",
       "class": "Ranger",
@@ -2124,7 +2854,27 @@
       "retired": false
     },
     {
-      "rank": 213,
+      "rank": 286,
+      "account": "P_yan#1604",
+      "character": "Jugosama",
+      "class": "Monk",
+      "level": 3,
+      "experience": 3142,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 287,
+      "account": "\u3059\u3060\u3061#0223",
+      "character": "\u6700\u5f37\u306e\u3059\u3060\u3061",
+      "class": "Ranger",
+      "level": 3,
+      "experience": 3100,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 288,
       "account": "nyal#1689",
       "character": "nyalnomi",
       "class": "Ranger",
@@ -2134,7 +2884,17 @@
       "retired": false
     },
     {
-      "rank": 214,
+      "rank": 289,
+      "account": "F3lix201234#6226",
+      "character": "Rangerdeaderechte___",
+      "class": "Ranger",
+      "level": 3,
+      "experience": 3058,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 290,
       "account": "Kushlegends#1624",
       "character": "Morelaster",
       "class": "Duelist",
@@ -2144,7 +2904,7 @@
       "retired": false
     },
     {
-      "rank": 215,
+      "rank": 291,
       "account": "vredgrave#1487",
       "character": "HeavyStealth",
       "class": "Shadow",
@@ -2154,7 +2914,7 @@
       "retired": false
     },
     {
-      "rank": 216,
+      "rank": 292,
       "account": "asvr#3767",
       "character": "SubstanceabuseD",
       "class": "Duelist",
@@ -2164,7 +2924,7 @@
       "retired": false
     },
     {
-      "rank": 217,
+      "rank": 293,
       "account": "MichaelGAMER#9359",
       "character": "Jahahnak",
       "class": "Warrior",
@@ -2174,7 +2934,7 @@
       "retired": false
     },
     {
-      "rank": 218,
+      "rank": 294,
       "account": "RyuFive#0625",
       "character": "Ryu_GothBaddie",
       "class": "Shadow",
@@ -2184,7 +2944,17 @@
       "retired": false
     },
     {
-      "rank": 219,
+      "rank": 295,
+      "account": "Blaze5xD#7954",
+      "character": "BlazexD",
+      "class": "Ranger",
+      "level": 3,
+      "experience": 2959,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 296,
       "account": "Detrevite#1792",
       "character": "Detrevite",
       "class": "Monk",
@@ -2194,7 +2964,7 @@
       "retired": false
     },
     {
-      "rank": 220,
+      "rank": 297,
       "account": "Mimichi3#2256",
       "character": "JophielAngel",
       "class": "Ranger",
@@ -2204,7 +2974,7 @@
       "retired": false
     },
     {
-      "rank": 221,
+      "rank": 298,
       "account": "Chelly#3304",
       "character": "Aiiiiish",
       "class": "Duelist",
@@ -2214,27 +2984,37 @@
       "retired": false
     },
     {
-      "rank": 222,
-      "account": "Yoarn#7724",
-      "character": "fevust",
+      "rank": 299,
+      "account": "awdw6786#8732",
+      "character": "kachai_korpucom",
       "class": "Sorceress",
       "level": 3,
-      "experience": 2901,
+      "experience": 2905,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 223,
-      "account": "hatake#0645",
-      "character": "\u305f\u3060\u306e\u30cf\u30bf\u30b1",
-      "class": "Witch",
+      "rank": 300,
+      "account": "derkekskuchen#7733",
+      "character": "Derkekskuchen",
+      "class": "Shadow",
       "level": 3,
-      "experience": 2887,
-      "dead": false,
+      "experience": 2844,
+      "dead": true,
       "retired": false
     },
     {
-      "rank": 224,
+      "rank": 301,
+      "account": "Nick#5969",
+      "character": "Oskvyr",
+      "class": "Shadow",
+      "level": 3,
+      "experience": 2844,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 302,
       "account": "pseto13#9614",
       "character": "speluwagg",
       "class": "Huntress",
@@ -2244,7 +3024,7 @@
       "retired": false
     },
     {
-      "rank": 225,
+      "rank": 303,
       "account": "hidaniels#1540",
       "character": "BADPOOS",
       "class": "Duelist",
@@ -2254,7 +3034,17 @@
       "retired": false
     },
     {
-      "rank": 226,
+      "rank": 304,
+      "account": "fairlight#6684",
+      "character": "weserty",
+      "class": "Ranger",
+      "level": 3,
+      "experience": 2784,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 305,
       "account": "SkuLLvuLtURe#4187",
       "character": "Szchizo",
       "class": "Shadow",
@@ -2264,7 +3054,37 @@
       "retired": false
     },
     {
-      "rank": 227,
+      "rank": 306,
+      "account": "frankyseine#0057",
+      "character": "Franky_II",
+      "class": "Warrior",
+      "level": 3,
+      "experience": 2736,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 307,
+      "account": "tomo#3038",
+      "character": "kiruaww",
+      "class": "Duelist",
+      "level": 3,
+      "experience": 2724,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 308,
+      "account": "cyrex88#4793",
+      "character": "LilithdieGrosse",
+      "class": "Witch",
+      "level": 3,
+      "experience": 2705,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 309,
       "account": "Vikings#5861",
       "character": "\u7ef4\u4eac\u5f81\u670d\u8005",
       "class": "Duelist",
@@ -2274,7 +3094,7 @@
       "retired": false
     },
     {
-      "rank": 228,
+      "rank": 310,
       "account": "yeetdaddy_#4400",
       "character": "AshelyyEG",
       "class": "Ranger",
@@ -2284,7 +3104,7 @@
       "retired": false
     },
     {
-      "rank": 229,
+      "rank": 311,
       "account": "Balterek#0998",
       "character": "Balterek",
       "class": "Duelist",
@@ -2294,7 +3114,7 @@
       "retired": false
     },
     {
-      "rank": 230,
+      "rank": 312,
       "account": "Klutch#0336",
       "character": "Cyrez",
       "class": "Shadow",
@@ -2304,7 +3124,7 @@
       "retired": false
     },
     {
-      "rank": 231,
+      "rank": 313,
       "account": "Holubice#4931",
       "character": "Deadlybutt",
       "class": "Shadow",
@@ -2314,7 +3134,17 @@
       "retired": false
     },
     {
-      "rank": 232,
+      "rank": 314,
+      "account": "DKleff#5780",
+      "character": "Drollo",
+      "class": "Warrior",
+      "level": 3,
+      "experience": 2615,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 315,
       "account": "FreshAsG#1877",
       "character": "AUAkira",
       "class": "Duelist",
@@ -2324,7 +3154,7 @@
       "retired": false
     },
     {
-      "rank": 233,
+      "rank": 316,
       "account": "Dsky71210#8319",
       "character": "Aldric_Longsword",
       "class": "Warrior",
@@ -2334,7 +3164,7 @@
       "retired": false
     },
     {
-      "rank": 234,
+      "rank": 317,
       "account": "Ban4#5938",
       "character": "Iamcookedagain",
       "class": "Duelist",
@@ -2344,7 +3174,7 @@
       "retired": false
     },
     {
-      "rank": 235,
+      "rank": 318,
       "account": "FreshAsG#1877",
       "character": "akirabiceps",
       "class": "Duelist",
@@ -2354,7 +3184,27 @@
       "retired": false
     },
     {
-      "rank": 236,
+      "rank": 319,
+      "account": "Caderosxx#8268",
+      "character": "Tanque__d_war",
+      "class": "Warrior",
+      "level": 3,
+      "experience": 2482,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 320,
+      "account": "darky#8560",
+      "character": "bingbongogod",
+      "class": "Druid",
+      "level": 3,
+      "experience": 2477,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 321,
       "account": "Rogue#2717",
       "character": "XxXRogue",
       "class": "Witch",
@@ -2364,7 +3214,7 @@
       "retired": false
     },
     {
-      "rank": 237,
+      "rank": 322,
       "account": "Janus#9439",
       "character": "Jan_us",
       "class": "Sorceress",
@@ -2374,7 +3224,7 @@
       "retired": false
     },
     {
-      "rank": 238,
+      "rank": 323,
       "account": "Stargig_mike#5398",
       "character": "SSFPutty",
       "class": "Shadow",
@@ -2384,7 +3234,17 @@
       "retired": false
     },
     {
-      "rank": 239,
+      "rank": 324,
+      "account": "Bergen#6737",
+      "character": "Lindhull",
+      "class": "Sorceress",
+      "level": 3,
+      "experience": 2392,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 325,
       "account": "justapesho#8443",
       "character": "maikatidebaa",
       "class": "Monk",
@@ -2394,7 +3254,7 @@
       "retired": false
     },
     {
-      "rank": 240,
+      "rank": 326,
       "account": "H83#2208",
       "character": "Gaulard",
       "class": "Duelist",
@@ -2404,7 +3264,7 @@
       "retired": false
     },
     {
-      "rank": 241,
+      "rank": 327,
       "account": "Jerem0883#5044",
       "character": "Ethanel_",
       "class": "Monk",
@@ -2414,7 +3274,27 @@
       "retired": false
     },
     {
-      "rank": 242,
+      "rank": 328,
+      "account": "dodondense#4449",
+      "character": "Rhea_Crux",
+      "class": "Witch",
+      "level": 3,
+      "experience": 2325,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 329,
+      "account": "Jedijunkie#5378",
+      "character": "Vallandria",
+      "class": "Witch",
+      "level": 3,
+      "experience": 2321,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 330,
       "account": "Zaxen#3170",
       "character": "ZambikFirst",
       "class": "Druid",
@@ -2424,7 +3304,7 @@
       "retired": false
     },
     {
-      "rank": 243,
+      "rank": 331,
       "account": "Zag#0190",
       "character": "slklewk\u00e7a",
       "class": "Mercenary",
@@ -2434,7 +3314,7 @@
       "retired": false
     },
     {
-      "rank": 244,
+      "rank": 332,
       "account": "matheuscogumelo#0070",
       "character": "Norondelis",
       "class": "Mercenary",
@@ -2444,7 +3324,7 @@
       "retired": false
     },
     {
-      "rank": 245,
+      "rank": 333,
       "account": "Stargig_mike#5398",
       "character": "HCPutty",
       "class": "Sorceress",
@@ -2454,7 +3334,7 @@
       "retired": false
     },
     {
-      "rank": 246,
+      "rank": 334,
       "account": "thuc2408#6715",
       "character": "phapsuz",
       "class": "Sorceress",
@@ -2464,7 +3344,7 @@
       "retired": false
     },
     {
-      "rank": 247,
+      "rank": 335,
       "account": "QuizzicalLook#0706",
       "character": "ToDo_List",
       "class": "Duelist",
@@ -2474,7 +3354,7 @@
       "retired": false
     },
     {
-      "rank": 248,
+      "rank": 336,
       "account": "GuitarOwner#4790",
       "character": "chaserone",
       "class": "Witch",
@@ -2484,7 +3364,7 @@
       "retired": false
     },
     {
-      "rank": 249,
+      "rank": 337,
       "account": "Stargig_mike#5398",
       "character": "SSFShadowmans",
       "class": "Shadow",
@@ -2494,7 +3374,17 @@
       "retired": false
     },
     {
-      "rank": 250,
+      "rank": 338,
+      "account": "DKleff#5780",
+      "character": "Rounok",
+      "class": "Shadow",
+      "level": 3,
+      "experience": 2166,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 339,
       "account": "Hippokryt#0795",
       "character": "nieasia",
       "class": "Sorceress",
@@ -2504,7 +3394,7 @@
       "retired": false
     },
     {
-      "rank": 251,
+      "rank": 340,
       "account": "Kushlegends#1624",
       "character": "Murdius",
       "class": "Shadow",
@@ -2514,7 +3404,17 @@
       "retired": false
     },
     {
-      "rank": 252,
+      "rank": 341,
+      "account": "ArtiCold#3603",
+      "character": "ArtiColdS",
+      "class": "Ranger",
+      "level": 3,
+      "experience": 2126,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 342,
       "account": "Cookiemonster#0922",
       "character": "behguul",
       "class": "Witch",
@@ -2524,7 +3424,7 @@
       "retired": false
     },
     {
-      "rank": 253,
+      "rank": 343,
       "account": "Pavel_bln#6619",
       "character": "Its_Senic",
       "class": "Duelist",
@@ -2534,7 +3434,7 @@
       "retired": false
     },
     {
-      "rank": 254,
+      "rank": 344,
       "account": "ITaawToey#8629",
       "character": "ITaawToey",
       "class": "Sorceress",
@@ -2544,7 +3444,17 @@
       "retired": false
     },
     {
-      "rank": 255,
+      "rank": 345,
+      "account": "Jedijunkie#5378",
+      "character": "vorillan",
+      "class": "Mercenary",
+      "level": 3,
+      "experience": 2041,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 346,
       "account": "NOT2FAST#6505",
       "character": "FASTYCH_DUEL",
       "class": "Duelist",
@@ -2554,7 +3464,7 @@
       "retired": false
     },
     {
-      "rank": 256,
+      "rank": 347,
       "account": "sakrzks#2186",
       "character": "Krzychu_Kitava",
       "class": "Warrior",
@@ -2564,7 +3474,17 @@
       "retired": false
     },
     {
-      "rank": 257,
+      "rank": 348,
+      "account": "DaFella#5002",
+      "character": "KingDaFella",
+      "class": "Mercenary",
+      "level": 3,
+      "experience": 1988,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 349,
       "account": "Tofy#2288",
       "character": "Tofiilo",
       "class": "Huntress",
@@ -2574,7 +3494,7 @@
       "retired": false
     },
     {
-      "rank": 258,
+      "rank": 350,
       "account": "Balthasar_Elthorn#2795",
       "character": "AnnVol",
       "class": "Witch",
@@ -2584,7 +3504,17 @@
       "retired": false
     },
     {
-      "rank": 259,
+      "rank": 351,
+      "account": "ouroboros#2061",
+      "character": "RavenOuroboros",
+      "class": "Witch",
+      "level": 3,
+      "experience": 1967,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 352,
       "account": "Cristmas4291#5819",
       "character": "EmetSelch",
       "class": "Shadow",
@@ -2594,7 +3524,7 @@
       "retired": false
     },
     {
-      "rank": 260,
+      "rank": 353,
       "account": "doanvanthoai722#4361",
       "character": "thoaibbbb",
       "class": "Ranger",
@@ -2604,7 +3534,7 @@
       "retired": false
     },
     {
-      "rank": 261,
+      "rank": 354,
       "account": "HavisnooB#5702",
       "character": "attaII",
       "class": "Duelist",
@@ -2614,7 +3544,7 @@
       "retired": false
     },
     {
-      "rank": 262,
+      "rank": 355,
       "account": "wizword#3690",
       "character": "runthemthru",
       "class": "Duelist",
@@ -2624,7 +3554,17 @@
       "retired": false
     },
     {
-      "rank": 263,
+      "rank": 356,
+      "account": "Mamongasensei#0038",
+      "character": "HardShield_one",
+      "class": "Warrior",
+      "level": 3,
+      "experience": 1873,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 357,
       "account": "\ub204\uc218\ucfe0#6521",
       "character": "\uac8c\uc784\ud0d0\ud5d8\uac00",
       "class": "Duelist",
@@ -2634,7 +3574,7 @@
       "retired": false
     },
     {
-      "rank": 264,
+      "rank": 358,
       "account": "daviroque1#1847",
       "character": "borntobb",
       "class": "Shadow",
@@ -2644,7 +3584,7 @@
       "retired": false
     },
     {
-      "rank": 265,
+      "rank": 359,
       "account": "S_C_Pyriel#1856",
       "character": "TyfusTyfoon",
       "class": "Duelist",
@@ -2654,7 +3594,17 @@
       "retired": false
     },
     {
-      "rank": 266,
+      "rank": 360,
+      "account": "Kabashi#8945",
+      "character": "Kabashiro",
+      "class": "Duelist",
+      "level": 3,
+      "experience": 1847,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 361,
       "account": "Toxic_Dragon54#4856",
       "character": "PandasSlongShadow",
       "class": "Shadow",
@@ -2664,7 +3614,7 @@
       "retired": false
     },
     {
-      "rank": 267,
+      "rank": 362,
       "account": "Profetks#3261",
       "character": "superSELL",
       "class": "Sorceress",
@@ -2674,7 +3624,17 @@
       "retired": false
     },
     {
-      "rank": 268,
+      "rank": 363,
+      "account": "Aw4arkA#8910",
+      "character": "Gulkaaaaaa",
+      "class": "Shadow",
+      "level": 3,
+      "experience": 1805,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 364,
       "account": "Mamongasensei#0038",
       "character": "MightyShielded",
       "class": "Warrior",
@@ -2684,7 +3644,7 @@
       "retired": false
     },
     {
-      "rank": 269,
+      "rank": 365,
       "account": "banmeharder#5197",
       "character": "FREE_BRENTON_TARRANT",
       "class": "Ranger",
@@ -2694,7 +3654,7 @@
       "retired": false
     },
     {
-      "rank": 270,
+      "rank": 366,
       "account": "6apbl4#7886",
       "character": "Mr_Hazard_",
       "class": "Shadow",
@@ -2704,7 +3664,7 @@
       "retired": false
     },
     {
-      "rank": 271,
+      "rank": 367,
       "account": "Marcinos9077#3332",
       "character": "Marcinos____",
       "class": "Warrior",
@@ -2714,7 +3674,7 @@
       "retired": false
     },
     {
-      "rank": 272,
+      "rank": 368,
       "account": "Zerfax#1091",
       "character": "zecfik",
       "class": "Duelist",
@@ -2724,7 +3684,7 @@
       "retired": false
     },
     {
-      "rank": 273,
+      "rank": 369,
       "account": "ShortAsianGirls#9493",
       "character": "SouthofFrance",
       "class": "Shadow",
@@ -2734,7 +3694,7 @@
       "retired": false
     },
     {
-      "rank": 274,
+      "rank": 370,
       "account": "srPanaFresco#5604",
       "character": "panafresco",
       "class": "Shadow",
@@ -2744,7 +3704,7 @@
       "retired": false
     },
     {
-      "rank": 275,
+      "rank": 371,
       "account": "EKCrusher#6233",
       "character": "EKwitcher",
       "class": "Witch",
@@ -2754,7 +3714,7 @@
       "retired": false
     },
     {
-      "rank": 276,
+      "rank": 372,
       "account": "jotaaa#6541",
       "character": "jotaaa",
       "class": "Sorceress",
@@ -2764,7 +3724,27 @@
       "retired": false
     },
     {
-      "rank": 277,
+      "rank": 373,
+      "account": "Rainward#4946",
+      "character": "DredgeOne",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 1640,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 374,
+      "account": "Mewdoo#8188",
+      "character": "Doodlelock",
+      "class": "Huntress",
+      "level": 2,
+      "experience": 1612,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 375,
       "account": "Alcor#8173",
       "character": "Mizaers",
       "class": "Witch",
@@ -2774,7 +3754,7 @@
       "retired": false
     },
     {
-      "rank": 278,
+      "rank": 376,
       "account": "MaskedSinz#2564",
       "character": "Myrinn",
       "class": "Shadow",
@@ -2784,7 +3764,7 @@
       "retired": false
     },
     {
-      "rank": 279,
+      "rank": 377,
       "account": "gato_baritono#7256",
       "character": "Matoralo",
       "class": "Druid",
@@ -2794,7 +3774,7 @@
       "retired": false
     },
     {
-      "rank": 280,
+      "rank": 378,
       "account": "Meow_Ashina#5213",
       "character": "Meow_Ashina",
       "class": "Shadow",
@@ -2804,7 +3784,7 @@
       "retired": false
     },
     {
-      "rank": 281,
+      "rank": 379,
       "account": "jakeryanblood#3537",
       "character": "vvolfblood",
       "class": "Shadow",
@@ -2814,7 +3794,7 @@
       "retired": false
     },
     {
-      "rank": 282,
+      "rank": 380,
       "account": "Neoton#3546",
       "character": "BuBibik",
       "class": "Duelist",
@@ -2824,7 +3804,7 @@
       "retired": false
     },
     {
-      "rank": 283,
+      "rank": 381,
       "account": "Evandar2#0027",
       "character": "Tonnariel",
       "class": "Shadow",
@@ -2834,7 +3814,7 @@
       "retired": false
     },
     {
-      "rank": 284,
+      "rank": 382,
       "account": "Coudles2#0108",
       "character": "Coudles",
       "class": "Warrior",
@@ -2844,7 +3824,17 @@
       "retired": false
     },
     {
-      "rank": 285,
+      "rank": 383,
+      "account": "PETTANCO#4859",
+      "character": "nakiyam",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 1530,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 384,
       "account": "kuruby#3040",
       "character": "gfhgda",
       "class": "Witch",
@@ -2854,7 +3844,7 @@
       "retired": false
     },
     {
-      "rank": 286,
+      "rank": 385,
       "account": "ilya_mukosey#5303",
       "character": "GuppySlave",
       "class": "Ranger",
@@ -2864,7 +3854,27 @@
       "retired": false
     },
     {
-      "rank": 287,
+      "rank": 386,
+      "account": "hidaniels#1540",
+      "character": "Plahha",
+      "class": "Druid",
+      "level": 2,
+      "experience": 1518,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 387,
+      "account": "LUCIUS#0072",
+      "character": "LUCIUSSIX",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 1508,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 388,
       "account": "Santop33#3717",
       "character": "kazake_sama",
       "class": "Shadow",
@@ -2874,7 +3884,7 @@
       "retired": false
     },
     {
-      "rank": 288,
+      "rank": 389,
       "account": "skittlebit#2196",
       "character": "Babychest",
       "class": "Duelist",
@@ -2884,7 +3894,7 @@
       "retired": false
     },
     {
-      "rank": 289,
+      "rank": 390,
       "account": "M4rcpatata#4343",
       "character": "Pichillapeque\u00f1a",
       "class": "Duelist",
@@ -2894,7 +3904,7 @@
       "retired": false
     },
     {
-      "rank": 290,
+      "rank": 391,
       "account": "G53_-_43G#7748",
       "character": "\u0416\u0443\u0437\u044f",
       "class": "Ranger",
@@ -2904,7 +3914,7 @@
       "retired": false
     },
     {
-      "rank": 291,
+      "rank": 392,
       "account": "S2hort#0091",
       "character": "ColdYenna",
       "class": "Sorceress",
@@ -2914,7 +3924,7 @@
       "retired": false
     },
     {
-      "rank": 292,
+      "rank": 393,
       "account": "habran#5960",
       "character": "trjytrjtyjtyj",
       "class": "Duelist",
@@ -2924,7 +3934,7 @@
       "retired": false
     },
     {
-      "rank": 293,
+      "rank": 394,
       "account": "OoNaiyoO#3859",
       "character": "OoNaiyoO",
       "class": "Huntress",
@@ -2934,7 +3944,7 @@
       "retired": false
     },
     {
-      "rank": 294,
+      "rank": 395,
       "account": "amenglixing#8765",
       "character": "\u68a6\u91cc\u884c",
       "class": "Huntress",
@@ -2944,7 +3954,7 @@
       "retired": false
     },
     {
-      "rank": 295,
+      "rank": 396,
       "account": "Sk33tmo#5503",
       "character": "carni_boop",
       "class": "Warrior",
@@ -2954,7 +3964,7 @@
       "retired": false
     },
     {
-      "rank": 296,
+      "rank": 397,
       "account": "SkuLLvuLtURe#4187",
       "character": "Szchizo",
       "class": "Shadow",
@@ -2964,17 +3974,7 @@
       "retired": false
     },
     {
-      "rank": 297,
-      "account": "AceKimchi#6040",
-      "character": "AceKimchi",
-      "class": "Duelist",
-      "level": 2,
-      "experience": 1383,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 298,
+      "rank": 398,
       "account": "KarmaGz#0030",
       "character": "KarmaGz",
       "class": "Shadow",
@@ -2984,7 +3984,17 @@
       "retired": false
     },
     {
-      "rank": 299,
+      "rank": 399,
+      "account": "ParsaPirska#4669",
+      "character": "HUMANMALEWARRIORR",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 1368,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 400,
       "account": "GGFry#7466",
       "character": "SaMeCCCC",
       "class": "Duelist",
@@ -2994,7 +4004,7 @@
       "retired": false
     },
     {
-      "rank": 300,
+      "rank": 401,
       "account": "Artemka#1246",
       "character": "rreased",
       "class": "Shadow",
@@ -3004,7 +4014,7 @@
       "retired": false
     },
     {
-      "rank": 301,
+      "rank": 402,
       "account": "gifloll#2367",
       "character": "GIFLOLL",
       "class": "Shadow",
@@ -3014,7 +4024,7 @@
       "retired": false
     },
     {
-      "rank": 302,
+      "rank": 403,
       "account": "Giantpie#4447",
       "character": "Witsmit",
       "class": "Duelist",
@@ -3024,7 +4034,27 @@
       "retired": false
     },
     {
-      "rank": 303,
+      "rank": 404,
+      "account": "klangner#6580",
+      "character": "Sighten",
+      "class": "Druid",
+      "level": 2,
+      "experience": 1333,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 405,
+      "account": "Koba91#3223",
+      "character": "Harkko",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 1325,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 406,
       "account": "\u0421\u0435\u0440\u0451\u0436\u043a\u0430\u0415\u0434\u0438\u043d\u043e\u0440\u043e\u0436\u043a\u0430#6957",
       "character": "\u0421\u0438\u0440\u043e\u0436\u0435\u043d\u043a\u0430\u041f\u0438\u0440\u043e\u0436\u0435\u043d\u043a\u0430",
       "class": "Warrior",
@@ -3034,7 +4064,7 @@
       "retired": false
     },
     {
-      "rank": 304,
+      "rank": 407,
       "account": "FateKieuMeems#2279",
       "character": "KieusMeatMachine",
       "class": "Warrior",
@@ -3044,7 +4074,17 @@
       "retired": false
     },
     {
-      "rank": 305,
+      "rank": 408,
+      "account": "TheGreatCeasar#3662",
+      "character": "Galladred",
+      "class": "Ranger",
+      "level": 2,
+      "experience": 1310,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 409,
       "account": "davidmanuel6077#9943",
       "character": "\u00d1emonsio",
       "class": "Shadow",
@@ -3054,7 +4094,27 @@
       "retired": false
     },
     {
-      "rank": 306,
+      "rank": 410,
+      "account": "Vet#3181",
+      "character": "Slemah",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 1291,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 411,
+      "account": "theteen2000#7029",
+      "character": "GODTEE",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 1283,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 412,
       "account": "Bergen#6737",
       "character": "BergenL",
       "class": "Duelist",
@@ -3064,7 +4124,7 @@
       "retired": false
     },
     {
-      "rank": 307,
+      "rank": 413,
       "account": "V9chikRU#0955",
       "character": "\u0412\u044f\u0447\u0438\u043a",
       "class": "Druid",
@@ -3074,7 +4134,17 @@
       "retired": false
     },
     {
-      "rank": 308,
+      "rank": 414,
+      "account": "PopBob#5341",
+      "character": "SirMissir",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 1262,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 415,
       "account": "KravenLP#5892",
       "character": "PoDKravenLP",
       "class": "Duelist",
@@ -3084,7 +4154,7 @@
       "retired": false
     },
     {
-      "rank": 309,
+      "rank": 416,
       "account": "H83#2208",
       "character": "Shorvz",
       "class": "Shadow",
@@ -3094,7 +4164,7 @@
       "retired": false
     },
     {
-      "rank": 310,
+      "rank": 417,
       "account": "Chelly#3304",
       "character": "Teahimanawa",
       "class": "Witch",
@@ -3104,7 +4174,7 @@
       "retired": false
     },
     {
-      "rank": 311,
+      "rank": 418,
       "account": "S_C_Pyriel#1856",
       "character": "FeralFrenziedFeind",
       "class": "Duelist",
@@ -3114,7 +4184,7 @@
       "retired": false
     },
     {
-      "rank": 312,
+      "rank": 419,
       "account": "Paha0891#0278",
       "character": "HCSSFPahaSup",
       "class": "Sorceress",
@@ -3124,7 +4194,7 @@
       "retired": false
     },
     {
-      "rank": 313,
+      "rank": 420,
       "account": "Corse66#6710",
       "character": "Carlyne",
       "class": "Sorceress",
@@ -3134,7 +4204,7 @@
       "retired": false
     },
     {
-      "rank": 314,
+      "rank": 421,
       "account": "Homar#0753",
       "character": "HomarVT",
       "class": "Duelist",
@@ -3144,7 +4214,7 @@
       "retired": false
     },
     {
-      "rank": 315,
+      "rank": 422,
       "account": "jakeryanblood#3537",
       "character": "vvolfblood",
       "class": "Shadow",
@@ -3154,7 +4224,27 @@
       "retired": false
     },
     {
-      "rank": 316,
+      "rank": 423,
+      "account": "DevouringFire#2474",
+      "character": "MonkiJon",
+      "class": "Monk",
+      "level": 2,
+      "experience": 1164,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 424,
+      "account": "StippySamm#3012",
+      "character": "CplUrielGonzalez",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 1162,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 425,
       "account": "KeyBladeMasterFM#2863",
       "character": "Master_Fabious",
       "class": "Monk",
@@ -3164,7 +4254,7 @@
       "retired": false
     },
     {
-      "rank": 317,
+      "rank": 426,
       "account": "MacGraeme#2420",
       "character": "Extara",
       "class": "Sorceress",
@@ -3174,7 +4264,7 @@
       "retired": false
     },
     {
-      "rank": 318,
+      "rank": 427,
       "account": "Sk33tmo#5503",
       "character": "meow_meow_lickums",
       "class": "Druid",
@@ -3184,7 +4274,7 @@
       "retired": false
     },
     {
-      "rank": 319,
+      "rank": 428,
       "account": "Ghostmage#1904",
       "character": "QueenHemlock",
       "class": "Witch",
@@ -3194,7 +4284,7 @@
       "retired": false
     },
     {
-      "rank": 320,
+      "rank": 429,
       "account": "gabrielvetri#0443",
       "character": "Gahburiel",
       "class": "Druid",
@@ -3204,7 +4294,7 @@
       "retired": false
     },
     {
-      "rank": 321,
+      "rank": 430,
       "account": "Ratta360#0449",
       "character": "\u0e19\u0e31\u0e01\u0e14\u0e32\u0e1a\u0e41\u0e15\u0e48\u0e44\u0e21\u0e48\u0e21\u0e35\u0e14\u0e32\u0e1a",
       "class": "Duelist",
@@ -3214,7 +4304,7 @@
       "retired": false
     },
     {
-      "rank": 322,
+      "rank": 431,
       "account": "perera#1398",
       "character": "pererajp",
       "class": "Witch",
@@ -3224,7 +4314,7 @@
       "retired": false
     },
     {
-      "rank": 323,
+      "rank": 432,
       "account": "ncandn#4338",
       "character": "Hrofnar",
       "class": "Druid",
@@ -3234,7 +4324,7 @@
       "retired": false
     },
     {
-      "rank": 324,
+      "rank": 433,
       "account": "argefent#0693",
       "character": "argefentx",
       "class": "Druid",
@@ -3244,7 +4334,7 @@
       "retired": false
     },
     {
-      "rank": 325,
+      "rank": 434,
       "account": "tarzan4630#0277",
       "character": "tarzaness",
       "class": "Shadow",
@@ -3254,7 +4344,7 @@
       "retired": false
     },
     {
-      "rank": 326,
+      "rank": 435,
       "account": "Red#3821",
       "character": "sebastheold",
       "class": "Monk",
@@ -3264,7 +4354,7 @@
       "retired": false
     },
     {
-      "rank": 327,
+      "rank": 436,
       "account": "bluegreen1#6729",
       "character": "LordBoogieBlue",
       "class": "Warrior",
@@ -3274,7 +4364,7 @@
       "retired": false
     },
     {
-      "rank": 328,
+      "rank": 437,
       "account": "BrotheJ#9660",
       "character": "SanForkraber",
       "class": "Shadow",
@@ -3284,7 +4374,7 @@
       "retired": false
     },
     {
-      "rank": 329,
+      "rank": 438,
       "account": "newtoDIS#7013",
       "character": "TETINGS",
       "class": "Shadow",
@@ -3294,7 +4384,7 @@
       "retired": false
     },
     {
-      "rank": 330,
+      "rank": 439,
       "account": "Rajymonsta#5135",
       "character": "Tajaraja",
       "class": "Duelist",
@@ -3304,7 +4394,17 @@
       "retired": false
     },
     {
-      "rank": 331,
+      "rank": 440,
+      "account": "MMR#0023",
+      "character": "NZPF",
+      "class": "Monk",
+      "level": 2,
+      "experience": 1105,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 441,
       "account": "oOpwnz#5669",
       "character": "oOpwnz",
       "class": "Shadow",
@@ -3314,7 +4414,17 @@
       "retired": false
     },
     {
-      "rank": 332,
+      "rank": 442,
+      "account": "Amiloo71#5139",
+      "character": "Amieloo",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 1095,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 443,
       "account": "elttle#1608",
       "character": "gjsxmfltm",
       "class": "Huntress",
@@ -3324,7 +4434,7 @@
       "retired": false
     },
     {
-      "rank": 333,
+      "rank": 444,
       "account": "FrameMogger#4537",
       "character": "austrianpainterman",
       "class": "Shadow",
@@ -3334,7 +4444,7 @@
       "retired": false
     },
     {
-      "rank": 334,
+      "rank": 445,
       "account": "Bergen#6737",
       "character": "BergenL",
       "class": "Shadow",
@@ -3344,7 +4454,7 @@
       "retired": false
     },
     {
-      "rank": 335,
+      "rank": 446,
       "account": "arries#0716",
       "character": "Aeze_Chrono",
       "class": "Sorceress",
@@ -3354,7 +4464,7 @@
       "retired": false
     },
     {
-      "rank": 336,
+      "rank": 447,
       "account": "Evandar2#0027",
       "character": "Twiggers",
       "class": "Ranger",
@@ -3364,17 +4474,7 @@
       "retired": false
     },
     {
-      "rank": 337,
-      "account": "elrapador#3637",
-      "character": "el\u00f1emon",
-      "class": "Warrior",
-      "level": 2,
-      "experience": 1069,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 338,
+      "rank": 448,
       "account": "Mikbe#4188",
       "character": "mksu",
       "class": "Druid",
@@ -3384,7 +4484,17 @@
       "retired": false
     },
     {
-      "rank": 339,
+      "rank": 449,
+      "account": "Zont1018#4444",
+      "character": "Alenevodka",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 1058,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 450,
       "account": "Yubilin#6729",
       "character": "VonRich",
       "class": "Duelist",
@@ -3394,7 +4504,7 @@
       "retired": false
     },
     {
-      "rank": 340,
+      "rank": 451,
       "account": "rezchey#0087",
       "character": "RezcheySSF",
       "class": "Witch",
@@ -3404,7 +4514,17 @@
       "retired": false
     },
     {
-      "rank": 341,
+      "rank": 452,
+      "account": "NanoError13#7717",
+      "character": "Hadsha",
+      "class": "Ranger",
+      "level": 2,
+      "experience": 1048,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 453,
       "account": "Kushlegends#1624",
       "character": "Kushlegend",
       "class": "Druid",
@@ -3414,17 +4534,7 @@
       "retired": false
     },
     {
-      "rank": 342,
-      "account": "StaAarZz#5444",
-      "character": "StaAarZz",
-      "class": "Huntress",
-      "level": 2,
-      "experience": 1040,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 343,
+      "rank": 454,
       "account": "QuizzicalLook#0706",
       "character": "HowAmINotDead",
       "class": "Duelist",
@@ -3434,7 +4544,17 @@
       "retired": false
     },
     {
-      "rank": 344,
+      "rank": 455,
+      "account": "0gz#2385",
+      "character": "ogzx",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 1028,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 456,
       "account": "gifloll#2367",
       "character": "GIFLOL",
       "class": "Shadow",
@@ -3444,7 +4564,17 @@
       "retired": false
     },
     {
-      "rank": 345,
+      "rank": 457,
+      "account": "CoffeeGovernor23#8102",
+      "character": "Miezaru",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 1024,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 458,
       "account": "dprohan#2509",
       "character": "YAYSioned",
       "class": "Sorceress",
@@ -3454,7 +4584,7 @@
       "retired": false
     },
     {
-      "rank": 346,
+      "rank": 459,
       "account": "Stargig_mike#5398",
       "character": "SSFPutty",
       "class": "Shadow",
@@ -3464,7 +4594,27 @@
       "retired": false
     },
     {
-      "rank": 347,
+      "rank": 460,
+      "account": "Bruno-rgavloski9#0580",
+      "character": "Brunooutravez",
+      "class": "Monk",
+      "level": 2,
+      "experience": 1020,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 461,
+      "account": "AzatikM#8614",
+      "character": "\u042f\u0423\u0414\u0416_\u0410",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 994,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 462,
       "account": "nekokusanagi#9694",
       "character": "nekokusanagi",
       "class": "Witch",
@@ -3474,7 +4624,27 @@
       "retired": false
     },
     {
-      "rank": 348,
+      "rank": 463,
+      "account": "sigmami1337#0643",
+      "character": "_steambored__steambored",
+      "class": "Druid",
+      "level": 2,
+      "experience": 992,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 464,
+      "account": "antYtoxine#2993",
+      "character": "antytoxine",
+      "class": "Sorceress",
+      "level": 2,
+      "experience": 990,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 465,
       "account": "thorzeen#8930",
       "character": "thorzeens",
       "class": "Witch",
@@ -3484,7 +4654,7 @@
       "retired": false
     },
     {
-      "rank": 349,
+      "rank": 466,
       "account": "DrRoger1990#1349",
       "character": "MaayKk",
       "class": "Warrior",
@@ -3494,7 +4664,7 @@
       "retired": false
     },
     {
-      "rank": 350,
+      "rank": 467,
       "account": "ash#7623",
       "character": "ashhsx",
       "class": "Sorceress",
@@ -3504,7 +4674,7 @@
       "retired": false
     },
     {
-      "rank": 351,
+      "rank": 468,
       "account": "Nabilus82#6087",
       "character": "Nabiluss",
       "class": "Druid",
@@ -3514,7 +4684,7 @@
       "retired": false
     },
     {
-      "rank": 352,
+      "rank": 469,
       "account": "SerB70#2576",
       "character": "tempmeat",
       "class": "Warrior",
@@ -3524,7 +4694,7 @@
       "retired": false
     },
     {
-      "rank": 353,
+      "rank": 470,
       "account": "caramel#2070",
       "character": "caramelag",
       "class": "Witch",
@@ -3534,7 +4704,27 @@
       "retired": false
     },
     {
-      "rank": 354,
+      "rank": 471,
+      "account": "ApmanGeddon#3050",
+      "character": "ApmanGeddon",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 957,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 472,
+      "account": "yth0122#7363",
+      "character": "Ashugo",
+      "class": "Huntress",
+      "level": 2,
+      "experience": 930,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 473,
       "account": "Suharchik#0670",
       "character": "\u0420\u044d\u043b\u043b\u0430\u043d",
       "class": "Duelist",
@@ -3544,7 +4734,7 @@
       "retired": false
     },
     {
-      "rank": 355,
+      "rank": 474,
       "account": "hudfluf#1688",
       "character": "vhepx",
       "class": "Ranger",
@@ -3554,7 +4744,17 @@
       "retired": false
     },
     {
-      "rank": 356,
+      "rank": 475,
+      "account": "Krugaal#4731",
+      "character": "Kyrmaer",
+      "class": "Monk",
+      "level": 2,
+      "experience": 923,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 476,
       "account": "Simzz#6280",
       "character": "optimusnicolastwo",
       "class": "Witch",
@@ -3564,7 +4764,27 @@
       "retired": false
     },
     {
-      "rank": 357,
+      "rank": 477,
+      "account": "Ciuscalin#0371",
+      "character": "Ciuscalin",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 921,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 478,
+      "account": "KaRnaL#5081",
+      "character": "xKaRnaLx",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 920,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 479,
       "account": "mraecl#3805",
       "character": "Testing_Man_One_two",
       "class": "Duelist",
@@ -3574,7 +4794,7 @@
       "retired": false
     },
     {
-      "rank": 358,
+      "rank": 480,
       "account": "LUK#4478",
       "character": "LUCKASSSS",
       "class": "Sorceress",
@@ -3584,7 +4804,7 @@
       "retired": false
     },
     {
-      "rank": 359,
+      "rank": 481,
       "account": "Di5p05aBle#4742",
       "character": "eggathaallalong",
       "class": "Witch",
@@ -3594,7 +4814,7 @@
       "retired": false
     },
     {
-      "rank": 360,
+      "rank": 482,
       "account": "lNetorare#9346",
       "character": "Zaqquary",
       "class": "Warrior",
@@ -3604,17 +4824,7 @@
       "retired": false
     },
     {
-      "rank": 361,
-      "account": "antYtoxine#2993",
-      "character": "antytoxine",
-      "class": "Sorceress",
-      "level": 2,
-      "experience": 910,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 362,
+      "rank": 483,
       "account": "daviroque1#1847",
       "character": "yomume",
       "class": "Monk",
@@ -3624,7 +4834,7 @@
       "retired": false
     },
     {
-      "rank": 363,
+      "rank": 484,
       "account": "McDONGles#4743",
       "character": "Atxile",
       "class": "Huntress",
@@ -3634,7 +4844,17 @@
       "retired": false
     },
     {
-      "rank": 364,
+      "rank": 485,
+      "account": "SylvanZuma#8140",
+      "character": "Ulhara",
+      "class": "Huntress",
+      "level": 2,
+      "experience": 908,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 486,
       "account": "origami108#6014",
       "character": "\u30cb\u30e9\u30ec\u30d0\u725b\u4e73",
       "class": "Shadow",
@@ -3644,7 +4864,7 @@
       "retired": false
     },
     {
-      "rank": 365,
+      "rank": 487,
       "account": "Ten-fold#5203",
       "character": "DeflectusErectus",
       "class": "Duelist",
@@ -3654,7 +4874,7 @@
       "retired": false
     },
     {
-      "rank": 366,
+      "rank": 488,
       "account": "leonapache#4084",
       "character": "elhombrebestia",
       "class": "Druid",
@@ -3664,7 +4884,7 @@
       "retired": false
     },
     {
-      "rank": 367,
+      "rank": 489,
       "account": "mraecl#3805",
       "character": "SkotleenCrepos",
       "class": "Shadow",
@@ -3674,7 +4894,37 @@
       "retired": false
     },
     {
-      "rank": 368,
+      "rank": 490,
+      "account": "menma#8204",
+      "character": "mmcsd",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 896,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 491,
+      "account": "Zont1018#4444",
+      "character": "Alenevodka",
+      "class": "Sorceress",
+      "level": 2,
+      "experience": 896,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 492,
+      "account": "PolarWalrus#7732",
+      "character": "GoMusicZaya",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 894,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 493,
       "account": "Damonchik666#7317",
       "character": "Itachick",
       "class": "Duelist",
@@ -3684,7 +4934,7 @@
       "retired": false
     },
     {
-      "rank": 369,
+      "rank": 494,
       "account": "Bad Smil3#8863",
       "character": "GothzaPoD",
       "class": "Warrior",
@@ -3694,7 +4944,17 @@
       "retired": false
     },
     {
-      "rank": 370,
+      "rank": 495,
+      "account": "TunicoLindu#0456",
+      "character": "Chiisaidesu",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 885,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 496,
       "account": "RAMEN#4421",
       "character": "IRFIT",
       "class": "Monk",
@@ -3704,7 +4964,7 @@
       "retired": false
     },
     {
-      "rank": 371,
+      "rank": 497,
       "account": "cpt_hammerlatte#7889",
       "character": "Raketenstartsystem",
       "class": "Witch",
@@ -3714,7 +4974,7 @@
       "retired": false
     },
     {
-      "rank": 372,
+      "rank": 498,
       "account": "quicksugar#5515",
       "character": "\u041f\u043e\u0436\u0438\u0440\u0430\u0442\u0435\u043b\u044c\u0427\u0443\u043c\u044b",
       "class": "Monk",
@@ -3724,7 +4984,47 @@
       "retired": false
     },
     {
-      "rank": 373,
+      "rank": 499,
+      "account": "StarsSnow#0144",
+      "character": "StarsSnow",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 877,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 500,
+      "account": "ArtiCold#3603",
+      "character": "ArtiColds",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 877,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 501,
+      "account": "EverSint#1926",
+      "character": "Zeroling",
+      "class": "Sorceress",
+      "level": 2,
+      "experience": 870,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 502,
+      "account": "mkhairuddinrahman#5034",
+      "character": "akhstra",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 866,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 503,
       "account": "KadenFuji#3562",
       "character": "Oneeeee",
       "class": "Sorceress",
@@ -3734,7 +5034,27 @@
       "retired": false
     },
     {
-      "rank": 374,
+      "rank": 504,
+      "account": "giros#0873",
+      "character": "girosplay",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 851,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 505,
+      "account": "SummerYouNok#6150",
+      "character": "Sky__Witch",
+      "class": "Witch",
+      "level": 2,
+      "experience": 850,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 506,
       "account": "marionetka#3101",
       "character": "Mariiionetka",
       "class": "Shadow",
@@ -3744,17 +5064,7 @@
       "retired": false
     },
     {
-      "rank": 375,
-      "account": "DKleff#5780",
-      "character": "Drollo",
-      "class": "Warrior",
-      "level": 2,
-      "experience": 842,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 376,
+      "rank": 507,
       "account": "Bravak#3867",
       "character": "Dekren",
       "class": "Shadow",
@@ -3764,7 +5074,17 @@
       "retired": false
     },
     {
-      "rank": 377,
+      "rank": 508,
+      "account": "DevouringFire#2474",
+      "character": "zxellos",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 836,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 509,
       "account": "tykij#8242",
       "character": "Tykij_Shieldborn",
       "class": "Warrior",
@@ -3774,7 +5094,7 @@
       "retired": false
     },
     {
-      "rank": 378,
+      "rank": 510,
       "account": "DKleff#5780",
       "character": "Brolingo",
       "class": "Shadow",
@@ -3784,7 +5104,27 @@
       "retired": false
     },
     {
-      "rank": 379,
+      "rank": 511,
+      "account": "\ub9ac\ubc84\ud480#5204",
+      "character": "Liverpol",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 828,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 512,
+      "account": "SomKhlassik#2757",
+      "character": "SomKhlassik",
+      "class": "Witch",
+      "level": 2,
+      "experience": 826,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 513,
       "account": "SentientSushi#6841",
       "character": "Dyxel",
       "class": "Duelist",
@@ -3794,7 +5134,17 @@
       "retired": false
     },
     {
-      "rank": 380,
+      "rank": 514,
+      "account": "PeachHead00#3451",
+      "character": "HardcoreTabs",
+      "class": "Witch",
+      "level": 2,
+      "experience": 823,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 515,
       "account": "Domin12334#2237",
       "character": "VantablackAdolf",
       "class": "Sorceress",
@@ -3804,7 +5154,7 @@
       "retired": false
     },
     {
-      "rank": 381,
+      "rank": 516,
       "account": "Stargig_mike#5398",
       "character": "SSFPutty",
       "class": "Duelist",
@@ -3814,7 +5164,7 @@
       "retired": false
     },
     {
-      "rank": 382,
+      "rank": 517,
       "account": "DiaperThuggy#5997",
       "character": "DavidLiebeHart",
       "class": "Warrior",
@@ -3824,7 +5174,7 @@
       "retired": false
     },
     {
-      "rank": 383,
+      "rank": 518,
       "account": "Kreventos#1731",
       "character": "Sotneverk",
       "class": "Duelist",
@@ -3834,7 +5184,7 @@
       "retired": false
     },
     {
-      "rank": 384,
+      "rank": 519,
       "account": "Klutch#0336",
       "character": "Ashayt",
       "class": "Shadow",
@@ -3844,7 +5194,7 @@
       "retired": false
     },
     {
-      "rank": 385,
+      "rank": 520,
       "account": "SonicDHedgehog#3935",
       "character": "BashDColeman",
       "class": "Duelist",
@@ -3854,7 +5204,7 @@
       "retired": false
     },
     {
-      "rank": 386,
+      "rank": 521,
       "account": "Koren#1908",
       "character": "KITTENCRUSHER",
       "class": "Warrior",
@@ -3864,17 +5214,7 @@
       "retired": false
     },
     {
-      "rank": 387,
-      "account": "Nick#5969",
-      "character": "Oskvyr",
-      "class": "Shadow",
-      "level": 2,
-      "experience": 804,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 388,
+      "rank": 522,
       "account": "jin#5886",
       "character": "ShadowOfAzamoth",
       "class": "Witch",
@@ -3884,7 +5224,7 @@
       "retired": false
     },
     {
-      "rank": 389,
+      "rank": 523,
       "account": "Tobinator3#7780",
       "character": "ClayCassus",
       "class": "Warrior",
@@ -3894,7 +5234,7 @@
       "retired": false
     },
     {
-      "rank": 390,
+      "rank": 524,
       "account": "menglixing20#1359",
       "character": "menglixing",
       "class": "Duelist",
@@ -3904,7 +5244,7 @@
       "retired": false
     },
     {
-      "rank": 391,
+      "rank": 525,
       "account": "Dre_GamingYT#9042",
       "character": "ElectrocuteTank",
       "class": "Duelist",
@@ -3914,7 +5254,7 @@
       "retired": false
     },
     {
-      "rank": 392,
+      "rank": 526,
       "account": "Ten-fold#5203",
       "character": "PokeYouFromBehind",
       "class": "Shadow",
@@ -3924,7 +5264,7 @@
       "retired": false
     },
     {
-      "rank": 393,
+      "rank": 527,
       "account": "tarzan4630#0277",
       "character": "tarzaneth",
       "class": "Duelist",
@@ -3934,7 +5274,7 @@
       "retired": false
     },
     {
-      "rank": 394,
+      "rank": 528,
       "account": "Phenomalous#1322",
       "character": "StandardItemHolder",
       "class": "Duelist",
@@ -3944,7 +5284,7 @@
       "retired": false
     },
     {
-      "rank": 395,
+      "rank": 529,
       "account": "Zerfax#1091",
       "character": "ziglefax",
       "class": "Duelist",
@@ -3954,7 +5294,17 @@
       "retired": false
     },
     {
-      "rank": 396,
+      "rank": 530,
+      "account": "wood606#3609",
+      "character": "kuyAAandABA",
+      "class": "Witch",
+      "level": 2,
+      "experience": 788,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 531,
       "account": "thuc2408#6715",
       "character": "PHAPSUZ",
       "class": "Sorceress",
@@ -3964,7 +5314,17 @@
       "retired": false
     },
     {
-      "rank": 397,
+      "rank": 532,
+      "account": "kidakaka#3602",
+      "character": "Warxiv",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 786,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 533,
       "account": "pesuneko#0568",
       "character": "psnk",
       "class": "Druid",
@@ -3974,7 +5334,7 @@
       "retired": false
     },
     {
-      "rank": 398,
+      "rank": 534,
       "account": "Dspec#3561",
       "character": "Dspec",
       "class": "Warrior",
@@ -3984,7 +5344,17 @@
       "retired": false
     },
     {
-      "rank": 399,
+      "rank": 535,
+      "account": "Ciggit#4961",
+      "character": "CiggitSSF",
+      "class": "Witch",
+      "level": 2,
+      "experience": 784,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 536,
       "account": "JluTexa#2117",
       "character": "JluTAssasin",
       "class": "Shadow",
@@ -3994,7 +5364,7 @@
       "retired": false
     },
     {
-      "rank": 400,
+      "rank": 537,
       "account": "FacelessBurger#1390",
       "character": "lincher_jsalkdks",
       "class": "Sorceress",
@@ -4004,7 +5374,7 @@
       "retired": false
     },
     {
-      "rank": 401,
+      "rank": 538,
       "account": "GGFry#7466",
       "character": "Perduuuun",
       "class": "Shadow",
@@ -4014,17 +5384,37 @@
       "retired": false
     },
     {
-      "rank": 402,
-      "account": "Ciggit#4961",
-      "character": "CiggitSSF",
+      "rank": 539,
+      "account": "Narazok#8800",
+      "character": "CHITWICHT",
       "class": "Witch",
       "level": 2,
-      "experience": 773,
+      "experience": 771,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 540,
+      "account": "BadHasher#1841",
+      "character": "Kythrael",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 770,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 403,
+      "rank": 541,
+      "account": "Flamie#4383",
+      "character": "Flamie_",
+      "class": "Witch",
+      "level": 2,
+      "experience": 769,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 542,
       "account": "Jollycola1969#3768",
       "character": "Darkjolly",
       "class": "Sorceress",
@@ -4034,17 +5424,27 @@
       "retired": false
     },
     {
-      "rank": 404,
-      "account": "dmrune#8740",
-      "character": "LostBones",
-      "class": "Witch",
+      "rank": 543,
+      "account": "Vaizanen#0793",
+      "character": "Vaizki",
+      "class": "Shadow",
       "level": 2,
       "experience": 758,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 405,
+      "rank": 544,
+      "account": "gregzurdin#5137",
+      "character": "VoyHAKU",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 755,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 545,
       "account": "Mikbe#4188",
       "character": "mksu",
       "class": "Shadow",
@@ -4054,7 +5454,7 @@
       "retired": false
     },
     {
-      "rank": 406,
+      "rank": 546,
       "account": "pipokyoki#9405",
       "character": "Nihil_The_Wings",
       "class": "Duelist",
@@ -4064,7 +5464,27 @@
       "retired": false
     },
     {
-      "rank": 407,
+      "rank": 547,
+      "account": "doudesyou825#1074",
+      "character": "Amami_Haruka",
+      "class": "Sorceress",
+      "level": 2,
+      "experience": 742,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 548,
+      "account": "Kariven#3022",
+      "character": "Garuda_BloodWitch",
+      "class": "Witch",
+      "level": 2,
+      "experience": 727,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 549,
       "account": "Exkim#5585",
       "character": "\u041b\u0438\u0448\u0435\u043d\u044b\u0439\u0421\u0432\u0435\u0442\u0430",
       "class": "Shadow",
@@ -4074,7 +5494,17 @@
       "retired": false
     },
     {
-      "rank": 408,
+      "rank": 550,
+      "account": "AlessLu#4157",
+      "character": "preputzsabiuta",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 709,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 551,
       "account": "PrAeC#8663",
       "character": "Praec",
       "class": "Ranger",
@@ -4084,7 +5514,17 @@
       "retired": false
     },
     {
-      "rank": 409,
+      "rank": 552,
+      "account": "HOTATETETE#6536",
+      "character": "jetphoenix",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 699,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 553,
       "account": "Bukubukuchagama#4514",
       "character": "Bukuchan_uwu",
       "class": "Witch",
@@ -4094,17 +5534,57 @@
       "retired": false
     },
     {
-      "rank": 410,
-      "account": "MaskedSinz#2564",
-      "character": "Verkarri",
-      "class": "Duelist",
+      "rank": 554,
+      "account": "HinodeSohei#1430",
+      "character": "\u65e5\u306e\u51fa\u7fd4\u98db",
+      "class": "Monk",
       "level": 2,
-      "experience": 672,
+      "experience": 684,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 411,
+      "rank": 555,
+      "account": "Nerevex#5033",
+      "character": "FiveFingerDeathTouch",
+      "class": "Monk",
+      "level": 2,
+      "experience": 683,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 556,
+      "account": "EverSint#1926",
+      "character": "Rennington",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 676,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 557,
+      "account": "Kapir64#0953",
+      "character": "KjhASdfkjasdfkljadsfgbl",
+      "class": "Sorceress",
+      "level": 2,
+      "experience": 667,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 558,
+      "account": "swwjl4561#2034",
+      "character": "jlwu",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 666,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 559,
       "account": "Luibui#0970",
       "character": "Wearster",
       "class": "Duelist",
@@ -4114,7 +5594,27 @@
       "retired": false
     },
     {
-      "rank": 412,
+      "rank": 560,
+      "account": "Oasisbhrnw#4133",
+      "character": "zwedfdfrfrfrfdffdf",
+      "class": "Ranger",
+      "level": 2,
+      "experience": 660,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 561,
+      "account": "Bussnes#7092",
+      "character": "azaaak",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 658,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 562,
       "account": "Tid63#6363",
       "character": "\u0422\u0438\u0434\u0437\u0430\u0434\u0438\u0440\u0430",
       "class": "Warrior",
@@ -4124,7 +5624,27 @@
       "retired": false
     },
     {
-      "rank": 413,
+      "rank": 563,
+      "account": "Hennuss90#5197",
+      "character": "Overlord_Haru",
+      "class": "Witch",
+      "level": 2,
+      "experience": 646,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 564,
+      "account": "SylvanZuma#8140",
+      "character": "Anthonyel",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 645,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 565,
       "account": "LENkaGOLOVA4#5754",
       "character": "dadkadadka",
       "class": "Monk",
@@ -4134,7 +5654,7 @@
       "retired": false
     },
     {
-      "rank": 414,
+      "rank": 566,
       "account": "Mikbe#4188",
       "character": "mksu",
       "class": "Shadow",
@@ -4144,7 +5664,17 @@
       "retired": false
     },
     {
-      "rank": 415,
+      "rank": 567,
+      "account": "gutalinware#7728",
+      "character": "Wmafanister",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 641,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 568,
       "account": "MADARAREX#0020",
       "character": "MADARAREX",
       "class": "Shadow",
@@ -4154,7 +5684,17 @@
       "retired": false
     },
     {
-      "rank": 416,
+      "rank": 569,
+      "account": "tuniyok#6026",
+      "character": "zRevy",
+      "class": "Witch",
+      "level": 2,
+      "experience": 636,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 570,
       "account": "Buckweet#5297",
       "character": "vanbuckweet",
       "class": "Shadow",
@@ -4164,7 +5704,17 @@
       "retired": false
     },
     {
-      "rank": 417,
+      "rank": 571,
+      "account": "quoze#6776",
+      "character": "quozee",
+      "class": "Sorceress",
+      "level": 2,
+      "experience": 635,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 572,
       "account": "Wiktorjus#0323",
       "character": "waingfo_tEST",
       "class": "Druid",
@@ -4174,7 +5724,7 @@
       "retired": false
     },
     {
-      "rank": 418,
+      "rank": 573,
       "account": "Kovz#9490",
       "character": "\u041b\u0438\u0445\u0435\u043d",
       "class": "Warrior",
@@ -4184,7 +5734,7 @@
       "retired": false
     },
     {
-      "rank": 419,
+      "rank": 574,
       "account": "menma#8204",
       "character": "mmcsd",
       "class": "Duelist",
@@ -4194,7 +5744,27 @@
       "retired": false
     },
     {
-      "rank": 420,
+      "rank": 575,
+      "account": "LORD_ASH#9545",
+      "character": "LORD_SYAWAL",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 632,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 576,
+      "account": "TeX34rus#6428",
+      "character": "Bbyaako",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 619,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 577,
       "account": "BigDonavon#7490",
       "character": "BigDonavonyo",
       "class": "Shadow",
@@ -4204,7 +5774,7 @@
       "retired": false
     },
     {
-      "rank": 421,
+      "rank": 578,
       "account": "Ezra#2727",
       "character": "SUPERBOMBEZRA",
       "class": "Huntress",
@@ -4214,7 +5784,7 @@
       "retired": false
     },
     {
-      "rank": 422,
+      "rank": 579,
       "account": "lutiros#1162",
       "character": "Lutiros",
       "class": "Witch",
@@ -4224,7 +5794,17 @@
       "retired": false
     },
     {
-      "rank": 423,
+      "rank": 580,
+      "account": "hucruck#7211",
+      "character": "SonOfChuku",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 601,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 581,
       "account": "Vyxiin#5632",
       "character": "AltayaRuse",
       "class": "Ranger",
@@ -4234,7 +5814,7 @@
       "retired": false
     },
     {
-      "rank": 424,
+      "rank": 582,
       "account": "RavinTed89#8039",
       "character": "Ted__omg",
       "class": "Shadow",
@@ -4244,7 +5824,7 @@
       "retired": false
     },
     {
-      "rank": 425,
+      "rank": 583,
       "account": "Jodar#1410",
       "character": "Jodar_Hellfire",
       "class": "Duelist",
@@ -4254,7 +5834,27 @@
       "retired": false
     },
     {
-      "rank": 426,
+      "rank": 584,
+      "account": "Altomer55#2710",
+      "character": "allto",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 583,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 585,
+      "account": "KeyaruKaiyari#2811",
+      "character": "KeyaruKaiyari",
+      "class": "Duelist",
+      "level": 2,
+      "experience": 568,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 586,
       "account": "FelipeeCrAZzy#8604",
       "character": "FelipeCrazzy",
       "class": "Warrior",
@@ -4264,7 +5864,7 @@
       "retired": false
     },
     {
-      "rank": 427,
+      "rank": 587,
       "account": "nagoyaRecall#6569",
       "character": "fasoijfoiasjfdoijasfidj",
       "class": "Warrior",
@@ -4274,7 +5874,17 @@
       "retired": false
     },
     {
-      "rank": 428,
+      "rank": 588,
+      "account": "BZbz#5228",
+      "character": "syncass",
+      "class": "Witch",
+      "level": 2,
+      "experience": 559,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 589,
       "account": "Robyx#0119",
       "character": "RobyksDonQuijote",
       "class": "Duelist",
@@ -4284,7 +5894,27 @@
       "retired": false
     },
     {
-      "rank": 429,
+      "rank": 590,
+      "account": "RxOnly#1068",
+      "character": "Rajaterakhir",
+      "class": "Witch",
+      "level": 2,
+      "experience": 555,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 591,
+      "account": "G\u00d6KT\u00dcRKTURAN#6797",
+      "character": "TOZKOPARANTURAN",
+      "class": "Ranger",
+      "level": 2,
+      "experience": 554,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 592,
       "account": "Pizzalover2#4316",
       "character": "Ymunder",
       "class": "Shadow",
@@ -4294,7 +5924,7 @@
       "retired": false
     },
     {
-      "rank": 430,
+      "rank": 593,
       "account": "Kosteman#1888",
       "character": "Franteps",
       "class": "Duelist",
@@ -4304,17 +5934,7 @@
       "retired": false
     },
     {
-      "rank": 431,
-      "account": "l0lIt4#6632",
-      "character": "DalaiPipOp",
-      "class": "Ranger",
-      "level": 2,
-      "experience": 542,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 432,
+      "rank": 594,
       "account": "DRedReaper#0578",
       "character": "Alan_Thornveil",
       "class": "Shadow",
@@ -4324,7 +5944,37 @@
       "retired": false
     },
     {
-      "rank": 433,
+      "rank": 595,
+      "account": "nowhere#2419",
+      "character": "nowher",
+      "class": "Shadow",
+      "level": 2,
+      "experience": 537,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 596,
+      "account": "SylvanZuma#8140",
+      "character": "Daevalight",
+      "class": "Sorceress",
+      "level": 2,
+      "experience": 537,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 597,
+      "account": "gutalinware#7728",
+      "character": "Wmafelina",
+      "class": "Huntress",
+      "level": 2,
+      "experience": 537,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 598,
       "account": "NymFeyBranche#7338",
       "character": "\u041d\u0438\u043c",
       "class": "Duelist",
@@ -4334,7 +5984,17 @@
       "retired": false
     },
     {
-      "rank": 434,
+      "rank": 599,
+      "account": "PARADOKS10#3659",
+      "character": "Jobyg",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 532,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 600,
       "account": "FilthyOldMan_#4162",
       "character": "SwordFightingTwink",
       "class": "Duelist",
@@ -4344,7 +6004,7 @@
       "retired": false
     },
     {
-      "rank": 435,
+      "rank": 601,
       "account": "kameokiller#7450",
       "character": "stashexiledfkvgfd",
       "class": "Warrior",
@@ -4354,7 +6014,7 @@
       "retired": false
     },
     {
-      "rank": 436,
+      "rank": 602,
       "account": "Mr BJSkinner#8808",
       "character": "Ghnmjuyt",
       "class": "Warrior",
@@ -4364,7 +6024,7 @@
       "retired": false
     },
     {
-      "rank": 437,
+      "rank": 603,
       "account": "techism#1918",
       "character": "OtrillaG",
       "class": "Huntress",
@@ -4374,17 +6034,17 @@
       "retired": false
     },
     {
-      "rank": 438,
-      "account": "kerfangle#5943",
-      "character": "\u6697\u5f71\u523a\u5ba2\u8bd5\u73a9",
-      "class": "Shadow",
+      "rank": 604,
+      "account": "CheRRy3212#4079",
+      "character": "\u0412\u0438\u0448\u043d\u0451\u0432\u0430\u044f",
+      "class": "Sorceress",
       "level": 2,
       "experience": 525,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 439,
+      "rank": 605,
       "account": "Maloacoa#5620",
       "character": "aflkjsdf",
       "class": "Warrior",
@@ -4394,7 +6054,17 @@
       "retired": false
     },
     {
-      "rank": 440,
+      "rank": 606,
+      "account": "Ecce#4342",
+      "character": "\u30db\u30a8\u30b6\u30eb",
+      "class": "Warrior",
+      "level": 2,
+      "experience": 525,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 607,
       "account": "KUPAK1D#5337",
       "character": "Fixtabs",
       "class": "Druid",
@@ -4404,7 +6074,7 @@
       "retired": false
     },
     {
-      "rank": 441,
+      "rank": 608,
       "account": "So\u00f1jer#2332",
       "character": "osdfhdfghjkfsdhjdfghjk",
       "class": "Duelist",
@@ -4414,7 +6084,7 @@
       "retired": false
     },
     {
-      "rank": 442,
+      "rank": 609,
       "account": "Ruuns19#7039",
       "character": "Druiden_TEST_AFDS",
       "class": "Druid",
@@ -4424,7 +6094,17 @@
       "retired": false
     },
     {
-      "rank": 443,
+      "rank": 610,
+      "account": "floored#0296",
+      "character": "HCSSF_STASHER",
+      "class": "Mercenary",
+      "level": 2,
+      "experience": 525,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 611,
       "account": "Jodar#1410",
       "character": "Jodar_Hellfire",
       "class": "Duelist",
@@ -4434,7 +6114,7 @@
       "retired": false
     },
     {
-      "rank": 444,
+      "rank": 612,
       "account": "palczak4#6622",
       "character": "Palczak",
       "class": "Huntress",
@@ -4444,7 +6124,27 @@
       "retired": false
     },
     {
-      "rank": 445,
+      "rank": 613,
+      "account": "BobrCurVa#1705",
+      "character": "BobrCurVas",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 504,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 614,
+      "account": "gonkon0704#6418",
+      "character": "gogogoasa",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 504,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 615,
       "account": "matheuscogumelo#0070",
       "character": "Norondelis",
       "class": "Druid",
@@ -4454,7 +6154,7 @@
       "retired": false
     },
     {
-      "rank": 446,
+      "rank": 616,
       "account": "Streicher18#0057",
       "character": "\u0420\u043e\u0441\u0441\u0438\u043d\u044f\u043d\u0438\u043d",
       "class": "Huntress",
@@ -4464,7 +6164,7 @@
       "retired": false
     },
     {
-      "rank": 447,
+      "rank": 617,
       "account": "Evandar2#0027",
       "character": "Tonnariel",
       "class": "Shadow",
@@ -4474,7 +6174,17 @@
       "retired": false
     },
     {
-      "rank": 448,
+      "rank": 618,
+      "account": "puppydeathcloud#1311",
+      "character": "KOnePedal",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 486,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 619,
       "account": "CEZARONRAILS#6112",
       "character": "rowena_epic",
       "class": "Witch",
@@ -4484,7 +6194,27 @@
       "retired": false
     },
     {
-      "rank": 449,
+      "rank": 620,
+      "account": "__AjiN#3659",
+      "character": "AjiNkn",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 479,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 621,
+      "account": "DBXPhantom#3965",
+      "character": "___rtyhj",
+      "class": "Huntress",
+      "level": 1,
+      "experience": 478,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 622,
       "account": "cracman#7603",
       "character": "cracman",
       "class": "Shadow",
@@ -4494,7 +6224,7 @@
       "retired": false
     },
     {
-      "rank": 450,
+      "rank": 623,
       "account": "BeardMcFunnels#9913",
       "character": "Fire_Skill",
       "class": "Druid",
@@ -4504,17 +6234,7 @@
       "retired": false
     },
     {
-      "rank": 451,
-      "account": "DaFella#5002",
-      "character": "KingDaFella",
-      "class": "Mercenary",
-      "level": 1,
-      "experience": 470,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 452,
+      "rank": 624,
       "account": "Tenderiser#5445",
       "character": "Baual",
       "class": "Warrior",
@@ -4524,7 +6244,7 @@
       "retired": false
     },
     {
-      "rank": 453,
+      "rank": 625,
       "account": "talonstrike#5457",
       "character": "Dorje_Hammerfell",
       "class": "Monk",
@@ -4534,7 +6254,7 @@
       "retired": false
     },
     {
-      "rank": 454,
+      "rank": 626,
       "account": "RaneRankOne#6334",
       "character": "Rahkarane",
       "class": "Shadow",
@@ -4544,7 +6264,27 @@
       "retired": false
     },
     {
-      "rank": 455,
+      "rank": 627,
+      "account": "Anoth_08#4308",
+      "character": "An__th",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 459,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 628,
+      "account": "yuckey#2548",
+      "character": "yuckeywww",
+      "class": "Warrior",
+      "level": 1,
+      "experience": 459,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 629,
       "account": "menma#8204",
       "character": "mmcsd",
       "class": "Duelist",
@@ -4554,7 +6294,7 @@
       "retired": false
     },
     {
-      "rank": 456,
+      "rank": 630,
       "account": "Reapwhatyousow#1156",
       "character": "Skumbletv",
       "class": "Shadow",
@@ -4564,17 +6304,7 @@
       "retired": false
     },
     {
-      "rank": 457,
-      "account": "menma#8204",
-      "character": "mmcsd",
-      "class": "Duelist",
-      "level": 1,
-      "experience": 447,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 458,
+      "rank": 631,
       "account": "Berkaydemirbas#1707",
       "character": "berkaydemirbas",
       "class": "Sorceress",
@@ -4584,7 +6314,17 @@
       "retired": false
     },
     {
-      "rank": 459,
+      "rank": 632,
+      "account": "WIN_mini#8337",
+      "character": "Darker_mini",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 438,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 633,
       "account": "ClayBrother#4624",
       "character": "Gurgson",
       "class": "Shadow",
@@ -4594,7 +6334,7 @@
       "retired": false
     },
     {
-      "rank": 460,
+      "rank": 634,
       "account": "D3dack#4607",
       "character": "CrokZilla",
       "class": "Warrior",
@@ -4604,7 +6344,7 @@
       "retired": false
     },
     {
-      "rank": 461,
+      "rank": 635,
       "account": "H83#2208",
       "character": "Svorz",
       "class": "Shadow",
@@ -4614,7 +6354,7 @@
       "retired": false
     },
     {
-      "rank": 462,
+      "rank": 636,
       "account": "LarryLis#9267",
       "character": "LarryLis",
       "class": "Mercenary",
@@ -4624,7 +6364,7 @@
       "retired": false
     },
     {
-      "rank": 463,
+      "rank": 637,
       "account": "Okaeri#2182",
       "character": "Planstree",
       "class": "Huntress",
@@ -4634,7 +6374,7 @@
       "retired": false
     },
     {
-      "rank": 464,
+      "rank": 638,
       "account": "Aellozera#7246",
       "character": "Aellozera",
       "class": "Mercenary",
@@ -4644,7 +6384,7 @@
       "retired": false
     },
     {
-      "rank": 465,
+      "rank": 639,
       "account": "srckyle#9864",
       "character": "srcdruid",
       "class": "Druid",
@@ -4654,7 +6394,7 @@
       "retired": false
     },
     {
-      "rank": 466,
+      "rank": 640,
       "account": "Leopoldo#0865",
       "character": "tanisca",
       "class": "Huntress",
@@ -4664,7 +6404,17 @@
       "retired": false
     },
     {
-      "rank": 467,
+      "rank": 641,
+      "account": "KROZVEX#0964",
+      "character": "Krozvex",
+      "class": "Druid",
+      "level": 1,
+      "experience": 392,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 642,
       "account": "Odihumgen#2656",
       "character": "ByeSchlick",
       "class": "Duelist",
@@ -4674,7 +6424,7 @@
       "retired": false
     },
     {
-      "rank": 468,
+      "rank": 643,
       "account": "S_C_Pyriel#1856",
       "character": "EggWind",
       "class": "Shadow",
@@ -4684,7 +6434,7 @@
       "retired": false
     },
     {
-      "rank": 469,
+      "rank": 644,
       "account": "coyopion#3134",
       "character": "sircucles",
       "class": "Druid",
@@ -4694,7 +6444,7 @@
       "retired": false
     },
     {
-      "rank": 470,
+      "rank": 645,
       "account": "Gojiburr#3102",
       "character": "gojiburr",
       "class": "Ranger",
@@ -4704,7 +6454,7 @@
       "retired": false
     },
     {
-      "rank": 471,
+      "rank": 646,
       "account": "menma#8204",
       "character": "mmcsd",
       "class": "Duelist",
@@ -4714,7 +6464,7 @@
       "retired": false
     },
     {
-      "rank": 472,
+      "rank": 647,
       "account": "Grindelwald#8665",
       "character": "Andromacheee",
       "class": "Witch",
@@ -4724,7 +6474,17 @@
       "retired": false
     },
     {
-      "rank": 473,
+      "rank": 648,
+      "account": "menma#8204",
+      "character": "mmcsd",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 374,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 649,
       "account": "Gvozd#4512",
       "character": "SkorpionFix",
       "class": "Sorceress",
@@ -4734,7 +6494,37 @@
       "retired": false
     },
     {
-      "rank": 474,
+      "rank": 650,
+      "account": "AZRAEEL669#3187",
+      "character": "NoeNeo___",
+      "class": "Druid",
+      "level": 1,
+      "experience": 367,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 651,
+      "account": "worstaim#6838",
+      "character": "SveaGuldfisk",
+      "class": "Warrior",
+      "level": 1,
+      "experience": 356,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 652,
+      "account": "menma#8204",
+      "character": "mmcsd",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 353,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 653,
       "account": "menma#8204",
       "character": "mmcsd",
       "class": "Duelist",
@@ -4744,7 +6534,7 @@
       "retired": false
     },
     {
-      "rank": 475,
+      "rank": 654,
       "account": "KilrottGaming#5147",
       "character": "Kilrott",
       "class": "Monk",
@@ -4754,7 +6544,7 @@
       "retired": false
     },
     {
-      "rank": 476,
+      "rank": 655,
       "account": "Uogh#1897",
       "character": "numbnutta",
       "class": "Sorceress",
@@ -4764,7 +6554,27 @@
       "retired": false
     },
     {
-      "rank": 477,
+      "rank": 656,
+      "account": "Amiloo71#5139",
+      "character": "Amieloo",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 336,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 657,
+      "account": "sadmomo#2058",
+      "character": "Winderfru",
+      "class": "Huntress",
+      "level": 1,
+      "experience": 331,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 658,
       "account": "ZIGAG#1202",
       "character": "ZIGAG",
       "class": "Warrior",
@@ -4774,7 +6584,7 @@
       "retired": false
     },
     {
-      "rank": 478,
+      "rank": 659,
       "account": "\ubb34\uc11c\ubc84\uc601\uc601#7646",
       "character": "\uadf8\uc73c\ub9bc\uc790",
       "class": "Shadow",
@@ -4784,7 +6594,7 @@
       "retired": false
     },
     {
-      "rank": 479,
+      "rank": 660,
       "account": "Zerfax#1091",
       "character": "lairinx",
       "class": "Shadow",
@@ -4794,7 +6604,7 @@
       "retired": false
     },
     {
-      "rank": 480,
+      "rank": 661,
       "account": "Baattooussaai#0091",
       "character": "Baattoussai",
       "class": "Ranger",
@@ -4804,7 +6614,37 @@
       "retired": false
     },
     {
-      "rank": 481,
+      "rank": 662,
+      "account": "samALdoski#6304",
+      "character": "samwm",
+      "class": "Druid",
+      "level": 1,
+      "experience": 310,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 663,
+      "account": "CEKU#6896",
+      "character": "CEKUZON",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 310,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 664,
+      "account": "TunicoLindu#0456",
+      "character": "SetentetiInBrazil",
+      "class": "Mercenary",
+      "level": 1,
+      "experience": 310,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 665,
       "account": "hehmda123#5747",
       "character": "CoenAtDarkSide",
       "class": "Monk",
@@ -4814,7 +6654,27 @@
       "retired": false
     },
     {
-      "rank": 482,
+      "rank": 666,
+      "account": "hucruck#7211",
+      "character": "SonOfChuku",
+      "class": "Warrior",
+      "level": 1,
+      "experience": 300,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 667,
+      "account": "Mamongasensei#0038",
+      "character": "First_try_magic",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 297,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 668,
       "account": "hibry2gg#8526",
       "character": "Hyttvvb",
       "class": "Duelist",
@@ -4824,7 +6684,7 @@
       "retired": false
     },
     {
-      "rank": 483,
+      "rank": 669,
       "account": "\ub728\ub974\ub775#7957",
       "character": "\ub728\ub974\ub775",
       "class": "Warrior",
@@ -4834,7 +6694,7 @@
       "retired": false
     },
     {
-      "rank": 484,
+      "rank": 670,
       "account": "dileque#4864",
       "character": "Rubhen___YT",
       "class": "Druid",
@@ -4844,7 +6704,17 @@
       "retired": false
     },
     {
-      "rank": 485,
+      "rank": 671,
+      "account": "AlaeFettXD#0991",
+      "character": "asshdw",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 289,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 672,
       "account": "Arhonim#3413",
       "character": "MiviPopkins",
       "class": "Shadow",
@@ -4854,7 +6724,27 @@
       "retired": false
     },
     {
-      "rank": 486,
+      "rank": 673,
+      "account": "\u6d41\u5e74\u6c34\u6708#1654",
+      "character": "\u6d41\u5e74\u6c34\u6708",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 282,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 674,
+      "account": "Bussnes#7092",
+      "character": "lasssk",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 278,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 675,
       "account": "Stoparik#9358",
       "character": "\u0426\u044b\u043a\u043b\u043e\u0438\u0434",
       "class": "Shadow",
@@ -4864,7 +6754,7 @@
       "retired": false
     },
     {
-      "rank": 487,
+      "rank": 676,
       "account": "yalazs#3285",
       "character": "sleazysan",
       "class": "Shadow",
@@ -4874,7 +6764,7 @@
       "retired": false
     },
     {
-      "rank": 488,
+      "rank": 677,
       "account": "SimplyYEETS#0430",
       "character": "Skryg",
       "class": "Shadow",
@@ -4884,7 +6774,7 @@
       "retired": false
     },
     {
-      "rank": 489,
+      "rank": 678,
       "account": "Kamaage_Sirasu01#3301",
       "character": "\u306c\u3093\u307e\u308a",
       "class": "Duelist",
@@ -4894,7 +6784,7 @@
       "retired": false
     },
     {
-      "rank": 490,
+      "rank": 679,
       "account": "DaRew0w#4404",
       "character": "lucieieie",
       "class": "Monk",
@@ -4904,7 +6794,27 @@
       "retired": false
     },
     {
-      "rank": 491,
+      "rank": 680,
+      "account": "SylvanZuma#8140",
+      "character": "Ivangelo",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 237,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 681,
+      "account": "AhmedHabib__#7311",
+      "character": "Eng_Ahmed",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 235,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 682,
       "account": "KoBorg#4967",
       "character": "Leilinda",
       "class": "Huntress",
@@ -4914,7 +6824,7 @@
       "retired": false
     },
     {
-      "rank": 492,
+      "rank": 683,
       "account": "Vet#3181",
       "character": "slemin",
       "class": "Shadow",
@@ -4924,7 +6834,17 @@
       "retired": false
     },
     {
-      "rank": 493,
+      "rank": 684,
+      "account": "Hulk0542#2743",
+      "character": "HydroWalde",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 218,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 685,
       "account": "KruNit2528#2860",
       "character": "FreedomKruniT",
       "class": "Warrior",
@@ -4934,7 +6854,27 @@
       "retired": false
     },
     {
-      "rank": 494,
+      "rank": 686,
+      "account": "BraianKs#1058",
+      "character": "Braianks",
+      "class": "Mercenary",
+      "level": 1,
+      "experience": 209,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 687,
+      "account": "TheJasxcan#4279",
+      "character": "Sakafkh",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 198,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 688,
       "account": "Safaaax#1993",
       "character": "GriDemir",
       "class": "Sorceress",
@@ -4944,7 +6884,7 @@
       "retired": false
     },
     {
-      "rank": 495,
+      "rank": 689,
       "account": "RxPapi#4264",
       "character": "MrWalkUDown",
       "class": "Ranger",
@@ -4954,7 +6894,7 @@
       "retired": false
     },
     {
-      "rank": 496,
+      "rank": 690,
       "account": "_Glitter_#6605",
       "character": "Solarjett",
       "class": "Shadow",
@@ -4964,7 +6904,17 @@
       "retired": false
     },
     {
-      "rank": 497,
+      "rank": 691,
+      "account": "BouBouleTk#1964",
+      "character": "StalineLeJ",
+      "class": "Druid",
+      "level": 1,
+      "experience": 170,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 692,
       "account": "neil2#3961",
       "character": "WinterPandera",
       "class": "Sorceress",
@@ -4974,7 +6924,7 @@
       "retired": false
     },
     {
-      "rank": 498,
+      "rank": 693,
       "account": "Glimbus#2737",
       "character": "VESPERblk",
       "class": "Shadow",
@@ -4984,7 +6934,17 @@
       "retired": false
     },
     {
-      "rank": 499,
+      "rank": 694,
+      "account": "Lorenzocoolkid1#5141",
+      "character": "Lorenzocaperna__gemail",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 153,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 695,
       "account": "Mongoose#3955",
       "character": "SSFbro",
       "class": "Shadow",
@@ -4994,7 +6954,17 @@
       "retired": false
     },
     {
-      "rank": 500,
+      "rank": 696,
+      "account": "gutalinware#7728",
+      "character": "Wmafanya",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 153,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 697,
       "account": "menma#8204",
       "character": "mmcsd",
       "class": "Duelist",
@@ -5004,7 +6974,7 @@
       "retired": false
     },
     {
-      "rank": 501,
+      "rank": 698,
       "account": "KeyboardMancerSlayz#2091",
       "character": "DyNinjA",
       "class": "Shadow",
@@ -5014,7 +6984,17 @@
       "retired": false
     },
     {
-      "rank": 502,
+      "rank": 699,
+      "account": "SylvanZuma#8140",
+      "character": "Danmirel",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 119,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 700,
       "account": "Alcor#8173",
       "character": "Mizaers",
       "class": "Witch",
@@ -5024,7 +7004,17 @@
       "retired": false
     },
     {
-      "rank": 503,
+      "rank": 701,
+      "account": "SylvanZuma#8140",
+      "character": "Daevalight",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 107,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 702,
       "account": "Baphom\u00e9#1403",
       "character": "Guilemi",
       "class": "Shadow",
@@ -5034,27 +7024,87 @@
       "retired": false
     },
     {
-      "rank": 504,
-      "account": "LUCIUS#0072",
-      "character": "LUCIUSSIX",
-      "class": "Mercenary",
+      "rank": 703,
+      "account": "X_Hames_X#6437",
+      "character": "XXXXXXXXXXhg",
+      "class": "Shadow",
       "level": 1,
-      "experience": 51,
+      "experience": 85,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 505,
-      "account": "banmeharder#5197",
-      "character": "FREE_BRENTON_TARRANT",
+      "rank": 704,
+      "account": "DDnote#5991",
+      "character": "\u30d5\u30a9\u30fc\u30ec\u30b9\u30c8",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 73,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 705,
+      "account": "Beerpin2004#5023",
+      "character": "RangermerFee",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 68,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 706,
+      "account": "Stanlavis#0315",
+      "character": "Azzarim",
+      "class": "Monk",
+      "level": 1,
+      "experience": 68,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 707,
+      "account": "SylvanZuma#8140",
+      "character": "Ivangelo",
+      "class": "Warrior",
+      "level": 1,
+      "experience": 51,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 708,
+      "account": "Dreemax#2728",
+      "character": "Valladiel",
       "class": "Witch",
       "level": 1,
       "experience": 34,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 709,
+      "account": "Vet#3181",
+      "character": "Vetta_Infiltartor",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 0,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 506,
+      "rank": 710,
+      "account": "\uc288\ubc27#8697",
+      "character": "RapidDang",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 711,
       "account": "Savan Berry#8998",
       "character": "Savan_Berry",
       "class": "Duelist",
@@ -5064,17 +7114,27 @@
       "retired": false
     },
     {
-      "rank": 507,
-      "account": "PARADOKS10#3659",
-      "character": "Jobyg",
-      "class": "Mercenary",
+      "rank": 712,
+      "account": "ouroboros#2061",
+      "character": "Raveniirs",
+      "class": "Shadow",
       "level": 1,
       "experience": 0,
       "dead": false,
       "retired": false
     },
     {
-      "rank": 508,
+      "rank": 713,
+      "account": "Weloth#7291",
+      "character": "Alnayari",
+      "class": "Witch",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 714,
       "account": "dwabessey#5109",
       "character": "Harnessa",
       "class": "Ranger",
@@ -5084,7 +7144,17 @@
       "retired": false
     },
     {
-      "rank": 509,
+      "rank": 715,
+      "account": "Kashi#0265",
+      "character": "Fush_ia",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 716,
       "account": "CandyBig#4580",
       "character": "BigCandy",
       "class": "Duelist",
@@ -5094,7 +7164,17 @@
       "retired": false
     },
     {
-      "rank": 510,
+      "rank": 717,
+      "account": "MANcunianec69#5013",
+      "character": "\u0413\u0435\u0440\u0430\u043b\u044c\u0442_\u0412\u0435\u0434\u044c\u043c\u0430\u043a",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 718,
       "account": "Vet#3181",
       "character": "SLEMAH",
       "class": "Shadow",
@@ -5104,17 +7184,7 @@
       "retired": false
     },
     {
-      "rank": 511,
-      "account": "deManu#1593",
-      "character": "itsmeeManu",
-      "class": "Sorceress",
-      "level": 1,
-      "experience": 0,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 512,
+      "rank": 719,
       "account": "klown_krispy#0150",
       "character": "princehu_esosina",
       "class": "Druid",
@@ -5124,7 +7194,7 @@
       "retired": false
     },
     {
-      "rank": 513,
+      "rank": 720,
       "account": "Pandy#9339",
       "character": "Pandy_Ranger_I_HCSSF",
       "class": "Ranger",
@@ -5134,7 +7204,17 @@
       "retired": false
     },
     {
-      "rank": 514,
+      "rank": 721,
+      "account": "AsadanAdalis#3990",
+      "character": "AsadanjiaAdalis",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 722,
       "account": "jollehulken#4673",
       "character": "sommarskuggn",
       "class": "Shadow",
@@ -5144,7 +7224,7 @@
       "retired": false
     },
     {
-      "rank": 515,
+      "rank": 723,
       "account": "CheesyAscot#7955",
       "character": "imduhwitch",
       "class": "Witch",
@@ -5154,7 +7234,27 @@
       "retired": false
     },
     {
-      "rank": 516,
+      "rank": 724,
+      "account": "AsadanAdalis#3990",
+      "character": "AsadanaAdalis",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 725,
+      "account": "Renaline#0318",
+      "character": "Renaline",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 726,
       "account": "dumpert#3727",
       "character": "dumpertt",
       "class": "Ranger",
@@ -5164,7 +7264,7 @@
       "retired": false
     },
     {
-      "rank": 517,
+      "rank": 727,
       "account": "chltjddus10#6873",
       "character": "\ub274\ud478\ub989",
       "class": "Duelist",
@@ -5174,7 +7274,7 @@
       "retired": false
     },
     {
-      "rank": 518,
+      "rank": 728,
       "account": "defiancee#0068",
       "character": "sercvan",
       "class": "Ranger",
@@ -5184,17 +7284,7 @@
       "retired": false
     },
     {
-      "rank": 519,
-      "account": "HonkAtGeese#3809",
-      "character": "Sturgis",
-      "class": "Warrior",
-      "level": 1,
-      "experience": 0,
-      "dead": false,
-      "retired": false
-    },
-    {
-      "rank": 520,
+      "rank": 729,
       "account": "Berijah015#6766",
       "character": "Kelteras",
       "class": "Warrior",
@@ -5204,7 +7294,7 @@
       "retired": false
     },
     {
-      "rank": 521,
+      "rank": 730,
       "account": "talonstrike#5457",
       "character": "theagedone",
       "class": "Druid",
@@ -5214,7 +7304,17 @@
       "retired": false
     },
     {
-      "rank": 522,
+      "rank": 731,
+      "account": "AsadanAdalis#3990",
+      "character": "AsadanAdalis",
+      "class": "Warrior",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 732,
       "account": "Rogue#2717",
       "character": "XxXRogue",
       "class": "Sorceress",
@@ -5224,7 +7324,17 @@
       "retired": false
     },
     {
-      "rank": 523,
+      "rank": 733,
+      "account": "AsadanAdalis#3990",
+      "character": "AsadanijaAdalis",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 734,
       "account": "Evandar2#0027",
       "character": "Tonnariel",
       "class": "Shadow",
@@ -5234,7 +7344,47 @@
       "retired": false
     },
     {
-      "rank": 524,
+      "rank": 735,
+      "account": "vredgrave#1487",
+      "character": "WellIMissed",
+      "class": "Huntress",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 736,
+      "account": "AsadanAdalis#3990",
+      "character": "AsadanjaAdalis",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 737,
+      "account": "syeimi#0737",
+      "character": "binbinniii",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 738,
+      "account": "tomo#3038",
+      "character": "kiruaww",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 0,
+      "dead": true,
+      "retired": false
+    },
+    {
+      "rank": 739,
       "account": "QuizzicalLook#0706",
       "character": "HowAmINotDead",
       "class": "Duelist",
@@ -5244,7 +7394,7 @@
       "retired": false
     },
     {
-      "rank": 525,
+      "rank": 740,
       "account": "Chenga#3423",
       "character": "Grabulja",
       "class": "Shadow",
@@ -5254,7 +7404,27 @@
       "retired": false
     },
     {
-      "rank": 526,
+      "rank": 741,
+      "account": "IOnlyBackDoor#4323",
+      "character": "IOnlyBackDoor",
+      "class": "Warrior",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 742,
+      "account": "AsadanAdalis#3990",
+      "character": "AsadaniaAdalis",
+      "class": "Ranger",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 743,
       "account": "Pav1ci#2831",
       "character": "Aushoj",
       "class": "Monk",
@@ -5264,7 +7434,17 @@
       "retired": false
     },
     {
-      "rank": 527,
+      "rank": 744,
+      "account": "Najera1337#3067",
+      "character": "AGNajera",
+      "class": "Huntress",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 745,
       "account": "Pacaking77#1931",
       "character": "Stixyen",
       "class": "Monk",
@@ -5274,7 +7454,7 @@
       "retired": false
     },
     {
-      "rank": 528,
+      "rank": 746,
       "account": "REI21#4606",
       "character": "REIvajxD",
       "class": "Huntress",
@@ -5284,7 +7464,7 @@
       "retired": false
     },
     {
-      "rank": 529,
+      "rank": 747,
       "account": "StraightSleep#4710",
       "character": "PoeMikee",
       "class": "Sorceress",
@@ -5294,7 +7474,17 @@
       "retired": false
     },
     {
-      "rank": 530,
+      "rank": 748,
+      "account": "Thonos#6843",
+      "character": "Vilodianus",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 749,
       "account": "Pandy#9339",
       "character": "Pandy_Monk_I_HCSSF",
       "class": "Monk",
@@ -5304,7 +7494,17 @@
       "retired": false
     },
     {
-      "rank": 531,
+      "rank": 750,
+      "account": "Corse66#6710",
+      "character": "Carlyne",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 751,
       "account": "dprohan#2509",
       "character": "YAYNoFreeWill",
       "class": "Monk",
@@ -5314,7 +7514,17 @@
       "retired": false
     },
     {
-      "rank": 532,
+      "rank": 752,
+      "account": "worstaim#6838",
+      "character": "SveaGuldfisk",
+      "class": "Warrior",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 753,
       "account": "uuu6#5149",
       "character": "Degennerat",
       "class": "Witch",
@@ -5324,7 +7534,17 @@
       "retired": false
     },
     {
-      "rank": 533,
+      "rank": 754,
+      "account": "Ulliask#0058",
+      "character": "Ullicia",
+      "class": "Sorceress",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 755,
       "account": "Qterra#3319",
       "character": "Qtera",
       "class": "Shadow",
@@ -5334,7 +7554,7 @@
       "retired": false
     },
     {
-      "rank": 534,
+      "rank": 756,
       "account": "R0gU39Xz#2104",
       "character": "Insanoxd",
       "class": "Duelist",
@@ -5344,10 +7564,30 @@
       "retired": false
     },
     {
-      "rank": 535,
-      "account": "floored#0296",
-      "character": "HCSSF_STASHER",
-      "class": "Mercenary",
+      "rank": 757,
+      "account": "Riordian987#9796",
+      "character": "\u0422\u0435\u0440\u0446\u0438\u0439",
+      "class": "Shadow",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 758,
+      "account": "viniciN#4633",
+      "character": "bananocin",
+      "class": "Duelist",
+      "level": 1,
+      "experience": 0,
+      "dead": false,
+      "retired": false
+    },
+    {
+      "rank": 759,
+      "account": "FlutterShy_451#5122",
+      "character": "Abobababababababa",
+      "class": "Witch",
       "level": 1,
       "experience": 0,
       "dead": false,
