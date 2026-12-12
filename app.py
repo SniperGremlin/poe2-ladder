@@ -14,18 +14,10 @@ STATIC_DIR = Path(__file__).parent / "static"
 
 app = Flask(__name__, static_folder=str(STATIC_DIR))
 
-VALID_LEAGUES = {"Standard", "Hardcore", "Solo Self-Found", "Hardcore SSF",
-                 "Forbidden Rites", "SSF Forbidden Rites", "HC Forbidden Rites", "HC SSF Forbidden Rites"}
-VALID_ASCENDANCIES = {
-    "Titan", "Warbringer", "Smith of Kitava",
-    "Deadeye", "Pathfinder",
-    "Infernalist", "Blood Mage",
-    "Invoker", "Acolyte of Chayula", "Martial Artist",
-    "Witchhunter", "Gemling Legionnaire", "Tactician",
-    "Stormweaver", "Chronomancer", "Disciple of Varashta",
-    "Shaman", "Oracle",
-    "Amazon", "Ritualist", "Spirit Walker",
-}
+from game_config import LEAGUE_NAMES, CLASS_GROUPS
+
+VALID_LEAGUES = set(LEAGUE_NAMES)
+VALID_ASCENDANCIES = {asc for group in CLASS_GROUPS.values() for asc in group}
 
 
 def load_ladder(filename: str) -> dict | None:

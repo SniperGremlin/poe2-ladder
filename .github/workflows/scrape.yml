@@ -1,6 +1,12 @@
 name: Scrape PoE2 Ladders
 
 on:
+  push:
+    branches: [master]
+    paths:
+      - scraper.py
+      - game_config.py
+      - game_config.json
   schedule:
     - cron: '0,30 * * * *'
   workflow_dispatch:

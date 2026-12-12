@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "season": "Conquerors of Wraeclast",
+  "classes": {
+    "Warrior": [
+      "Titan",
+      "Warbringer",
+      "Smith of Kitava"
+    ],
+    "Ranger": [
+      "Deadeye",
+      "Pathfinder"
+    ],
+    "Witch": [
+      "Infernalist",
+      "Blood Mage",
+      "Lich"
+    ],
+    "Monk": [
+      "Invoker",
+      "Acolyte of Chayula",
+      "Martial Artist"
+    ],
+    "Mercenary": [
+      "Witchhunter",
+      "Gemling Legionnaire",
+      "Tactician"
+    ],
+    "Sorceress": [
+      "Stormweaver",
+      "Chronomancer",
+      "Disciple of Varashta"
+    ],
+    "Druid": [
+      "Shaman",
+      "Oracle"
+    ],
+    "Huntress": [
+      "Amazon",
+      "Ritualist",
+      "Spirit Walker"
+    ],
+    "Duelist": [
+      "Knight",
+      "Master at Arms"
+    ],
+    "Shadow": [
+      "Assassin",
+      "Infiltrator"
+    ]
+  },
+  "seasonal_leagues": [
+    "HC SSF Conquerors of Wraeclast",
+    "HC Conquerors of Wraeclast",
+    "SSF Conquerors of Wraeclast",
+    "Conquerors of Wraeclast"
+  ],
+  "permanent_leagues": [
+    "Hardcore SSF",
+    "Hardcore",
+    "Solo Self-Found",
+    "Standard"
+  ]
+}

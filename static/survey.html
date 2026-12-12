@@ -133,7 +133,7 @@
   <div class="banner-content">
     <div>
       <h1>League Start Survey</h1>
-      <div class="subtitle">Path of Exile 2 &mdash; Return of the Ancients</div>
+      <div class="subtitle">Path of Exile 2 &mdash; Conquerors of Wraeclast</div>
     </div>
   </div>
 </header>
@@ -206,23 +206,107 @@ const CLASS_ICONS = {
 };
 
 const ASCENDANCIES = [
-  { base: 'Warrior',   list: ['Titan', 'Warbringer', 'Smith of Kitava'] },
-  { base: 'Ranger',    list: ['Deadeye', 'Pathfinder'] },
-  { base: 'Witch',     list: ['Infernalist', 'Blood Mage'] },
-  { base: 'Monk',      list: ['Invoker', 'Acolyte of Chayula', 'Martial Artist'] },
-  { base: 'Mercenary', list: ['Witchhunter', 'Gemling Legionnaire', 'Tactician'] },
-  { base: 'Sorceress', list: ['Stormweaver', 'Chronomancer', 'Disciple of Varashta'] },
-  { base: 'Druid',     list: ['Shaman', 'Oracle'] },
-  { base: 'Huntress',  list: ['Amazon', 'Ritualist', 'Spirit Walker'] },
+  {
+    "base": "Warrior",
+    "list": [
+      "Titan",
+      "Warbringer",
+      "Smith of Kitava"
+    ]
+  },
+  {
+    "base": "Ranger",
+    "list": [
+      "Deadeye",
+      "Pathfinder"
+    ]
+  },
+  {
+    "base": "Witch",
+    "list": [
+      "Infernalist",
+      "Blood Mage",
+      "Lich"
+    ]
+  },
+  {
+    "base": "Monk",
+    "list": [
+      "Invoker",
+      "Acolyte of Chayula",
+      "Martial Artist"
+    ]
+  },
+  {
+    "base": "Mercenary",
+    "list": [
+      "Witchhunter",
+      "Gemling Legionnaire",
+      "Tactician"
+    ]
+  },
+  {
+    "base": "Sorceress",
+    "list": [
+      "Stormweaver",
+      "Chronomancer",
+      "Disciple of Varashta"
+    ]
+  },
+  {
+    "base": "Druid",
+    "list": [
+      "Shaman",
+      "Oracle"
+    ]
+  },
+  {
+    "base": "Huntress",
+    "list": [
+      "Amazon",
+      "Ritualist",
+      "Spirit Walker"
+    ]
+  },
+  {
+    "base": "Duelist",
+    "list": [
+      "Knight",
+      "Master at Arms"
+    ]
+  },
+  {
+    "base": "Shadow",
+    "list": [
+      "Assassin",
+      "Infiltrator"
+    ]
+  }
 ];
 
-const NEW_ASCENDANCIES = new Set(['Martial Artist', 'Spirit Walker']);
+const NEW_ASCENDANCIES = new Set(['Knight', 'Master at Arms', 'Assassin', 'Infiltrator']);
 
 const LEAGUES = [
-  { id: 'Standard',        label: 'Standard',        sub: 'Challenge League' },
-  { id: 'Hardcore',        label: 'Hardcore',         sub: 'Challenge League' },
-  { id: 'Solo Self-Found', label: 'Solo Self-Found',  sub: 'SSF' },
-  { id: 'Hardcore SSF',    label: 'Hardcore SSF',     sub: 'HC + SSF' },
+  {
+    "id": "HC SSF Conquerors of Wraeclast",
+    "label": "Hardcore SSF",
+    "sub": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "HC Conquerors of Wraeclast",
+    "label": "Hardcore",
+    "sub": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "SSF Conquerors of Wraeclast",
+    "label": "Solo Self-Found",
+    "sub": "Conquerors of Wraeclast"
+  },
+  {
+    "id": "Conquerors of Wraeclast",
+    "label": "Trade",
+    "sub": "Conquerors of Wraeclast"
+  }
 ];
 
 let selectedAscendancy = null;
@@ -304,8 +388,8 @@ async function submitSurvey() {
       body: body.toString(),
     });
 
-    localStorage.setItem('poe2_survey_league', selectedLeague);
-    localStorage.setItem('poe2_survey_ascendancy', selectedAscendancy);
+    localStorage.setItem('poe2_survey_league_1_0', selectedLeague);
+    localStorage.setItem('poe2_survey_ascendancy_1_0', selectedAscendancy);
     document.getElementById('surveyWrap').style.display = 'none';
     const success = document.getElementById('successScreen');
     success.style.display = 'block';
@@ -322,8 +406,8 @@ function esc(s) {
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
 
-const votedLeague = localStorage.getItem('poe2_survey_league');
-const votedAsc = localStorage.getItem('poe2_survey_ascendancy');
+const votedLeague = localStorage.getItem('poe2_survey_league_1_0');
+const votedAsc = localStorage.getItem('poe2_survey_ascendancy_1_0');
 
 if (votedLeague) {
   document.getElementById('surveyWrap').style.display = 'none';

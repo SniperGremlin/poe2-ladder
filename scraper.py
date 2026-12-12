@@ -9,22 +9,15 @@ import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from urllib.parse import quote
+from game_config import LEAGUE_NAMES
 
 DATA_DIR = Path(__file__).parent / "data"
 DATA_DIR.mkdir(exist_ok=True)
 
-# Seasonal leagues first (current season: Forbidden Rites 0.6.0), then permanent
-LEAGUES = {
-    "HC SSF Forbidden Rites": "https://pathofexile2.com/ladder/HC%20SSF%20Forbidden%20Rites",
-    "HC Forbidden Rites":     "https://pathofexile2.com/ladder/HC%20Forbidden%20Rites",
-    "SSF Forbidden Rites":    "https://pathofexile2.com/ladder/SSF%20Forbidden%20Rites",
-    "Forbidden Rites":        "https://pathofexile2.com/ladder/Forbidden%20Rites",
-    "Hardcore SSF":           "https://pathofexile2.com/ladder/Hardcore%20SSF",
-    "Hardcore":               "https://pathofexile2.com/ladder/Hardcore",
-    "Solo Self-Found":        "https://pathofexile2.com/ladder/Solo%20Self-Found",
-    "Standard":               "https://pathofexile2.com/ladder/Standard",
-}
+# Current challenge league first, followed by permanent full-release leagues.
+LEAGUES = {name: "https://pathofexile2.com/ladder/" + quote(name, safe="")
+           for name in LEAGUE_NAMES}
 
 
 def parse_character_cell(text: str) -> tuple[str, bool, bool]:
@@ -39,11 +32,13 @@ def parse_experience(text: str) -> int:
 
 
 def scrape_league(league_name: str, url: str) -> list[dict]:
+    from playwright.sync_api import sync_playwright
     print(f"  Scraping {league_name}...")
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         page = browser.new_page()
         page.goto(url, wait_until="networkidle", timeout=60000)
+        page.wait_for_selector("table tbody tr", timeout=30000)
 
         rows = page.query_selector_all("tr")
         entries = []
@@ -83,6 +78,8 @@ def slug(name: str) -> str:
 
 def scrape_and_save(league_name: str, url: str):
     entries = scrape_league(league_name, url)
+    if not entries:
+        raise ValueError(f"No ladder entries returned for {league_name}; keeping previous snapshot")
     out = {
         "league": league_name,
         "fetched_at": datetime.now(timezone.utc).isoformat(),
@@ -121,6 +118,9 @@ def main(leagues_to_scrape: list[str] | None = None):
     targets = {k: v for k, v in LEAGUES.items()
                if leagues_to_scrape is None or k in leagues_to_scrape}
 
+    if not targets:
+        raise ValueError("No recognised leagues requested")
+    failures = []
     print(f"Scraping {len(targets)} league(s) in parallel...")
     with ThreadPoolExecutor(max_workers=len(targets)) as pool:
         futures = {pool.submit(scrape_and_save, k, v): k for k, v in targets.items()}
@@ -128,9 +128,12 @@ def main(leagues_to_scrape: list[str] | None = None):
             try:
                 name, count = fut.result()
             except Exception as e:
+                failures.append(futures[fut])
                 print(f"  ERROR scraping {futures[fut]}: {e}")
 
     write_leagues_index()
+    if failures:
+        raise RuntimeError("Failed leagues: " + ", ".join(failures))
 
 
 if __name__ == "__main__":

@@ -107,7 +107,7 @@
   <div class="banner-content">
     <div>
       <h1>Survey Results</h1>
-      <div class="subtitle">Path of Exile 2 &mdash; Return of the Ancients</div>
+      <div class="subtitle">Path of Exile 2 &mdash; Conquerors of Wraeclast</div>
     </div>
   </div>
 </header>
@@ -186,6 +186,9 @@ const CLASS_ICONS = {
 };
 
 const CLASS_COLORS = {
+  'Assassin': '#9956ad', 'Infiltrator': '#64877b',
+  'Knight': '#b39b66', 'Master at Arms': '#b66b52',
+  'Lich': '#5855a0', 'Abyssal Lich': '#7040a0',
   'Invoker':              '#4a7eb8',
   'Infernalist':          '#c04030',
   'Witchhunter':          '#9e7040',
@@ -209,8 +212,8 @@ const CLASS_COLORS = {
   'Spirit Walker':        '#70a060',
 };
 
-const LEAGUE_TABS = ['All', 'Standard', 'Hardcore', 'Solo Self-Found', 'Hardcore SSF'];
-const LEAGUE_LABELS = { 'Solo Self-Found': 'SSF', 'Hardcore SSF': 'HC SSF' };
+const LEAGUE_TABS = ["All", "HC SSF Conquerors of Wraeclast", "HC Conquerors of Wraeclast", "SSF Conquerors of Wraeclast", "Conquerors of Wraeclast"];
+const LEAGUE_LABELS = {"HC SSF Conquerors of Wraeclast": "HC SSF", "HC Conquerors of Wraeclast": "Hardcore", "SSF Conquerors of Wraeclast": "SSF", "Conquerors of Wraeclast": "Trade"};
 const TIERS = [
   { name: 'S', minPct: 20, color: '#e0bc5a' },
   { name: 'A', minPct: 10, color: '#c87941' },
@@ -228,7 +231,7 @@ Object.entries(CLASS_ICONS).forEach(([cls, url]) => {
   iconImages[cls] = img;
 });
 
-if (!localStorage.getItem('poe2_survey_league')) { window.location.replace('survey.html'); }
+if (!localStorage.getItem('poe2_survey_league_1_0')) { window.location.replace('survey.html'); }
 
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRtUzVDt4pNTLhBqeh7h_SKxZ9SLwYU4BT4jwaCD5OtU-wYt0cjM2a9VaU5h1P2qtte8EEq6SO1ykNQ/pub?output=csv';
 
@@ -245,7 +248,7 @@ function parseCSV(text) {
     const cols = row.match(/(".*?"|[^,]+)(?=\s*,|\s*$)/g) || [];
     const asc    = (cols[1] || '').replace(/^"|"$/g, '').trim();
     const league = (cols[2] || '').replace(/^"|"$/g, '').trim();
-    if (!asc || !league) return;
+    if (!asc || !LEAGUE_TABS.includes(league)) return;
     if (!by_league[league]) by_league[league] = {};
     by_league[league][asc] = (by_league[league][asc] || 0) + 1;
     total++;
