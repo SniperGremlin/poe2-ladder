@@ -545,7 +545,14 @@ async function selectLeague(id, preserveFilters = false) {
   if (!preserveFilters) activeClasses.clear();
   document.getElementById('fetchedAt').textContent = 'Loading…';
 
-  const res = await fetch(`data/ladder_${id}.json?t=` + Date.now());
+  // Read published source data directly so ladder updates do not wait for a Pages rebuild.
+  let res;
+  try {
+    res = await fetch(`https://raw.githubusercontent.com/SniperGremlin/poe2-ladder/master/data/ladder_${id}.json?t=` + Date.now(), {cache: 'no-store'});
+    if (!res.ok) throw new Error('Source data unavailable');
+  } catch (e) {
+    res = await fetch(`data/ladder_${id}.json?t=` + Date.now(), {cache: 'no-store'});
+  }
   if (!res.ok) throw new Error('Could not load ladder: ' + res.status);
   const json = await res.json();
   allData = json.entries;
