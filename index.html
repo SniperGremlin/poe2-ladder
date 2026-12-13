@@ -246,10 +246,6 @@
       " onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--text-dim)'">
         Refresh
       </button>
-      <a href="https://github.com/SniperGremlin/poe2-ladder/actions/workflows/refresh-ladder.yml"
-         target="_blank" rel="noopener noreferrer"
-         title="Sign in to GitHub as the repository owner, then choose Run workflow to fetch new official ladder data."
-         style="margin-left:8px; color:var(--text-dim); font-size:13px;">Fetch new data</a>
     </div>
 
     <div class="filter-group">
@@ -484,6 +480,8 @@ let leagueList = [];
 // ── admin (localhost only) ─────────────────────────────────────────────────────
 
 let lastFetchedAt = null;
+let liveUpdateFailed = false;
+const LIVE_LADDER_API = 'https://ragestorm-poe2-live-ladder.eagerjelly32768.chatgpt.site';
 
 function updateDataFreshness() {
   if (!lastFetchedAt) return;
@@ -500,8 +498,8 @@ async function refreshLeague() {
   btn.textContent = 'Checking…';
   btn.disabled = true;
   try {
-    await selectLeague(currentLeague, true);
-    btn.textContent = previous === lastFetchedAt ? 'No newer data yet' : 'Updated';
+    await selectLeague(currentLeague, true, true);
+    btn.textContent = liveUpdateFailed ? 'Live update failed - retry' : 'Updated from official ladder';
   } catch (e) {
     btn.textContent = 'Refresh failed — retry';
     updateDataFreshness();
@@ -539,22 +537,35 @@ function renderTabs() {
   ).join('');
 }
 
-async function selectLeague(id, preserveFilters = false) {
+async function selectLeague(id, preserveFilters = false, forceFresh = false) {
   currentLeague = id;
   renderTabs();
   if (!preserveFilters) activeClasses.clear();
   document.getElementById('fetchedAt').textContent = 'Loading…';
 
-  // Read published source data directly so ladder updates do not wait for a Pages rebuild.
-  let res;
+  // Fetch the official ladder through our live API; GitHub is only an outage fallback.
+  let json;
+  let failed = false;
   try {
-    res = await fetch(`https://raw.githubusercontent.com/SniperGremlin/poe2-ladder/master/data/ladder_${id}.json?t=` + Date.now(), {cache: 'no-store'});
-    if (!res.ok) throw new Error('Source data unavailable');
+    const res = await fetch(LIVE_LADDER_API + '/ladder/' + encodeURIComponent(id) +
+      (forceFresh ? '?fresh=' + Date.now() : ''), {cache: 'no-store', signal: AbortSignal.timeout(25000)});
+    if (!res.ok) throw new Error('Live ladder unavailable: ' + res.status);
+    json = await res.json();
+    if (!Array.isArray(json.entries) || !json.fetched_at) throw new Error('Invalid live ladder');
   } catch (e) {
-    res = await fetch(`data/ladder_${id}.json?t=` + Date.now(), {cache: 'no-store'});
+    failed = true;
+    let res;
+    try {
+      res = await fetch(`https://raw.githubusercontent.com/SniperGremlin/poe2-ladder/master/data/ladder_${id}.json?t=` + Date.now(), {cache: 'no-store'});
+      if (!res.ok) throw new Error('Saved data unavailable');
+    } catch (_) {
+      res = await fetch(`data/ladder_${id}.json?t=` + Date.now(), {cache: 'no-store'});
+    }
+    if (!res.ok) throw new Error('Could not load ladder: ' + res.status);
+    json = await res.json();
   }
-  if (!res.ok) throw new Error('Could not load ladder: ' + res.status);
-  const json = await res.json();
+  if (currentLeague !== id) return;
+  liveUpdateFailed = failed;
   allData = json.entries;
 
   // build per-class rank lookup
