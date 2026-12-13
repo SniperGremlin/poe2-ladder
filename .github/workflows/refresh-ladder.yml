@@ -1,4 +1,4 @@
-name: Scrape PoE2 Ladders
+name: Refresh PoE2 Ladder Data
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
       - scraper.py
       - game_config.py
       - game_config.json
-      - .github/workflows/scrape.yml
+      - .github/workflows/refresh-ladder.yml
   schedule:
     - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch:
