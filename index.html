@@ -488,7 +488,7 @@ function updateDataFreshness() {
   const age = Math.max(0, Math.floor((Date.now() - new Date(lastFetchedAt).getTime()) / 60000));
   document.getElementById('fetchedAt').textContent =
     'Data fetched ' + age + ' min ago · ' + new Date(lastFetchedAt).toLocaleString() +
-    (age > 30 ? ' — Update delayed; showing last saved snapshot' : '');
+    (liveUpdateFailed ? ' - Live update unavailable; showing saved snapshot' : ' - Official ladder');
 }
 
 async function refreshLeague() {
